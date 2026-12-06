@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9f7c1"/>
+      <stop offset="55%" stop-color="#ecffe0"/>
+      <stop offset="100%" stop-color="#9fe084"/>
+    </linearGradient>
+    <linearGradient id="bambooStalk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5db84b"/>
+      <stop offset="45%" stop-color="#9be36d"/>
+      <stop offset="100%" stop-color="#459638"/>
+    </linearGradient>
+    <radialGradient id="whiteFur" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f7f5f0"/>
+      <stop offset="100%" stop-color="#dedad0"/>
+    </radialGradient>
+    <radialGradient id="darkFur" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#54505c"/>
+      <stop offset="100%" stop-color="#2c2833"/>
+    </radialGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8b0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fff8b0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#275c24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Sunlit Bamboo Grove Background -->
+  <rect width="800" height="800" fill="url(#bg)"/>
+
+  <!-- Golden Sunbeams -->
+  <polygon points="100,0 320,0 560,620 260,620" fill="url(#sunBeam)"/>
+  <polygon points="440,0 640,0 800,480 560,480" fill="url(#sunBeam)"/>
+
+  <!-- Background Bamboo Stalks -->
+  <g opacity="0.55">
+    <rect x="46" y="0" width="32" height="640" fill="url(#bambooStalk)"/>
+    <rect x="128" y="0" width="26" height="620" fill="url(#bambooStalk)"/>
+    <rect x="642" y="0" width="28" height="630" fill="url(#bambooStalk)"/>
+    <rect x="720" y="0" width="36" height="650" fill="url(#bambooStalk)"/>
+    <!-- Bamboo Nodes -->
+    <g stroke="#e0ffbe" stroke-width="5" stroke-linecap="round">
+      <line x1="44" y1="140" x2="80" y2="140"/><line x1="44" y1="290" x2="80" y2="290"/><line x1="44" y1="450" x2="80" y2="450"/>
+      <line x1="126" y1="190" x2="156" y2="190"/><line x1="126" y1="360" x2="156" y2="360"/>
+      <line x1="640" y1="170" x2="672" y2="170"/><line x1="640" y1="340" x2="672" y2="340"/>
+      <line x1="718" y1="120" x2="758" y2="120"/><line x1="718" y1="280" x2="758" y2="280"/><line x1="718" y1="440" x2="758" y2="440"/>
+    </g>
+  </g>
+
+  <!-- Lush Bamboo Leaves (Top Left & Right) -->
+  <g fill="#5ac24e" stroke="#398a31" stroke-width="2.5">
+    <path d="M76,120 Q150,70 198,110 Q140,140 76,120 Z"/>
+    <path d="M76,130 Q145,128 188,166 Q128,176 76,130 Z"/>
+    <path d="M720,120 Q640,70 594,116 Q652,146 720,120 Z"/>
+    <path d="M720,136 Q654,138 612,180 Q672,188 720,136 Z"/>
+    <path d="M148,250 Q218,210 264,244 Q206,274 148,250 Z"/>
+    <path d="M648,265 Q578,225 536,260 Q592,290 648,265 Z"/>
+  </g>
+
+  <!-- Pastel Pink Cherry Blossoms in Sky -->
+  <g>
+    <g transform="translate(204, 148)">
+      <circle cx="0" cy="-14" r="11" fill="#ffb8d1"/><circle cx="13" cy="-4" r="11" fill="#ffb8d1"/>
+      <circle cx="8" cy="11" r="11" fill="#ffb8d1"/><circle cx="-8" cy="11" r="11" fill="#ffb8d1"/>
+      <circle cx="-13" cy="-4" r="11" fill="#ffb8d1"/><circle cx="0" cy="0" r="7" fill="#ffe169"/>
+    </g>
+    <g transform="translate(598, 174) scale(0.9)">
+      <circle cx="0" cy="-14" r="11" fill="#ffb8d1"/><circle cx="13" cy="-4" r="11" fill="#ffb8d1"/>
+      <circle cx="8" cy="11" r="11" fill="#ffb8d1"/><circle cx="-8" cy="11" r="11" fill="#ffb8d1"/>
+      <circle cx="-13" cy="-4" r="11" fill="#ffb8d1"/><circle cx="0" cy="0" r="7" fill="#ffe169"/>
+    </g>
+    <g transform="translate(108, 342) scale(0.75)">
+      <circle cx="0" cy="-14" r="11" fill="#ffc9dc"/><circle cx="13" cy="-4" r="11" fill="#ffc9dc"/>
+      <circle cx="8" cy="11" r="11" fill="#ffc9dc"/><circle cx="-8" cy="11" r="11" fill="#ffc9dc"/>
+      <circle cx="-13" cy="-4" r="11" fill="#ffc9dc"/><circle cx="0" cy="0" r="7" fill="#ffe169"/>
+    </g>
+  </g>
+
+  <!-- Soft Grassy Meadow Floor -->
+  <path d="M0,545 Q400,492 800,545 L800,800 L0,800 Z" fill="#6fcf57"/>
+  <path d="M0,625 Q400,582 800,625 L800,800 L0,800 Z" fill="#52b541"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="400" cy="672" rx="172" ry="30" fill="#276922" opacity="0.34"/>
+
+  <!-- Adorable Chubby Baby Panda -->
+  <g filter="url(#drop)">
+    <!-- Round Black Ears -->
+    <circle cx="294" cy="240" r="46" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+    <circle cx="506" cy="240" r="46" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+
+    <!-- Chubby White Body -->
+    <ellipse cx="400" cy="542" rx="142" ry="128" fill="url(#whiteFur)" stroke="#3d3845" stroke-width="4.5"/>
+
+    <!-- Black Shoulder Band -->
+    <path d="M266,496 Q400,546 534,496 Q518,432 400,432 Q282,432 266,496 Z" fill="url(#darkFur)"/>
+
+    <!-- Sitting Black Legs & Cute Pink Paw Pads -->
+    <g>
+      <ellipse cx="298" cy="628" rx="64" ry="48" transform="rotate(-18 298 628)" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+      <ellipse cx="290" cy="634" rx="22" ry="16" transform="rotate(-18 290 634)" fill="#ffadc6"/>
+      <circle cx="272" cy="606" r="8" fill="#ffadc6"/>
+      <circle cx="292" cy="602" r="8" fill="#ffadc6"/>
+      <circle cx="312" cy="610" r="8" fill="#ffadc6"/>
+
+      <ellipse cx="502" cy="628" rx="64" ry="48" transform="rotate(18 502 628)" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+      <ellipse cx="510" cy="634" rx="22" ry="16" transform="rotate(18 510 634)" fill="#ffadc6"/>
+      <circle cx="528" cy="606" r="8" fill="#ffadc6"/>
+      <circle cx="508" cy="602" r="8" fill="#ffadc6"/>
+      <circle cx="488" cy="610" r="8" fill="#ffadc6"/>
+    </g>
+
+    <!-- Big Round Panda Head -->
+    <ellipse cx="400" cy="346" rx="138" ry="124" fill="url(#whiteFur)" stroke="#3d3845" stroke-width="4.5"/>
+
+    <!-- Classic Black Eye Patches -->
+    <ellipse cx="340" cy="348" rx="38" ry="44" transform="rotate(-16 340 348)" fill="url(#darkFur)"/>
+    <ellipse cx="460" cy="348" rx="38" ry="44" transform="rotate(16 460 348)" fill="url(#darkFur)"/>
+
+    <!-- Big Sparkling Eyes -->
+    <g>
+      <circle cx="344" cy="344" r="18" fill="#ffffff"/>
+      <circle cx="346" cy="346" r="12" fill="#211a1e"/>
+      <circle cx="340" cy="339" r="5" fill="#ffffff"/>
+      <circle cx="352" cy="352" r="2.5" fill="#ffffff"/>
+
+      <circle cx="456" cy="344" r="18" fill="#ffffff"/>
+      <circle cx="454" cy="346" r="12" fill="#211a1e"/>
+      <circle cx="448" cy="339" r="5" fill="#ffffff"/>
+      <circle cx="460" cy="352" r="2.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="298" cy="388" rx="22" ry="13" fill="#ff96b6" opacity="0.72"/>
+    <ellipse cx="502" cy="388" rx="22" ry="13" fill="#ff96b6" opacity="0.72"/>
+
+    <!-- Cute Button Nose & Happy Munching Smile -->
+    <ellipse cx="400" cy="382" rx="18" ry="12" fill="#2c2633"/>
+    <ellipse cx="395" cy="378" rx="6" ry="3" fill="#6b6375"/>
+    <path d="M368,408 Q384,424 400,408 Q416,424 432,408" fill="none" stroke="#2c2633" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="400" y1="394" x2="400" y2="408" stroke="#2c2633" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M388,415 Q400,434 412,415 Z" fill="#ff82a9"/>
+
+    <!-- Bright Green Bamboo Stalk Held by Panda -->
+    <g transform="translate(420, 488) rotate(-26)">
+      <rect x="-12" y="-120" width="24" height="240" rx="10" fill="url(#bambooStalk)" stroke="#2e7525" stroke-width="3.5"/>
+      <line x1="-13" y1="-48" x2="13" y2="-48" stroke="#d9ffad" stroke-width="5"/>
+      <line x1="-13" y1="26" x2="13" y2="26" stroke="#d9ffad" stroke-width="5"/>
+      <path d="M10,-88 Q54,-118 76,-90 Q46,-68 10,-88 Z" fill="#65cf53" stroke="#2e7525" stroke-width="3"/>
+      <path d="M-10,-70 Q-52,-104 -74,-78 Q-44,-54 -10,-70 Z" fill="#7be066" stroke="#2e7525" stroke-width="3"/>
+    </g>
+
+    <!-- Hugging Black Arms -->
+    <ellipse cx="316" cy="524" rx="56" ry="34" transform="rotate(28 316 524)" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+    <ellipse cx="484" cy="516" rx="56" ry="34" transform="rotate(-26 484 516)" fill="url(#darkFur)" stroke="#1e1a24" stroke-width="4"/>
+  </g>
+
+  <!-- Cute Red Ladybugs & Foreground Blossoms -->
+  <g transform="translate(154, 678) rotate(-15)">
+    <ellipse cx="0" cy="0" rx="22" ry="18" fill="#ff4757" stroke="#6b151e" stroke-width="3"/>
+    <circle cx="-20" cy="0" r="10" fill="#2c2833"/>
+    <line x1="-12" y1="0" x2="22" y2="0" stroke="#2c2833" stroke-width="3"/>
+    <circle cx="-2" cy="-7" r="3.5" fill="#2c2833"/>
+    <circle cx="10" cy="-6" r="3" fill="#2c2833"/>
+    <circle cx="0" cy="8" r="3.5" fill="#2c2833"/>
+    <circle cx="11" cy="7" r="3" fill="#2c2833"/>
+    <circle cx="-24" cy="-3" r="2.2" fill="#ffffff"/>
+    <circle cx="-24" cy="3" r="2.2" fill="#ffffff"/>
+  </g>
+  <g transform="translate(658, 694) rotate(160) scale(0.85)">
+    <ellipse cx="0" cy="0" rx="22" ry="18" fill="#ff4757" stroke="#6b151e" stroke-width="3"/>
+    <circle cx="-20" cy="0" r="10" fill="#2c2833"/>
+    <line x1="-12" y1="0" x2="22" y2="0" stroke="#2c2833" stroke-width="3"/>
+    <circle cx="-2" cy="-7" r="3.5" fill="#2c2833"/>
+    <circle cx="10" cy="-6" r="3" fill="#2c2833"/>
+    <circle cx="0" cy="8" r="3.5" fill="#2c2833"/>
+    <circle cx="11" cy="7" r="3" fill="#2c2833"/>
+  </g>
+
+  <!-- Foreground Flowers -->
+  <g transform="translate(92, 730)">
+    <circle cx="0" cy="-16" r="12" fill="#ffc4db"/><circle cx="15" cy="-5" r="12" fill="#ffc4db"/>
+    <circle cx="9" cy="13" r="12" fill="#ffc4db"/><circle cx="-9" cy="13" r="12" fill="#ffc4db"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffc4db"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+  <g transform="translate(708, 736) scale(0.9)">
+    <circle cx="0" cy="-16" r="12" fill="#ffffff"/><circle cx="15" cy="-5" r="12" fill="#ffffff"/>
+    <circle cx="9" cy="13" r="12" fill="#ffffff"/><circle cx="-9" cy="13" r="12" fill="#ffffff"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffffff"/><circle cx="0" cy="0" r="9" fill="#ffbe3b"/>
+  </g>
+</svg>

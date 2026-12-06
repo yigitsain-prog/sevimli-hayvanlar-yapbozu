@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="arcticSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5897e8"/>
+      <stop offset="50%" stop-color="#9bd8ff"/>
+      <stop offset="100%" stop-color="#e3f7ff"/>
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7ef9d6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7ef9d6" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#b58cff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ff9ed2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="snowBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef9ff"/>
+      <stop offset="100%" stop-color="#c4e4fa"/>
+    </linearGradient>
+    <linearGradient id="snowFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d7efff"/>
+    </linearGradient>
+    <radialGradient id="pengBody" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#4e6285"/>
+      <stop offset="65%" stop-color="#2e3f5c"/>
+      <stop offset="100%" stop-color="#1d2940"/>
+    </radialGradient>
+    <radialGradient id="pengBelly" cx="50%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e3effa"/>
+    </radialGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd04d"/>
+      <stop offset="100%" stop-color="#ff8c2b"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#27507a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Cheerful Arctic Sky -->
+  <rect width="800" height="800" fill="url(#arcticSky)"/>
+
+  <!-- Pastel Aurora Ribbons -->
+  <path d="M-20,170 Q210,70 430,155 T820,110 L820,210 Q600,255 410,205 T-20,240 Z" fill="url(#aurora1)"/>
+
+  <!-- Distant Snowy Mountains -->
+  <polygon points="0,480 155,275 320,480" fill="#cfe9fc"/>
+  <polygon points="155,275 112,334 148,348 168,330 202,340" fill="#ffffff"/>
+  <polygon points="480,480 660,260 830,480" fill="#c3e2fa"/>
+  <polygon points="660,260 612,324 648,340 676,322 710,334" fill="#ffffff"/>
+
+  <!-- Cute Snowy Igloo on the Left -->
+  <g transform="translate(152, 470)">
+    <path d="M-95,35 A95,95 0 0,1 95,35 Z" fill="#e8f7ff" stroke="#85bce0" stroke-width="4"/>
+    <path d="M-84,-8 Q0,-22 84,-8" fill="none" stroke="#9ecae8" stroke-width="3"/>
+    <path d="M-64,-44 Q0,-54 64,-44" fill="none" stroke="#9ecae8" stroke-width="3"/>
+    <line x1="-26" y1="-48" x2="-34" y2="-12" stroke="#9ecae8" stroke-width="3"/>
+    <line x1="28" y1="-48" x2="36" y2="-12" stroke="#9ecae8" stroke-width="3"/>
+    <!-- Entrance Arch -->
+    <path d="M24,35 L24,-10 A34,34 0 0,1 92,-10 L92,35 Z" fill="#dff3ff" stroke="#85bce0" stroke-width="4"/>
+    <path d="M38,35 L38,-2 A20,20 0 0,1 78,-2 L78,35 Z" fill="#4f83b0"/>
+  </g>
+
+  <!-- Snowy Pine Trees on the Right -->
+  <g transform="translate(690, 440)">
+    <rect x="-12" y="45" width="24" height="50" rx="6" fill="#8f6343"/>
+    <polygon points="0,-95 -64,12 64,12" fill="#4aa68a" stroke="#2c7560" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="0,-55 -76,54 76,54" fill="#3f947a" stroke="#2c7560" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Snow caps -->
+    <path d="M0,-95 L-26,-52 Q-10,-40 0,-50 Q12,-40 26,-52 Z" fill="#ffffff"/>
+    <path d="M-46,4 Q-20,22 0,8 Q22,22 46,4 L34,-12 L-34,-12 Z" fill="#ffffff" opacity="0.9"/>
+  </g>
+
+  <!-- Rolling Snowy Hills -->
+  <path d="M0,495 Q210,455 430,505 T800,485 L800,800 L0,800 Z" fill="url(#snowBack)"/>
+  <path d="M0,560 Q280,520 540,575 T800,555 L800,800 L0,800 Z" fill="url(#snowFront)"/>
+
+  <!-- Snow Shadow under Penguin -->
+  <ellipse cx="400" cy="672" rx="146" ry="26" fill="#7cb2d9" opacity="0.45"/>
+
+  <!-- Cute Round Baby Penguin -->
+  <g filter="url(#drop)">
+    <!-- Cute Orange Webbed Feet -->
+    <g fill="url(#beak)" stroke="#cc6414" stroke-width="4">
+      <ellipse cx="332" cy="656" rx="46" ry="22" transform="rotate(-8 332 656)"/>
+      <ellipse cx="468" cy="656" rx="46" ry="22" transform="rotate(8 468 656)"/>
+    </g>
+
+    <!-- Happy Waving Flippers -->
+    <path d="M268,452 C196,422 174,368 206,348 C234,332 278,386 296,434 Z" fill="url(#pengBody)" stroke="#162033" stroke-width="4.5"/>
+    <path d="M532,462 C598,494 614,552 582,568 C554,582 518,534 504,484 Z" fill="url(#pengBody)" stroke="#162033" stroke-width="4.5"/>
+
+    <!-- Plump Penguin Body & Head -->
+    <ellipse cx="400" cy="500" rx="146" ry="158" fill="url(#pengBody)" stroke="#162033" stroke-width="4.5"/>
+    <circle cx="400" cy="340" r="122" fill="url(#pengBody)" stroke="#162033" stroke-width="4.5"/>
+
+    <!-- White Belly & Heart-Shaped Face Patch -->
+    <ellipse cx="400" cy="522" rx="108" ry="126" fill="url(#pengBelly)"/>
+    <path d="M306,358 C298,284 368,266 400,312 C432,266 502,284 494,358 C490,418 446,442 400,442 C354,442 310,418 306,358 Z" fill="url(#pengBelly)"/>
+
+    <!-- Big Sparkling Eyes -->
+    <g>
+      <ellipse cx="348" cy="344" rx="22" ry="26" fill="#21283b"/>
+      <circle cx="341" cy="334" r="8" fill="#ffffff"/>
+      <circle cx="355" cy="352" r="3.5" fill="#ffffff"/>
+
+      <ellipse cx="452" cy="344" rx="22" ry="26" fill="#21283b"/>
+      <circle cx="445" cy="334" r="8" fill="#ffffff"/>
+      <circle cx="459" cy="352" r="3.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="312" cy="378" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="488" cy="378" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+
+    <!-- Cute Orange Beak -->
+    <path d="M366,374 Q400,356 434,374 Q400,416 366,374 Z" fill="url(#beak)" stroke="#cc6414" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M376,378 Q400,392 424,378" fill="none" stroke="#b5530d" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Cozy Red & Yellow Striped Scarf -->
+    <g>
+      <!-- Hanging Scarf Tail -->
+      <path d="M446,444 L496,548 L442,562 L404,458 Z" fill="#ff4d5a" stroke="#b32432" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M422,494 L468,482 L478,504 L430,516 Z" fill="#ffe159"/>
+      <path d="M436,530 L486,518 L494,540 L444,552 Z" fill="#ffe159"/>
+      <!-- Scarf Wrap -->
+      <path d="M294,422 Q400,466 506,422 Q518,452 504,468 Q400,508 296,468 Q282,452 294,422 Z" fill="#ff4d5a" stroke="#b32432" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Yellow Stripes on Wrap -->
+      <path d="M332,438 Q340,464 336,480" fill="none" stroke="#ffe159" stroke-width="14"/>
+      <path d="M400,448 Q400,474 400,490" fill="none" stroke="#ffe159" stroke-width="14"/>
+      <path d="M468,438 Q460,464 464,480" fill="none" stroke="#ffe159" stroke-width="14"/>
+    </g>
+
+    <!-- Cute Striped Winter Beanie with Fluffy Pom-Pom -->
+    <g>
+      <circle cx="400" cy="172" r="28" fill="#ffffff" stroke="#c4d9eb" stroke-width="3.5"/>
+      <path d="M306,266 C312,188 488,188 494,266 Z" fill="#ff4d5a" stroke="#b32432" stroke-width="4"/>
+      <path d="M320,236 Q400,214 480,236" fill="none" stroke="#ffe159" stroke-width="14"/>
+      <rect x="294" y="252" width="212" height="32" rx="16" fill="#ffffff" stroke="#c4d9eb" stroke-width="3.5"/>
+      <line x1="330" y1="254" x2="330" y2="282" stroke="#dceaf7" stroke-width="4"/>
+      <line x1="365" y1="254" x2="365" y2="282" stroke="#dceaf7" stroke-width="4"/>
+      <line x1="400" y1="254" x2="400" y2="282" stroke="#dceaf7" stroke-width="4"/>
+      <line x1="435" y1="254" x2="435" y2="282" stroke="#dceaf7" stroke-width="4"/>
+      <line x1="470" y1="254" x2="470" y2="282" stroke="#dceaf7" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- Gentle Snowflakes & Twinkling Stars -->
+  <g fill="#ffffff" opacity="0.92">
+    <circle cx="90" cy="110" r="7"/><circle cx="240" cy="88" r="5"/>
+    <circle cx="556" cy="96" r="7"/><circle cx="712" cy="154" r="6"/>
+    <circle cx="145" cy="240" r="6"/><circle cx="615" cy="256" r="5"/>
+    <circle cx="72" cy="365" r="5"/><circle cx="745" cy="322" r="7"/>
+    <circle cx="195" cy="642" r="5"/><circle cx="645" cy="662" r="6"/>
+    <!-- Detailed Snowflakes -->
+    <g stroke="#ffffff" stroke-width="3.5" stroke-linecap="round">
+      <g transform="translate(215, 195) scale(0.9)">
+        <line x1="-16" y1="0" x2="16" y2="0"/><line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-11" y1="-11" x2="11" y2="11"/><line x1="-11" y1="11" x2="11" y2="-11"/>
+      </g>
+      <g transform="translate(618, 178) scale(0.85)">
+        <line x1="-16" y1="0" x2="16" y2="0"/><line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-11" y1="-11" x2="11" y2="11"/><line x1="-11" y1="11" x2="11" y2="-11"/>
+      </g>
+      <g transform="translate(115, 622) scale(0.75)">
+        <line x1="-16" y1="0" x2="16" y2="0"/><line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-11" y1="-11" x2="11" y2="11"/><line x1="-11" y1="11" x2="11" y2="-11"/>
+      </g>
+    </g>
+  </g>
+</svg>

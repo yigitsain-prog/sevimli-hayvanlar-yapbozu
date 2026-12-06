@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78ccff"/>
+      <stop offset="60%" stop-color="#cef0ff"/>
+      <stop offset="100%" stop-color="#fff8de"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ce063"/>
+      <stop offset="100%" stop-color="#48a83e"/>
+    </linearGradient>
+    <radialGradient id="furGold" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffe599"/>
+      <stop offset="55%" stop-color="#f7be57"/>
+      <stop offset="100%" stop-color="#d98e2b"/>
+    </radialGradient>
+    <radialGradient id="furEar" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#e8a43e"/>
+      <stop offset="100%" stop-color="#b86b1a"/>
+    </radialGradient>
+    <radialGradient id="furCream" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff9e6"/>
+      <stop offset="100%" stop-color="#f7d894"/>
+    </radialGradient>
+    <radialGradient id="redBall" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ff8a8a"/>
+      <stop offset="55%" stop-color="#ff4d5a"/>
+      <stop offset="100%" stop-color="#c92434"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#355e28" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(155, 115)">
+      <ellipse cx="0" cy="14" rx="74" ry="28"/>
+      <circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/>
+      <circle cx="50" cy="2" r="26"/>
+    </g>
+    <g transform="translate(625, 130) scale(0.88)">
+      <ellipse cx="0" cy="14" rx="76" ry="28"/>
+      <circle cx="-28" cy="-6" r="34"/>
+      <circle cx="16" cy="-12" r="40"/>
+      <circle cx="54" cy="4" r="26"/>
+    </g>
+  </g>
+
+  <!-- Distant Park Bushes & Trees -->
+  <path d="M0,450 Q210,390 420,445 T800,425 L800,620 L0,620 Z" fill="#a5e378"/>
+  <g fill="#5ec254">
+    <circle cx="85" cy="435" r="72"/>
+    <circle cx="165" cy="445" r="56"/>
+    <circle cx="660" cy="425" r="76"/>
+    <circle cx="745" cy="440" r="64"/>
+  </g>
+
+  <!-- Cozy Wooden Park Fence -->
+  <g fill="#e5b075" stroke="#a66f3a" stroke-width="3">
+    <rect x="0" y="458" width="800" height="16"/>
+    <rect x="0" y="502" width="800" height="16"/>
+    <g>
+      <path d="M22,422 L42,402 L62,422 L62,535 L22,535 Z"/>
+      <path d="M98,422 L118,402 L138,422 L138,535 L98,535 Z"/>
+      <path d="M174,422 L194,402 L214,422 L214,535 L174,535 Z"/>
+      <path d="M586,422 L606,402 L626,422 L626,535 L586,535 Z"/>
+      <path d="M662,422 L682,402 L702,422 L702,535 L662,535 Z"/>
+      <path d="M738,422 L758,402 L778,422 L778,535 L738,535 Z"/>
+    </g>
+  </g>
+
+  <!-- Park Lawn -->
+  <path d="M0,520 Q400,490 800,520 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Ground Shadows -->
+  <ellipse cx="388" cy="672" rx="166" ry="30" fill="#2b6e26" opacity="0.34"/>
+  <ellipse cx="635" cy="676" rx="64" ry="16" fill="#2b6e26" opacity="0.3"/>
+
+  <!-- Cute Red Toy Ball -->
+  <g transform="translate(635, 622)" filter="url(#drop)">
+    <circle r="54" fill="url(#redBall)" stroke="#a81c2b" stroke-width="4"/>
+    <path d="M-32,-42 Q0,-12 36,-38" fill="none" stroke="#fff4cc" stroke-width="11" stroke-linecap="round" opacity="0.9"/>
+    <path d="M-48,10 Q0,38 48,6" fill="none" stroke="#ffe169" stroke-width="11" stroke-linecap="round" opacity="0.9"/>
+    <ellipse cx="-18" cy="-22" rx="12" ry="7" transform="rotate(-30 -18 -22)" fill="#ffffff" opacity="0.55"/>
+  </g>
+
+  <!-- Cute Golden Puppy -->
+  <g filter="url(#drop)">
+    <!-- Wagging Fluffy Tail -->
+    <path d="M500,565 Q575,525 568,458 Q550,478 538,496 Q518,526 485,546 Z" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Motion Lines around Tail -->
+    <path d="M584,458 Q598,472 590,492" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M542,442 Q556,432 574,438" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Back Haunches & Paws -->
+    <ellipse cx="290" cy="610" rx="58" ry="52" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <ellipse cx="486" cy="610" rx="58" ry="52" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <ellipse cx="268" cy="648" rx="40" ry="26" fill="url(#furCream)" stroke="#9e5e18" stroke-width="4"/>
+    <ellipse cx="508" cy="648" rx="40" ry="26" fill="url(#furCream)" stroke="#9e5e18" stroke-width="4"/>
+
+    <!-- Torso -->
+    <ellipse cx="388" cy="542" rx="118" ry="114" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <ellipse cx="388" cy="554" rx="70" ry="82" fill="url(#furCream)"/>
+
+    <!-- Front Legs & Paws -->
+    <rect x="310" y="540" width="60" height="124" rx="28" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <rect x="406" y="540" width="60" height="124" rx="28" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <ellipse cx="336" cy="660" rx="38" ry="24" fill="url(#furCream)" stroke="#9e5e18" stroke-width="4"/>
+    <ellipse cx="440" cy="660" rx="38" ry="24" fill="url(#furCream)" stroke="#9e5e18" stroke-width="4"/>
+    <!-- Paw Toe Lines -->
+    <path d="M324,652 L324,672 M346,652 L346,672" stroke="#b5762a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M428,652 L428,672 M450,652 L450,672" stroke="#b5762a" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Bright Red Polka-Dot Bandana -->
+    <path d="M294,458 Q388,494 482,458 L388,566 Z" fill="#ff4757" stroke="#b32432" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M292,456 Q388,486 484,456" fill="none" stroke="#ff6b78" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="344" cy="492" r="7" fill="#ffffff" opacity="0.9"/>
+    <circle cx="388" cy="508" r="8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="432" cy="492" r="7" fill="#ffffff" opacity="0.9"/>
+    <circle cx="388" cy="542" r="6" fill="#ffffff" opacity="0.9"/>
+
+    <!-- Floppy Ears -->
+    <path d="M286,274 C210,276 176,374 204,444 C222,486 276,476 286,418 C294,370 296,310 286,274 Z" fill="url(#furEar)" stroke="#8c5012" stroke-width="4.5"/>
+    <path d="M490,274 C566,276 600,374 572,444 C554,486 500,476 490,418 C482,370 480,310 490,274 Z" fill="url(#furEar)" stroke="#8c5012" stroke-width="4.5"/>
+
+    <!-- Puppy Head -->
+    <ellipse cx="388" cy="346" rx="124" ry="118" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5"/>
+    <!-- Fluffy Top Hair -->
+    <path d="M358,232 Q378,202 394,226 Q414,202 426,234" fill="url(#furGold)" stroke="#9e5e18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Soft Cream Muzzle -->
+    <ellipse cx="388" cy="396" rx="68" ry="48" fill="url(#furCream)"/>
+
+    <!-- Expressive Sparkling Eyes -->
+    <g>
+      <ellipse cx="336" cy="330" rx="22" ry="26" fill="#ffffff"/>
+      <ellipse cx="339" cy="332" rx="15" ry="19" fill="#3b2214"/>
+      <circle cx="332" cy="322" r="6.5" fill="#ffffff"/>
+      <circle cx="346" cy="340" r="3" fill="#ffffff"/>
+      <ellipse cx="336" cy="292" rx="16" ry="7" transform="rotate(-12 336 292)" fill="#fff2c2"/>
+
+      <ellipse cx="440" cy="330" rx="22" ry="26" fill="#ffffff"/>
+      <ellipse cx="437" cy="332" rx="15" ry="19" fill="#3b2214"/>
+      <circle cx="430" cy="322" r="6.5" fill="#ffffff"/>
+      <circle cx="444" cy="340" r="3" fill="#ffffff"/>
+      <ellipse cx="440" cy="292" rx="16" ry="7" transform="rotate(12 440 292)" fill="#fff2c2"/>
+    </g>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="298" cy="376" rx="22" ry="13" fill="#ff8f8f" opacity="0.58"/>
+    <ellipse cx="478" cy="376" rx="22" ry="13" fill="#ff8f8f" opacity="0.58"/>
+
+    <!-- Cute Glossy Button Nose -->
+    <ellipse cx="388" cy="372" rx="22" ry="16" fill="#3d2317"/>
+    <ellipse cx="382" cy="367" rx="7" ry="4" fill="#825a48"/>
+
+    <!-- Happy Smile & Pink Tongue -->
+    <path d="M372,410 Q388,452 404,410 Z" fill="#ff7597" stroke="#c94364" stroke-width="3"/>
+    <line x1="388" y1="414" x2="388" y2="434" stroke="#c94364" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M350,400 Q369,422 388,402 Q407,422 426,400" fill="none" stroke="#4f2c1a" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="388" y1="388" x2="388" y2="402" stroke="#4f2c1a" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Colorful Butterflies -->
+  <g transform="translate(158, 250) rotate(-18)">
+    <ellipse cx="-18" cy="-8" rx="18" ry="13" fill="#5ecfff" stroke="#248bc2" stroke-width="2.5"/>
+    <ellipse cx="18" cy="-8" rx="18" ry="13" fill="#5ecfff" stroke="#248bc2" stroke-width="2.5"/>
+    <ellipse cx="-13" cy="10" rx="12" ry="9" fill="#9b72ff" stroke="#248bc2" stroke-width="2"/>
+    <ellipse cx="13" cy="10" rx="12" ry="9" fill="#9b72ff" stroke="#248bc2" stroke-width="2"/>
+    <ellipse cx="0" cy="2" rx="4.5" ry="16" fill="#3b2d4a"/>
+  </g>
+  <g transform="translate(650, 265) rotate(14) scale(0.95)">
+    <ellipse cx="-18" cy="-8" rx="18" ry="13" fill="#ff9f43" stroke="#cc6b18" stroke-width="2.5"/>
+    <ellipse cx="18" cy="-8" rx="18" ry="13" fill="#ff9f43" stroke="#cc6b18" stroke-width="2.5"/>
+    <ellipse cx="-13" cy="10" rx="12" ry="9" fill="#ffe159" stroke="#cc6b18" stroke-width="2"/>
+    <ellipse cx="13" cy="10" rx="12" ry="9" fill="#ffe159" stroke="#cc6b18" stroke-width="2"/>
+    <ellipse cx="0" cy="2" rx="4.5" ry="16" fill="#523118"/>
+  </g>
+
+  <!-- Foreground Yellow Flowers & Grass -->
+  <g>
+    <g transform="translate(116, 684)">
+      <path d="M0,0 Q-6,42 4,80" fill="none" stroke="#2f852b" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="-17" r="13" fill="#ffe04d"/>
+      <circle cx="16" cy="-5" r="13" fill="#ffe04d"/>
+      <circle cx="10" cy="14" r="13" fill="#ffe04d"/>
+      <circle cx="-10" cy="14" r="13" fill="#ffe04d"/>
+      <circle cx="-16" cy="-5" r="13" fill="#ffe04d"/>
+      <circle cx="0" cy="0" r="10" fill="#ff8a3d"/>
+    </g>
+    <g transform="translate(194, 725) scale(0.8)">
+      <circle cx="0" cy="-17" r="13" fill="#ffffff"/>
+      <circle cx="16" cy="-5" r="13" fill="#ffffff"/>
+      <circle cx="10" cy="14" r="13" fill="#ffffff"/>
+      <circle cx="-10" cy="14" r="13" fill="#ffffff"/>
+      <circle cx="-16" cy="-5" r="13" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="10" fill="#ffbe3b"/>
+    </g>
+    <g transform="translate(700, 718) scale(0.9)">
+      <circle cx="0" cy="-17" r="13" fill="#ff85b3"/>
+      <circle cx="16" cy="-5" r="13" fill="#ff85b3"/>
+      <circle cx="10" cy="14" r="13" fill="#ff85b3"/>
+      <circle cx="-10" cy="14" r="13" fill="#ff85b3"/>
+      <circle cx="-16" cy="-5" r="13" fill="#ff85b3"/>
+      <circle cx="0" cy="0" r="10" fill="#ffe04d"/>
+    </g>
+    <g transform="translate(532, 742) scale(0.75)">
+      <circle cx="0" cy="-17" r="13" fill="#ffe04d"/>
+      <circle cx="16" cy="-5" r="13" fill="#ffe04d"/>
+      <circle cx="10" cy="14" r="13" fill="#ffe04d"/>
+      <circle cx="-10" cy="14" r="13" fill="#ffe04d"/>
+      <circle cx="-16" cy="-5" r="13" fill="#ffe04d"/>
+      <circle cx="0" cy="0" r="10" fill="#ff6b6b"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8be0ff"/>
+      <stop offset="65%" stop-color="#dcf6ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ce2f2"/>
+      <stop offset="50%" stop-color="#3bc0de"/>
+      <stop offset="100%" stop-color="#2296bd"/>
+    </linearGradient>
+    <radialGradient id="lilyGrad" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#7be066"/>
+      <stop offset="70%" stop-color="#4ab848"/>
+      <stop offset="100%" stop-color="#2f8f34"/>
+    </radialGradient>
+    <radialGradient id="frogGreen" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#a8f05b"/>
+      <stop offset="55%" stop-color="#6dd448"/>
+      <stop offset="100%" stop-color="#43a832"/>
+    </radialGradient>
+    <radialGradient id="frogBelly" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7ffbd"/>
+      <stop offset="100%" stop-color="#c9ed79"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#196378" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Summer Sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+
+  <!-- Warm Sun Glow -->
+  <circle cx="670" cy="115" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="670" cy="115" r="48" fill="#ffe266"/>
+
+  <!-- Soft Fluffy Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(185, 118)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/>
+      <circle cx="-30" cy="-4" r="30"/>
+      <circle cx="12" cy="-12" r="38"/>
+      <circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(470, 148) scale(0.72)">
+      <ellipse cx="0" cy="14" rx="70" ry="26"/>
+      <circle cx="-26" cy="-4" r="30"/>
+      <circle cx="14" cy="-10" r="36"/>
+      <circle cx="46" cy="4" r="24"/>
+    </g>
+  </g>
+
+  <!-- Distant Green Pond Bank -->
+  <path d="M0,412 Q210,368 420,404 T800,392 L800,470 L0,470 Z" fill="#7bd665"/>
+
+  <!-- Pond Cattails & Reeds (Left & Right) -->
+  <g>
+    <!-- Left Reeds -->
+    <path d="M62,480 Q50,350 76,228" fill="none" stroke="#3c9638" stroke-width="8" stroke-linecap="round"/>
+    <rect x="64" y="218" width="22" height="66" rx="11" transform="rotate(8 75 251)" fill="#7d4a26" stroke="#542e14" stroke-width="3"/>
+    <path d="M112,480 Q124,375 104,274" fill="none" stroke="#48ab43" stroke-width="7" stroke-linecap="round"/>
+    <rect x="93" y="264" width="20" height="58" rx="10" transform="rotate(-8 103 293)" fill="#8c542c" stroke="#542e14" stroke-width="3"/>
+    <path d="M35,480 Q15,375 45,305 Q40,390 58,480 Z" fill="#50b548"/>
+    <path d="M126,480 Q156,395 142,320 Q126,395 112,480 Z" fill="#63c758"/>
+
+    <!-- Right Reeds -->
+    <path d="M726,480 Q738,350 712,238" fill="none" stroke="#3c9638" stroke-width="8" stroke-linecap="round"/>
+    <rect x="700" y="226" width="22" height="66" rx="11" transform="rotate(-8 711 259)" fill="#7d4a26" stroke="#542e14" stroke-width="3"/>
+    <path d="M684,480 Q672,385 688,295" fill="none" stroke="#48ab43" stroke-width="7" stroke-linecap="round"/>
+    <path d="M754,480 Q780,380 748,308 Q748,395 734,480 Z" fill="#50b548"/>
+  </g>
+
+  <!-- Sparkling Turquoise Pond -->
+  <rect x="0" y="438" width="800" height="362" fill="url(#pond)"/>
+  <!-- Water Ripples -->
+  <g stroke="#aaf5ff" stroke-width="5" stroke-linecap="round" opacity="0.65" fill="none">
+    <path d="M65,515 Q115,506 165,515"/>
+    <path d="M615,500 Q675,490 735,500"/>
+    <path d="M88,735 Q165,722 242,735"/>
+    <path d="M545,748 Q630,736 715,748"/>
+    <ellipse cx="400" cy="645" rx="255" ry="74" stroke-dasharray="32 22"/>
+  </g>
+
+  <!-- Side Lily Pads & Pink Lotus Flowers -->
+  <g transform="translate(148, 608)">
+    <path d="M0,0 L76,-14 A84,36 0 1,1 58,-28 Z" fill="url(#lilyGrad)" stroke="#237528" stroke-width="3.5"/>
+    <!-- Pink Lotus -->
+    <g transform="translate(-10, -24)">
+      <ellipse cx="-26" cy="4" rx="22" ry="11" transform="rotate(-24 -26 4)" fill="#ff85b3" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="26" cy="4" rx="22" ry="11" transform="rotate(24 26 4)" fill="#ff85b3" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="-14" cy="-6" rx="18" ry="12" transform="rotate(-12 -14 -6)" fill="#ffa8cb" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="14" cy="-6" rx="18" ry="12" transform="rotate(12 14 -6)" fill="#ffa8cb" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-12" rx="13" ry="18" fill="#ffc4dd" stroke="#d44d82" stroke-width="2.5"/>
+      <circle cx="0" cy="2" r="9" fill="#ffe159"/>
+    </g>
+  </g>
+
+  <g transform="translate(658, 622)">
+    <path d="M0,0 L-76,-12 A86,38 0 1,0 -56,-28 Z" fill="url(#lilyGrad)" stroke="#237528" stroke-width="3.5"/>
+    <!-- Pink Lotus -->
+    <g transform="translate(12, -26) scale(1.06)">
+      <ellipse cx="-26" cy="4" rx="22" ry="11" transform="rotate(-24 -26 4)" fill="#ff85b3" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="26" cy="4" rx="22" ry="11" transform="rotate(24 26 4)" fill="#ff85b3" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="-14" cy="-6" rx="18" ry="12" transform="rotate(-12 -14 -6)" fill="#ffa8cb" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="14" cy="-6" rx="18" ry="12" transform="rotate(12 14 -6)" fill="#ffa8cb" stroke="#d44d82" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-12" rx="13" ry="18" fill="#ffc4dd" stroke="#d44d82" stroke-width="2.5"/>
+      <circle cx="0" cy="2" r="9" fill="#ffe159"/>
+    </g>
+  </g>
+
+  <!-- Big Center Lily Pad -->
+  <g filter="url(#drop)">
+    <path d="M400,636 L588,596 A215,82 0 1,1 540,564 Z" fill="url(#lilyGrad)" stroke="#237528" stroke-width="4.5"/>
+    <!-- Lily Pad Veins -->
+    <g stroke="#8cf075" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <line x1="390" y1="634" x2="232" y2="612"/>
+      <line x1="390" y1="634" x2="265" y2="678"/>
+      <line x1="390" y1="634" x2="388" y2="704"/>
+      <line x1="390" y1="634" x2="515" y2="682"/>
+    </g>
+  </g>
+
+  <!-- Shadow under Frog -->
+  <ellipse cx="400" cy="634" rx="138" ry="26" fill="#1e6b24" opacity="0.34"/>
+
+  <!-- Cute Smiling Green Baby Frog -->
+  <g filter="url(#drop)">
+    <!-- Back Folded Frog Legs -->
+    <ellipse cx="288" cy="575" rx="64" ry="54" transform="rotate(-22 288 575)" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <ellipse cx="512" cy="575" rx="64" ry="54" transform="rotate(22 512 575)" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <!-- Cute Webbed Back Feet -->
+    <path d="M236,612 Q204,616 206,632 Q226,640 248,630 Q266,644 286,628 Z" fill="#6dd448" stroke="#2a7821" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M564,612 Q596,616 594,632 Q574,640 552,630 Q534,644 514,628 Z" fill="#6dd448" stroke="#2a7821" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plump Frog Body -->
+    <ellipse cx="400" cy="524" rx="126" ry="112" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <ellipse cx="400" cy="536" rx="86" ry="82" fill="url(#frogBelly)"/>
+
+    <!-- Front Arms & Little Toes -->
+    <path d="M312,482 Q296,554 316,618" fill="none" stroke="#5cc73c" stroke-width="34" stroke-linecap="round"/>
+    <path d="M312,482 Q296,554 316,618" fill="none" stroke="#2a7821" stroke-width="4.5" stroke-linecap="round" opacity="0"/>
+    <rect x="294" y="482" width="44" height="142" rx="22" transform="rotate(8 316 550)" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <rect x="462" y="482" width="44" height="142" rx="22" transform="rotate(-8 484 550)" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <!-- Cute Round Finger Tips -->
+    <g fill="#7be055" stroke="#2a7821" stroke-width="3.5">
+      <circle cx="290" cy="628" r="11"/><circle cx="312" cy="636" r="11"/><circle cx="334" cy="628" r="11"/>
+      <circle cx="466" cy="628" r="11"/><circle cx="488" cy="636" r="11"/><circle cx="510" cy="628" r="11"/>
+    </g>
+
+    <!-- Wide Friendly Frog Head -->
+    <ellipse cx="400" cy="368" rx="142" ry="104" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+
+    <!-- Big Pop-Up Frog Eye Bumps -->
+    <circle cx="322" cy="272" r="56" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <circle cx="478" cy="272" r="56" fill="url(#frogGreen)" stroke="#2a7821" stroke-width="4.5"/>
+    <!-- Blend seam between eye bumps and head -->
+    <ellipse cx="400" cy="350" rx="126" ry="72" fill="url(#frogGreen)"/>
+
+    <!-- Sparkling Big Eyes -->
+    <g>
+      <circle cx="322" cy="272" r="38" fill="#ffffff" stroke="#2a7821" stroke-width="3.5"/>
+      <circle cx="326" cy="274" r="24" fill="#2a221f"/>
+      <circle cx="316" cy="262" r="9" fill="#ffffff"/>
+      <circle cx="334" cy="284" r="4" fill="#ffffff"/>
+
+      <circle cx="478" cy="272" r="38" fill="#ffffff" stroke="#2a7821" stroke-width="3.5"/>
+      <circle cx="474" cy="274" r="24" fill="#2a221f"/>
+      <circle cx="464" cy="262" r="9" fill="#ffffff"/>
+      <circle cx="482" cy="284" r="4" fill="#ffffff"/>
+    </g>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="296" cy="378" rx="26" ry="16" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="504" cy="378" rx="26" ry="16" fill="#ff94b2" opacity="0.72"/>
+
+    <!-- Tiny Nostrils -->
+    <circle cx="382" cy="348" r="4.5" fill="#2a7821"/>
+    <circle cx="418" cy="348" r="4.5" fill="#2a7821"/>
+
+    <!-- Big Joyful Frog Smile -->
+    <path d="M326,386 Q400,446 474,386" fill="none" stroke="#225e1b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M358,408 Q400,442 442,408 Q400,420 358,408 Z" fill="#ff7597"/>
+  </g>
+
+  <!-- Cute Fluttering Dragonfly -->
+  <g transform="translate(574, 232) rotate(-18)">
+    <!-- Wings -->
+    <ellipse cx="-26" cy="-12" rx="28" ry="10" transform="rotate(-14 -26 -12)" fill="#d6f7ff" stroke="#5ec2e6" stroke-width="2.5" opacity="0.88"/>
+    <ellipse cx="26" cy="-12" rx="28" ry="10" transform="rotate(14 26 -12)" fill="#d6f7ff" stroke="#5ec2e6" stroke-width="2.5" opacity="0.88"/>
+    <ellipse cx="-22" cy="4" rx="22" ry="8" transform="rotate(10 -22 4)" fill="#c2f0ff" stroke="#5ec2e6" stroke-width="2" opacity="0.85"/>
+    <ellipse cx="22" cy="4" rx="22" ry="8" transform="rotate(-10 22 4)" fill="#c2f0ff" stroke="#5ec2e6" stroke-width="2" opacity="0.85"/>
+    <!-- Body -->
+    <rect x="-5" y="-12" width="10" height="54" rx="5" fill="#ff8f43" stroke="#b85614" stroke-width="2.5"/>
+    <circle cx="0" cy="-16" r="10" fill="#ffad42" stroke="#b85614" stroke-width="2.5"/>
+    <circle cx="-4" cy="-18" r="3" fill="#222"/><circle cx="4" cy="-18" r="3" fill="#222"/>
+  </g>
+
+  <!-- Little Water Sparkles -->
+  <g fill="#ffffff" opacity="0.85">
+    <path d="M235,518 L238,508 L241,518 L251,521 L241,524 L238,534 L235,524 L225,521 Z"/>
+    <path d="M585,536 L588,528 L591,536 L599,539 L591,542 L588,550 L585,542 L577,539 Z"/>
+  </g>
+</svg>
