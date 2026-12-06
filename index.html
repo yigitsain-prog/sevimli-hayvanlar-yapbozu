@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sevimli Hayvanlar Yapbozu (3-4-5 Yaş)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative floating clouds -->
+  <div class="sky-decor" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <!-- Confetti canvas overlay -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <!-- ================= HOME / ANIMAL SELECTION SCREEN ================= -->
+    <section id="home-screen" class="screen active" aria-label="Hayvan Seçimi">
+      <header class="home-header">
+        <div class="title-badge">
+          <span class="title-icon" aria-hidden="true">🧩</span>
+          <h1>Sevimli Hayvanlar Yapbozu</h1>
+        </div>
+
+        <div class="home-controls">
+          <div class="age-selector" role="group" aria-label="Yaş ve zorluk seçimi">
+            <button class="age-btn active" data-level="3" type="button">
+              <span class="age-emoji">🐣</span>
+              <span class="age-text">
+                <strong>3 Yaş</strong>
+                <small>4 Parça</small>
+              </span>
+            </button>
+            <button class="age-btn" data-level="4" type="button">
+              <span class="age-emoji">🐥</span>
+              <span class="age-text">
+                <strong>4 Yaş</strong>
+                <small>6 Parça</small>
+              </span>
+            </button>
+            <button class="age-btn" data-level="5" type="button">
+              <span class="age-emoji">🦁</span>
+              <span class="age-text">
+                <strong>5 Yaş</strong>
+                <small>9 Parça</small>
+              </span>
+            </button>
+          </div>
+
+          <button id="home-sound-btn" class="icon-pill-btn sound-toggle" type="button" aria-label="Sesi Aç veya Kapat" title="Ses">
+            <span class="btn-emoji">🔊</span>
+          </button>
+        </div>
+      </header>
+
+      <p class="home-subtitle">Hangi sevimli hayvanın yapbozunu yapmak istersin? Birine dokun! ✨</p>
+
+      <main id="animal-grid" class="animal-grid" aria-label="10 Sevimli Hayvan">
+        <!-- Populated by game.js -->
+      </main>
+    </section>
+
+    <!-- ================= PUZZLE GAME SCREEN ================= -->
+    <section id="game-screen" class="screen" aria-label="Yapboz Oyunu">
+      <header class="game-topbar">
+        <div class="topbar-left">
+          <button id="back-btn" class="candy-btn btn-coral" type="button">
+            <span class="btn-emoji">🏠</span>
+            <span class="btn-label">Hayvanlar</span>
+          </button>
+
+          <div class="current-animal-pill">
+            <span id="current-animal-emoji" class="animal-mini-emoji">🦁</span>
+            <span id="current-animal-name" class="animal-title-name">Aslan</span>
+          </div>
+        </div>
+
+        <div class="topbar-center">
+          <div id="progress-stars" class="progress-stars" aria-label="İlerleme">
+            <!-- Star dots rendered dynamically -->
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="mini-age-selector" role="group" aria-label="Zorluk değiştir">
+            <button class="mini-age-btn" data-level="3" type="button" title="3 Yaş (4 Parça)">3 Yaş</button>
+            <button class="mini-age-btn" data-level="4" type="button" title="4 Yaş (6 Parça)">4 Yaş</button>
+            <button class="mini-age-btn" data-level="5" type="button" title="5 Yaş (9 Parça)">5 Yaş</button>
+          </div>
+
+          <button id="guide-btn" class="icon-pill-btn active" type="button" title="Silik Resmi Göster / Gizle" aria-label="Rehber Resim">
+            <span class="btn-emoji">👁️</span>
+          </button>
+
+          <button id="hint-btn" class="icon-pill-btn btn-sun" type="button" title="İpucu Göster" aria-label="İpucu">
+            <span class="btn-emoji">💡</span>
+          </button>
+
+          <button id="restart-btn" class="icon-pill-btn btn-sky" type="button" title="Yeniden Başlat" aria-label="Yeniden Başlat">
+            <span class="btn-emoji">🔄</span>
+          </button>
+
+          <button id="game-sound-btn" class="icon-pill-btn sound-toggle" type="button" title="Ses" aria-label="Sesi Aç veya Kapat">
+            <span class="btn-emoji">🔊</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="play-stage" id="play-stage">
+        <!-- Wooden Montessori Puzzle Board -->
+        <div class="board-column">
+          <div class="wood-frame" id="wood-frame">
+            <div class="puzzle-board" id="puzzle-board">
+              <!-- Ghost reference image -->
+              <img id="ghost-image" class="ghost-image" alt="" draggable="false" />
+              <!-- Full completed image (revealed smoothly on victory) -->
+              <img id="completed-image" class="completed-image" alt="" draggable="false" />
+              <!-- SVG slot outlines & hint highlight -->
+              <svg id="board-slots-svg" class="board-slots-svg" viewBox="0 0 600 600" aria-hidden="true"></svg>
+              <!-- Layer for snapped pieces -->
+              <div id="snapped-layer" class="snapped-layer"></div>
+              <!-- Sparkle burst layer -->
+              <div id="sparkle-layer" class="sparkle-layer" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Piece Tray -->
+        <aside class="tray-column" aria-label="Yapboz Parçaları">
+          <div class="tray-header">
+            <span class="tray-badge">🧩 Parçaları Sürükle!</span>
+          </div>
+          <div id="piece-tray" class="piece-tray">
+            <!-- Tray slots populated by game.js -->
+          </div>
+        </aside>
+      </main>
+
+      <!-- Floating Drag Layer (covers full game screen so pieces glide smoothly from tray to board) -->
+      <div id="drag-layer" class="drag-layer"></div>
+
+      <!-- ================= VICTORY CELEBRATION OVERLAY ================= -->
+      <div id="victory-overlay" class="victory-overlay" aria-live="polite" aria-hidden="true">
+        <div class="victory-card">
+          <div class="victory-stars" aria-hidden="true">
+            <span class="v-star s1">⭐</span>
+            <span class="v-star s2">🌟</span>
+            <span class="v-star s3">⭐</span>
+          </div>
+          <h2 id="victory-title">Aferin! Harikasın! 🎉</h2>
+          <p id="victory-subtitle">Aslan yapbozunu tamamladın!</p>
+          <div class="victory-preview-wrap">
+            <img id="victory-image" class="victory-image" alt="" />
+          </div>
+          <div class="victory-actions">
+            <button id="victory-next-btn" class="candy-btn btn-green btn-lg" type="button">
+              <span class="btn-emoji">➡️</span>
+              <span>Sonraki Hayvan</span>
+            </button>
+            <button id="victory-replay-btn" class="candy-btn btn-sun btn-lg" type="button">
+              <span class="btn-emoji">🔄</span>
+              <span>Tekrar Oyna</span>
+            </button>
+            <button id="victory-home-btn" class="candy-btn btn-coral btn-lg" type="button">
+              <span class="btn-emoji">🏠</span>
+              <span>Hayvan Seç</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
