@@ -347,11 +347,11 @@ button:focus-visible {
   color: var(--text-muted);
 }
 
-/* 10 Animal Grid */
+/* 24 Animal Grid (harmonious 6 / 4 / 3 / 2 columns with zero trailing empty slots) */
 .animal-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
   padding-top: 4px;
 }
 
@@ -430,9 +430,10 @@ button:focus-visible {
 }
 
 .animal-card-name {
-  font-size: 1.18rem;
+  font-size: 1.04rem;
   font-weight: 700;
   color: var(--text-dark);
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -958,9 +959,16 @@ button:focus-visible {
    RESPONSIVE LAYOUT (Tablets, iPads, Phones)
    ========================================================================== */
 
+@media (max-width: 1120px) {
+  .animal-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
 @media (max-width: 860px) {
   .animal-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
   }
 
