@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87d4ff"/>
+      <stop offset="55%" stop-color="#d9f1ff"/>
+      <stop offset="100%" stop-color="#ffefc9"/>
+    </linearGradient>
+    <radialGradient id="crowDark" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#5d688a"/>
+      <stop offset="55%" stop-color="#333952"/>
+      <stop offset="100%" stop-color="#1b1f30"/>
+    </radialGradient>
+    <radialGradient id="crowWing" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#6c7aa3"/>
+      <stop offset="100%" stop-color="#272c42"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2c3554" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Fluffy Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(172, 126)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/><circle cx="48" cy="2" r="26"/>
+    </g>
+    <g transform="translate(625, 148) scale(0.82)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/><circle cx="48" cy="2" r="26"/>
+    </g>
+  </g>
+
+  <!-- Cheerful Autumn Oak Leaves & Sunlit Branch -->
+  <path d="M-20,625 Q260,570 480,610 T820,565 L820,642 Q520,685 280,655 T-20,702 Z" fill="#996134" stroke="#5e3818" stroke-width="4.5"/>
+  <!-- Colorful Autumn Leaves -->
+  <g stroke="#8a3e16" stroke-width="3">
+    <path d="M116,580 Q68,510 130,478 Q174,522 116,580 Z" fill="#ff9f43"/>
+    <path d="M158,588 Q195,526 244,548 Q208,600 158,588 Z" fill="#ffbe3b"/>
+    <path d="M652,578 Q616,506 678,476 Q718,522 652,578 Z" fill="#ff6b6b"/>
+    <path d="M684,582 Q732,522 778,554 Q734,602 684,582 Z" fill="#ff9f43"/>
+  </g>
+  <!-- Floating Leaves in Sky -->
+  <path d="M148,290 Q122,254 162,238 Q186,268 148,290 Z" fill="#ff9f43" stroke="#a34f17" stroke-width="2.5"/>
+  <path d="M654,282 Q634,246 672,234 Q692,262 654,282 Z" fill="#ffbe3b" stroke="#a36b17" stroke-width="2.5"/>
+
+  <!-- Cute Friendly Baby Crow -->
+  <g filter="url(#drop)">
+    <!-- Tail Feathers -->
+    <path d="M492,516 L604,552 L578,586 L486,548 Z" fill="#23283d" stroke="#141726" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M484,536 L584,598 L552,622 L472,562 Z" fill="#2d334d" stroke="#141726" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Cute Little Feet Gripping Branch -->
+    <g stroke="#3d4359" stroke-width="9" stroke-linecap="round">
+      <line x1="358" y1="566" x2="358" y2="612"/>
+      <line x1="432" y1="566" x2="432" y2="612"/>
+      <path d="M336,614 L358,608 L380,614" fill="none"/>
+      <path d="M410,614 L432,608 L454,614" fill="none"/>
+    </g>
+
+    <!-- Plump Crow Body -->
+    <ellipse cx="408" cy="482" rx="126" ry="118" fill="url(#crowDark)" stroke="#141726" stroke-width="4.5"/>
+    <!-- Soft Blue-Grey Sheen on Belly -->
+    <ellipse cx="386" cy="500" rx="74" ry="74" fill="#4e5878" opacity="0.55"/>
+
+    <!-- Glossy Folded Wing -->
+    <path d="M412,418 C508,424 548,504 510,554 C472,584 402,544 398,476 Z" fill="url(#crowWing)" stroke="#141726" stroke-width="4.5"/>
+    <path d="M432,456 Q486,472 500,516" fill="none" stroke="#8595c4" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Cute Round Crow Head -->
+    <circle cx="368" cy="322" r="110" fill="url(#crowDark)" stroke="#141726" stroke-width="4.5"/>
+    <!-- Cute Tuft Feathers on Top -->
+    <path d="M356,214 Q344,174 374,196 Q390,168 398,208 Q418,192 406,218" fill="url(#crowDark)" stroke="#141726" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="326" cy="316" r="24" fill="#ffffff"/>
+    <circle cx="328" cy="318" r="15" fill="#1c1926"/>
+    <circle cx="322" cy="310" r="6" fill="#ffffff"/>
+    <circle cx="334" cy="325" r="2.8" fill="#ffffff"/>
+
+    <circle cx="408" cy="316" r="24" fill="#ffffff"/>
+    <circle cx="406" cy="318" r="15" fill="#1c1926"/>
+    <circle cx="400" cy="310" r="6" fill="#ffffff"/>
+    <circle cx="412" cy="325" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="294" cy="354" rx="20" ry="12" fill="#ff8ca8" opacity="0.72"/>
+    <ellipse cx="440" cy="354" rx="20" ry="12" fill="#ff8ca8" opacity="0.72"/>
+
+    <!-- Cheerful Smiling Beak -->
+    <path d="M334,344 Q368,324 402,344 Q368,386 334,344 Z" fill="#525b78" stroke="#141726" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M344,348 Q368,364 392,348" fill="none" stroke="#141726" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Shiny Golden Star Charm Held in Beak/Wing! -->
+    <g transform="translate(278, 412) rotate(-14)">
+      <path d="M0,-32 L9,-10 L32,-8 L14,7 L20,30 L0,17 L-20,30 L-14,7 L-32,-8 L-9,-10 Z" fill="#ffe159" stroke="#cc8a0c" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cx="-4" cy="-4" r="5" fill="#ffffff" opacity="0.65"/>
+    </g>
+    <!-- Little Sparkles around Golden Star -->
+    <g fill="#fff8b0">
+      <path d="M220,378 L224,366 L228,378 L240,382 L228,386 L224,398 L220,386 L208,382 Z"/>
+      <path d="M294,474 L297,466 L300,474 L308,477 L300,480 L297,488 L294,480 L286,477 Z"/>
+    </g>
+  </g>
+</svg>

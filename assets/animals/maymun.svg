@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87e2ff"/>
+      <stop offset="60%" stop-color="#d8f9e6"/>
+      <stop offset="100%" stop-color="#fff4c4"/>
+    </linearGradient>
+    <radialGradient id="furBrown" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#c9844b"/>
+      <stop offset="60%" stop-color="#9c5c2b"/>
+      <stop offset="100%" stop-color="#6e3c18"/>
+    </radialGradient>
+    <radialGradient id="faceTan" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffe8c4"/>
+      <stop offset="100%" stop-color="#f0be84"/>
+    </radialGradient>
+    <linearGradient id="bananaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff066"/>
+      <stop offset="100%" stop-color="#f5b81d"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2c4f24" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sunbeams -->
+  <polygon points="80,0 260,0 500,640 240,640" fill="#fff8b0" opacity="0.35"/>
+
+  <!-- Tropical Background Leaves -->
+  <g fill="#5ec95b" stroke="#368c37" stroke-width="3">
+    <path d="M-20,120 Q120,40 240,125 Q130,195 -20,120 Z"/>
+    <path d="M-20,235 Q105,180 205,255 Q95,305 -20,235 Z"/>
+    <path d="M820,105 Q670,30 555,115 Q665,185 820,105 Z"/>
+    <path d="M820,230 Q685,175 585,255 Q695,310 820,230 Z"/>
+    <path d="M-20,690 Q140,610 270,710 Q140,790 -20,690 Z"/>
+    <path d="M820,690 Q660,605 535,710 Q660,795 820,690 Z"/>
+  </g>
+
+  <!-- Hanging Jungle Vine -->
+  <path d="M135,0 Q150,150 112,300 Q88,400 130,520" fill="none" stroke="#45a843" stroke-width="9" stroke-linecap="round"/>
+  <path d="M680,0 Q660,160 698,315" fill="none" stroke="#45a843" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Thick Jungle Tree Branch -->
+  <path d="M-20,612 Q240,562 430,598 T820,560 L820,635 Q560,670 390,655 T-20,685 Z" fill="#9c6234" stroke="#633a1a" stroke-width="4.5"/>
+  <path d="M40,618 Q220,584 420,614" fill="none" stroke="#bd7d48" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Cute Baby Monkey -->
+  <g filter="url(#drop)">
+    <!-- Curled Playful Tail -->
+    <path d="M510,566 C600,562 652,476 620,412 C598,368 548,386 558,424 C564,446 588,442 590,424" fill="none" stroke="#854b20" stroke-width="22" stroke-linecap="round"/>
+    <path d="M510,566 C600,562 652,476 620,412 C598,368 548,386 558,424 C564,446 588,442 590,424" fill="none" stroke="#a66432" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Big Round Monkey Ears -->
+    <circle cx="256" cy="316" r="50" fill="url(#furBrown)" stroke="#5c3012" stroke-width="4.5"/>
+    <circle cx="256" cy="316" r="32" fill="url(#faceTan)"/>
+    <circle cx="524" cy="316" r="50" fill="url(#furBrown)" stroke="#5c3012" stroke-width="4.5"/>
+    <circle cx="524" cy="316" r="32" fill="url(#faceTan)"/>
+
+    <!-- Plump Body -->
+    <ellipse cx="390" cy="512" rx="116" ry="118" fill="url(#furBrown)" stroke="#5c3012" stroke-width="4.5"/>
+    <ellipse cx="390" cy="524" rx="74" ry="86" fill="url(#faceTan)"/>
+
+    <!-- Sitting Legs & Cute Feet -->
+    <ellipse cx="305" cy="596" rx="48" ry="30" transform="rotate(-12 305 596)" fill="url(#faceTan)" stroke="#5c3012" stroke-width="4"/>
+    <ellipse cx="475" cy="596" rx="48" ry="30" transform="rotate(12 475 596)" fill="url(#faceTan)" stroke="#5c3012" stroke-width="4"/>
+
+    <!-- Monkey Head -->
+    <circle cx="390" cy="322" r="126" fill="url(#furBrown)" stroke="#5c3012" stroke-width="4.5"/>
+    <!-- Cute Hair Swirl on Top -->
+    <path d="M368,198 Q386,162 406,192 Q428,170 426,204" fill="url(#furBrown)" stroke="#5c3012" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Heart-Shaped Tan Face Mask -->
+    <path d="M300,322 C292,256 364,242 390,282 C416,242 488,256 480,322 C494,358 470,424 390,424 C310,424 286,358 300,322 Z" fill="url(#faceTan)"/>
+
+    <!-- Big Sparkling Eyes -->
+    <ellipse cx="342" cy="318" rx="21" ry="25" fill="#ffffff"/>
+    <ellipse cx="345" cy="320" rx="14" ry="18" fill="#2e1a12"/>
+    <circle cx="338" cy="311" r="6" fill="#ffffff"/>
+    <circle cx="352" cy="328" r="2.8" fill="#ffffff"/>
+
+    <ellipse cx="438" cy="318" rx="21" ry="25" fill="#ffffff"/>
+    <ellipse cx="435" cy="320" rx="14" ry="18" fill="#2e1a12"/>
+    <circle cx="428" cy="311" r="6" fill="#ffffff"/>
+    <circle cx="442" cy="328" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="304" cy="356" rx="20" ry="12" fill="#ff8ea8" opacity="0.68"/>
+    <ellipse cx="476" cy="356" rx="20" ry="12" fill="#ff8ea8" opacity="0.68"/>
+
+    <!-- Tiny Nostrils & Big Happy Smile -->
+    <circle cx="380" cy="354" r="4" fill="#633616"/>
+    <circle cx="400" cy="354" r="4" fill="#633616"/>
+    <path d="M342,374 Q390,414 438,374" fill="none" stroke="#5c3012" stroke-width="5" stroke-linecap="round"/>
+    <path d="M368,390 Q390,412 412,390 Z" fill="#ff7396"/>
+
+    <!-- Arms Holding a Bright Yellow Banana -->
+    <path d="M294,462 Q256,508 312,532" fill="none" stroke="#854b20" stroke-width="34" stroke-linecap="round"/>
+    <path d="M294,462 Q256,508 312,532" fill="none" stroke="#b36e38" stroke-width="24" stroke-linecap="round"/>
+    <path d="M486,462 Q524,508 468,532" fill="none" stroke="#854b20" stroke-width="34" stroke-linecap="round"/>
+    <path d="M486,462 Q524,508 468,532" fill="none" stroke="#b36e38" stroke-width="24" stroke-linecap="round"/>
+
+    <!-- Yellow Banana -->
+    <path d="M318,488 C362,554 446,554 476,472 C450,516 374,518 334,474 Z" fill="url(#bananaGrad)" stroke="#b57d0b" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="466" y="462" width="12" height="16" rx="4" transform="rotate(24 472 470)" fill="#7d4f1c"/>
+
+    <!-- Little Hands on Banana -->
+    <circle cx="322" cy="518" r="22" fill="url(#faceTan)" stroke="#5c3012" stroke-width="4"/>
+    <circle cx="458" cy="518" r="22" fill="url(#faceTan)" stroke="#5c3012" stroke-width="4"/>
+  </g>
+
+  <!-- Colorful Hibiscus Flowers & Butterfly -->
+  <g transform="translate(132, 616)">
+    <circle cx="0" cy="-22" r="18" fill="#ff6b9d"/><circle cx="21" cy="-7" r="18" fill="#ff6b9d"/>
+    <circle cx="13" cy="18" r="18" fill="#ff6b9d"/><circle cx="-13" cy="18" r="18" fill="#ff6b9d"/>
+    <circle cx="-21" cy="-7" r="18" fill="#ff6b9d"/><circle cx="0" cy="0" r="12" fill="#ffe159"/>
+  </g>
+  <g transform="translate(674, 594) scale(0.9)">
+    <circle cx="0" cy="-22" r="18" fill="#ff9f43"/><circle cx="21" cy="-7" r="18" fill="#ff9f43"/>
+    <circle cx="13" cy="18" r="18" fill="#ff9f43"/><circle cx="-13" cy="18" r="18" fill="#ff9f43"/>
+    <circle cx="-21" cy="-7" r="18" fill="#ff9f43"/><circle cx="0" cy="0" r="12" fill="#fff176"/>
+  </g>
+  <g transform="translate(640, 210) rotate(14)">
+    <ellipse cx="-18" cy="-8" rx="18" ry="13" fill="#5ecfff" stroke="#248bc2" stroke-width="2.5"/>
+    <ellipse cx="18" cy="-8" rx="18" ry="13" fill="#5ecfff" stroke="#248bc2" stroke-width="2.5"/>
+    <ellipse cx="-13" cy="10" rx="12" ry="9" fill="#ffe159" stroke="#248bc2" stroke-width="2"/>
+    <ellipse cx="13" cy="10" rx="12" ry="9" fill="#ffe159" stroke="#248bc2" stroke-width="2"/>
+    <ellipse cx="0" cy="2" rx="4.5" ry="16" fill="#3b2d4a"/>
+  </g>
+</svg>

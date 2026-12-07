@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6cc8ff"/>
+      <stop offset="60%" stop-color="#cdeeff"/>
+      <stop offset="100%" stop-color="#fff4d6"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48b8f0"/>
+      <stop offset="100%" stop-color="#1e7ec4"/>
+    </linearGradient>
+    <radialGradient id="peliWhite" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#dfd5c5"/>
+    </radialGradient>
+    <linearGradient id="pouchGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe169"/>
+      <stop offset="60%" stop-color="#ffbe3b"/>
+      <stop offset="100%" stop-color="#f28c28"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1b4d78" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Bright Seaside Sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(158, 114)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(618, 126) scale(0.84)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Cute Distant Red-and-White Lighthouse on Left -->
+  <g transform="translate(115, 396)">
+    <path d="M-28,60 L-18,-56 L18,-56 L28,60 Z" fill="#ffffff" stroke="#7d8da6" stroke-width="3"/>
+    <polygon points="-24,18 24,18 21,-12 -21,-12" fill="#ff5964"/>
+    <rect x="-24" y="-76" width="48" height="22" rx="4" fill="#ffe159" stroke="#7d8da6" stroke-width="3"/>
+    <path d="M-26,-76 Q0,-106 26,-76 Z" fill="#ff5964" stroke="#b32432" stroke-width="3"/>
+  </g>
+
+  <!-- Cute Distant Sailboat on Right -->
+  <g transform="translate(675, 428)">
+    <polygon points="0,-74 0,0 48,0" fill="#ff6b6b" stroke="#b83232" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="-6,-60 -6,0 -40,0" fill="#ffffff" stroke="#8598b5" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-54,4 L54,4 L38,28 L-38,28 Z" fill="#ffbe3b" stroke="#bd7a15" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Blue Ocean & Waves -->
+  <rect x="0" y="452" width="800" height="348" fill="url(#sea)"/>
+  <g stroke="#a8e8ff" stroke-width="5" stroke-linecap="round" opacity="0.65" fill="none">
+    <path d="M52,510 Q105,495 158,510"/>
+    <path d="M585,525 Q645,510 705,525"/>
+    <path d="M540,715 Q605,700 670,715"/>
+  </g>
+
+  <!-- Cute Jumping Orange Little Fish -->
+  <g transform="translate(648, 608) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="34" ry="20" fill="#ff9f43" stroke="#b85614" stroke-width="3.5"/>
+    <polygon points="28,0 50,-16 50,16" fill="#ff7a33" stroke="#b85614" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="-14" cy="-4" r="5" fill="#ffffff"/><circle cx="-15" cy="-4" r="2.8" fill="#222"/>
+    <path d="M-22,6 Q-14,12 -6,6" fill="none" stroke="#8c3c08" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wooden Seaside Dock Post -->
+  <g>
+    <rect x="245" y="610" width="290" height="190" rx="18" fill="#ba814c" stroke="#784d25" stroke-width="4.5"/>
+    <line x1="248" y1="664" x2="532" y2="664" stroke="#8c5b2e" stroke-width="5"/>
+    <line x1="248" y1="726" x2="532" y2="726" stroke="#8c5b2e" stroke-width="5"/>
+    <!-- Coiled Dock Rope -->
+    <path d="M242,676 Q390,702 538,676" fill="none" stroke="#f0d599" stroke-width="14" stroke-linecap="round"/>
+    <path d="M242,694 Q390,720 538,694" fill="none" stroke="#e0c07d" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cheerful Plump Baby Pelican -->
+  <g filter="url(#drop)">
+    <!-- Cute Orange Webbed Feet -->
+    <g fill="#ff9f43" stroke="#bd5a14" stroke-width="4">
+      <ellipse cx="342" cy="614" rx="46" ry="20"/>
+      <ellipse cx="446" cy="614" rx="46" ry="20"/>
+    </g>
+
+    <!-- Plump White Pelican Body -->
+    <ellipse cx="386" cy="480" rx="146" ry="128" fill="url(#peliWhite)" stroke="#8c8070" stroke-width="4.5"/>
+
+    <!-- Layered Wing with Soft Grey Tips -->
+    <path d="M266,434 C236,514 294,578 378,564 C422,554 432,482 384,432 Z" fill="#ebe3d5" stroke="#8c8070" stroke-width="4"/>
+    <path d="M286,476 Q326,536 376,532" fill="none" stroke="#b5aa9a" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Sturdy White Neck & Round Head -->
+    <ellipse cx="408" cy="316" rx="88" ry="102" fill="url(#peliWhite)" stroke="#8c8070" stroke-width="4.5"/>
+    <!-- Blend neck into body -->
+    <ellipse cx="394" cy="410" rx="82" ry="62" fill="url(#peliWhite)"/>
+    <!-- Fluffy Head Crest -->
+    <path d="M372,216 Q356,180 390,202 Q410,174 422,212 Q444,196 432,224" fill="url(#peliWhite)" stroke="#8c8070" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Big Iconic Sunny-Yellow Pelican Beak & Pouch! -->
+    <path d="M466,286 L628,314 C614,394 532,438 456,392 Z" fill="url(#pouchGrad)" stroke="#bd6d11" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Upper Beak Ridge -->
+    <path d="M462,272 C536,274 606,290 636,314 C600,322 528,314 462,302 Z" fill="#ffd95e" stroke="#bd6d11" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Happy Smile Curve -->
+    <path d="M466,306 Q532,332 612,316" fill="none" stroke="#a6560c" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Big Sparkling Friendly Eye -->
+    <circle cx="430" cy="284" r="24" fill="#ffffff" stroke="#8c8070" stroke-width="2.5"/>
+    <circle cx="435" cy="286" r="15" fill="#26202b"/>
+    <circle cx="428" cy="278" r="6" fill="#ffffff"/>
+    <circle cx="441" cy="292" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheek -->
+    <ellipse cx="402" cy="322" rx="20" ry="12" fill="#ff94b2" opacity="0.68"/>
+  </g>
+</svg>

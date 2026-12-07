@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8f0c6"/>
+      <stop offset="55%" stop-color="#e3ffe8"/>
+      <stop offset="100%" stop-color="#fff4cc"/>
+    </linearGradient>
+    <radialGradient id="slothFur" cx="45%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#c9a585"/>
+      <stop offset="60%" stop-color="#a17b5b"/>
+      <stop offset="100%" stop-color="#755339"/>
+    </radialGradient>
+    <radialGradient id="slothFace" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff4e3"/>
+      <stop offset="100%" stop-color="#e8d0b3"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2c5233" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <!-- Sunbeams -->
+  <polygon points="150,0 380,0 640,700 320,700" fill="#fff8b0" opacity="0.38"/>
+
+  <!-- Lush Rainforest Background Leaves -->
+  <g fill="#5ec468" stroke="#368740" stroke-width="3">
+    <path d="M-20,120 Q130,30 265,130 Q125,215 -20,120 Z"/>
+    <path d="M820,115 Q665,25 535,125 Q675,210 820,115 Z"/>
+    <path d="M-20,660 Q145,565 290,675 Q140,775 -20,660 Z"/>
+    <path d="M820,655 Q655,560 515,675 Q665,775 820,655 Z"/>
+  </g>
+
+  <!-- Diagonal Cozy Tree Branch (Sloth Hangs From It!) -->
+  <path d="M-20,300 Q260,248 500,295 T820,240 L820,318 Q530,368 290,334 T-20,378 Z" fill="#9c6639" stroke="#633c1c" stroke-width="4.5"/>
+  <!-- Cute Sprouting Leaves on Branch -->
+  <g fill="#6fd463" stroke="#378532" stroke-width="3">
+    <path d="M108,286 Q76,220 128,196 Q160,240 108,286 Z"/>
+    <path d="M126,286 Q168,228 212,256 Q178,298 126,286 Z"/>
+    <path d="M684,264 Q656,198 708,176 Q738,224 684,264 Z"/>
+    <path d="M698,266 Q742,216 782,248 Q742,288 698,266 Z"/>
+  </g>
+
+  <!-- Adorable Hanging Baby Sloth -->
+  <g filter="url(#drop)">
+    <!-- Back Hanging Arms & Legs Wrapping Around Branch -->
+    <path d="M312,418 C272,366 286,274 334,274 C362,274 366,314 352,340" fill="none" stroke="#856145" stroke-width="44" stroke-linecap="round"/>
+    <path d="M498,426 C540,374 534,284 486,282 C458,282 454,322 468,348" fill="none" stroke="#856145" stroke-width="44" stroke-linecap="round"/>
+
+    <!-- Plump Cozy Sloth Body -->
+    <ellipse cx="412" cy="496" rx="134" ry="110" transform="rotate(-6 412 496)" fill="url(#slothFur)" stroke="#5c3e27" stroke-width="4.5"/>
+    <ellipse cx="418" cy="516" rx="84" ry="66" fill="#d9bca0" opacity="0.65"/>
+
+    <!-- Front Hugging Arms Wrapping Over Branch -->
+    <path d="M350,432 C312,374 316,276 368,266 C394,262 406,294 396,318" fill="none" stroke="#5c3e27" stroke-width="50" stroke-linecap="round"/>
+    <path d="M350,432 C312,374 316,276 368,266 C394,262 406,294 396,318" fill="none" stroke="url(#slothFur)" stroke-width="41" stroke-linecap="round"/>
+    <path d="M518,452 C558,386 558,292 508,278 C482,272 472,304 482,328" fill="none" stroke="#5c3e27" stroke-width="50" stroke-linecap="round"/>
+    <path d="M518,452 C558,386 558,292 508,278 C482,272 472,304 482,328" fill="none" stroke="url(#slothFur)" stroke-width="41" stroke-linecap="round"/>
+
+    <!-- Cute Rounded Sloth Claws Holding Top of Branch -->
+    <g fill="#f5e6cf" stroke="#5c3e27" stroke-width="3.5" stroke-linecap="round">
+      <path d="M366,258 Q382,286 376,304"/>
+      <path d="M380,260 Q396,288 390,306"/>
+      <path d="M394,264 Q408,290 402,308"/>
+      <path d="M482,274 Q470,300 476,318"/>
+      <path d="M496,272 Q484,298 490,316"/>
+      <path d="M510,274 Q498,300 504,318"/>
+    </g>
+
+    <!-- Cute Round Sloth Head -->
+    <ellipse cx="326" cy="436" rx="112" ry="102" fill="url(#slothFur)" stroke="#5c3e27" stroke-width="4.5"/>
+    <!-- Cream Face Mask -->
+    <ellipse cx="326" cy="444" rx="90" ry="80" fill="url(#slothFace)"/>
+
+    <!-- Classic Brown Eye Patches -->
+    <ellipse cx="276" cy="436" rx="34" ry="26" transform="rotate(-18 276 436)" fill="#8a6244"/>
+    <ellipse cx="376" cy="436" rx="34" ry="26" transform="rotate(18 376 436)" fill="#8a6244"/>
+
+    <!-- Happy Sparkling Eyes -->
+    <circle cx="282" cy="434" r="15" fill="#2e1e15"/>
+    <circle cx="277" cy="428" r="5.5" fill="#ffffff"/>
+    <circle cx="288" cy="439" r="2.5" fill="#ffffff"/>
+
+    <circle cx="370" cy="434" r="15" fill="#2e1e15"/>
+    <circle cx="365" cy="428" r="5.5" fill="#ffffff"/>
+    <circle cx="376" cy="439" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="264" cy="466" rx="18" ry="11" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="388" cy="466" rx="18" ry="11" fill="#ff94b2" opacity="0.72"/>
+
+    <!-- Cute Button Nose & Peaceful Happy Smile -->
+    <ellipse cx="326" cy="456" rx="15" ry="10" fill="#4a2f1d"/>
+    <ellipse cx="322" cy="453" rx="5" ry="2.5" fill="#8c6449"/>
+    <path d="M294,478 Q326,506 358,478" fill="none" stroke="#4a2f1d" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pink Tropical Flowers & Floating Hearts -->
+  <g transform="translate(152, 668)">
+    <circle cx="0" cy="-20" r="16" fill="#ff7aa8"/><circle cx="19" cy="-6" r="16" fill="#ff7aa8"/>
+    <circle cx="12" cy="16" r="16" fill="#ff7aa8"/><circle cx="-12" cy="16" r="16" fill="#ff7aa8"/>
+    <circle cx="-19" cy="-6" r="16" fill="#ff7aa8"/><circle cx="0" cy="0" r="10" fill="#ffe159"/>
+  </g>
+  <g transform="translate(652, 672) scale(0.92)">
+    <circle cx="0" cy="-20" r="16" fill="#ffbe3b"/><circle cx="19" cy="-6" r="16" fill="#ffbe3b"/>
+    <circle cx="12" cy="16" r="16" fill="#ffbe3b"/><circle cx="-12" cy="16" r="16" fill="#ffbe3b"/>
+    <circle cx="-19" cy="-6" r="16" fill="#ffbe3b"/><circle cx="0" cy="0" r="10" fill="#ff6b6b"/>
+  </g>
+  <!-- Cute Floating Sparkles -->
+  <path d="M408,164 C408,148 386,144 386,162 C386,178 408,194 408,194 C408,194 430,178 430,162 C430,144 408,148 408,164 Z" fill="#ff85b3" opacity="0.82"/>
+</svg>

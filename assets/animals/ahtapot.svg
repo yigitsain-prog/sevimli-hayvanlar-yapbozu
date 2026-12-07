@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#66e5ff"/>
+      <stop offset="50%" stop-color="#2bb5e0"/>
+      <stop offset="100%" stop-color="#176eb0"/>
+    </linearGradient>
+    <radialGradient id="octoGrad" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#d6a3ff"/>
+      <stop offset="55%" stop-color="#a663ff"/>
+      <stop offset="100%" stop-color="#7636cf"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#104775" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#ocean)"/>
+  <!-- Sunbeams -->
+  <polygon points="120,0 300,0 500,600 240,600" fill="#d8fbff" opacity="0.24"/>
+  <polygon points="480,0 650,0 780,520 560,520" fill="#d8fbff" opacity="0.2"/>
+
+  <!-- Sandy Ocean Floor -->
+  <path d="M0,655 Q240,612 480,658 T800,638 L800,800 L0,800 Z" fill="#ffe199"/>
+  <path d="M0,715 Q400,682 800,720 L800,800 L0,800 Z" fill="#f5c973"/>
+
+  <!-- Seaweed & Coral -->
+  <path d="M74,724 Q48,645 84,572 Q108,510 74,442" fill="none" stroke="#3ec47a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M120,730 Q146,668 118,605" fill="none" stroke="#62de94" stroke-width="16" stroke-linecap="round"/>
+  <path d="M712,724 L712,585 M712,646 Q664,616 658,568 M712,626 Q756,596 764,552" fill="none" stroke="#ff7a8a" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Adorable Chubby Smiling Purple Baby Octopus -->
+  <g filter="url(#drop)">
+    <!-- 8 Playful Curled Tentacles! -->
+    <g stroke="#54229e" stroke-width="40" stroke-linecap="round" fill="none">
+      <path d="M298,468 C210,466 154,418 164,368 C172,334 212,340 210,372"/>
+      <path d="M502,468 C590,466 646,418 636,368 C628,334 588,340 590,372"/>
+      <path d="M312,504 C226,534 166,574 176,626 C184,656 226,646 224,614"/>
+      <path d="M488,504 C574,534 634,574 624,626 C616,656 574,646 576,614"/>
+      <path d="M346,522 C308,596 274,646 306,676 C328,694 358,668 346,642"/>
+      <path d="M454,522 C492,596 526,646 494,676 C472,694 442,668 454,642"/>
+      <path d="M382,530 C374,606 382,664 406,672"/>
+      <path d="M418,530 C426,606 418,664 394,672"/>
+    </g>
+    <g stroke="url(#octoGrad)" stroke-width="31" stroke-linecap="round" fill="none">
+      <path d="M298,468 C210,466 154,418 164,368 C172,334 212,340 210,372"/>
+      <path d="M502,468 C590,466 646,418 636,368 C628,334 588,340 590,372"/>
+      <path d="M312,504 C226,534 166,574 176,626 C184,656 226,646 224,614"/>
+      <path d="M488,504 C574,534 634,574 624,626 C616,656 574,646 576,614"/>
+      <path d="M346,522 C308,596 274,646 306,676 C328,694 358,668 346,642"/>
+      <path d="M454,522 C492,596 526,646 494,676 C472,694 442,668 454,642"/>
+      <path d="M382,530 C374,606 382,664 406,672"/>
+      <path d="M418,530 C426,606 418,664 394,672"/>
+    </g>
+
+    <!-- Cute Pink Suction Cups on Tentacles -->
+    <g fill="#ffc4ea">
+      <circle cx="206" cy="466" r="8"/><circle cx="174" cy="436" r="7"/>
+      <circle cx="594" cy="466" r="8"/><circle cx="626" cy="436" r="7"/>
+      <circle cx="222" cy="566" r="8"/><circle cx="192" cy="596" r="7"/>
+      <circle cx="578" cy="566" r="8"/><circle cx="608" cy="596" r="7"/>
+      <circle cx="312" cy="612" r="8"/><circle cx="488" cy="612" r="8"/>
+    </g>
+
+    <!-- Big Round Octopus Head / Mantle -->
+    <ellipse cx="400" cy="364" rx="154" ry="158" fill="url(#octoGrad)" stroke="#54229e" stroke-width="5"/>
+    <!-- Cute Light Spots on Forehead -->
+    <circle cx="322" cy="264" r="18" fill="#e8c7ff" opacity="0.55"/>
+    <circle cx="358" cy="240" r="11" fill="#e8c7ff" opacity="0.55"/>
+    <circle cx="478" cy="272" r="15" fill="#e8c7ff" opacity="0.5"/>
+
+    <!-- Big Expressive Sparkling Eyes -->
+    <ellipse cx="338" cy="378" rx="28" ry="32" fill="#ffffff"/>
+    <ellipse cx="342" cy="380" rx="18" ry="22" fill="#231633"/>
+    <circle cx="334" cy="369" r="7.5" fill="#ffffff"/>
+    <circle cx="349" cy="389" r="3.5" fill="#ffffff"/>
+
+    <ellipse cx="462" cy="378" rx="28" ry="32" fill="#ffffff"/>
+    <ellipse cx="458" cy="380" rx="18" ry="22" fill="#231633"/>
+    <circle cx="450" cy="369" r="7.5" fill="#ffffff"/>
+    <circle cx="465" cy="389" r="3.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="294" cy="422" rx="24" ry="14" fill="#ff94c2" opacity="0.76"/>
+    <ellipse cx="506" cy="422" rx="24" ry="14" fill="#ff94c2" opacity="0.76"/>
+
+    <!-- Big Joyful Smile -->
+    <path d="M358,434 Q400,474 442,434" fill="none" stroke="#3f177a" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M380,450 Q400,470 420,450 Z" fill="#ff7aa8"/>
+  </g>
+
+  <!-- Sparkling Bubbles -->
+  <g fill="#ffffff" fill-opacity="0.38" stroke="#ffffff" stroke-width="3">
+    <circle cx="195" cy="175" r="22"/><circle cx="228" cy="132" r="12"/>
+    <circle cx="614" cy="186" r="20"/><circle cx="580" cy="144" r="11"/>
+    <circle cx="136" cy="306" r="14"/><circle cx="668" cy="312" r="14"/>
+  </g>
+  <!-- Starfish on Sand -->
+  <g transform="translate(625, 728) rotate(14)">
+    <path d="M0,-30 L9,-9 L30,-8 L13,7 L19,28 L0,16 L-19,28 L-13,7 L-30,-8 L-9,-9 Z" fill="#ffbe3b" stroke="#cc7a14" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="-6" cy="-2" r="3" fill="#4a2810"/><circle cx="6" cy="-2" r="3" fill="#4a2810"/>
+    <path d="M-5,6 Q0,11 5,6" fill="none" stroke="#4a2810" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

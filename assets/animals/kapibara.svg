@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87dcff"/>
+      <stop offset="55%" stop-color="#dcf7ff"/>
+      <stop offset="100%" stop-color="#fff4d6"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ae8f5"/>
+      <stop offset="55%" stop-color="#45c4e0"/>
+      <stop offset="100%" stop-color="#2296bd"/>
+    </linearGradient>
+    <radialGradient id="capiFur" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#d9a56e"/>
+      <stop offset="58%" stop-color="#b37842"/>
+      <stop offset="100%" stop-color="#824e24"/>
+    </radialGradient>
+    <radialGradient id="capiSnout" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c48a54"/>
+      <stop offset="100%" stop-color="#8a562b"/>
+    </radialGradient>
+    <radialGradient id="yuzuOrange" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffd24d"/>
+      <stop offset="55%" stop-color="#ff9924"/>
+      <stop offset="100%" stop-color="#e0670b"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1b6075" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Fluffy Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(168, 118)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(625, 134) scale(0.8)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Lush Riverbank Bushes & Bamboo -->
+  <path d="M0,458 Q240,406 480,455 T800,438 L800,520 L0,520 Z" fill="#7ed665"/>
+  <g fill="#57bf52">
+    <circle cx="90" cy="435" r="76"/><circle cx="172" cy="452" r="56"/>
+    <circle cx="672" cy="438" r="78"/><circle cx="750" cy="455" r="62"/>
+  </g>
+
+  <!-- Sparkling River / Warm Spa Pond -->
+  <rect x="0" y="476" width="800" height="324" fill="url(#water)"/>
+  <g stroke="#bdf8ff" stroke-width="5" stroke-linecap="round" opacity="0.7" fill="none">
+    <path d="M64,538 Q120,528 176,538"/>
+    <path d="M604,548 Q668,536 732,548"/>
+    <ellipse cx="400" cy="650" rx="224" ry="44" stroke-dasharray="36 22"/>
+  </g>
+
+  <!-- Cute Floating Yellow Rubber Ducky on Left -->
+  <g transform="translate(152, 622)" filter="url(#drop)">
+    <ellipse cx="0" cy="16" rx="44" ry="26" fill="#ffe159" stroke="#cc8a14" stroke-width="3.5"/>
+    <circle cx="-18" cy="-12" r="24" fill="#ffe159" stroke="#cc8a14" stroke-width="3.5"/>
+    <ellipse cx="6" cy="18" rx="22" ry="12" fill="#ffd03b" stroke="#cc8a14" stroke-width="2.5"/>
+    <path d="M-38,-10 L-56,-4 L-38,2 Z" fill="#ff8f33" stroke="#bd560d" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="-24" cy="-16" r="4.5" fill="#222"/><circle cx="-26" cy="-18" r="1.8" fill="#fff"/>
+  </g>
+
+  <!-- Floating Orange Tangerine (Mandalina!) in the Water on Right -->
+  <g transform="translate(658, 636)" filter="url(#drop)">
+    <circle r="32" fill="url(#yuzuOrange)" stroke="#b34d07" stroke-width="3.5"/>
+    <path d="M0,-30 Q16,-48 28,-32 Q12,-24 0,-30 Z" fill="#5cc752" stroke="#2c7a26" stroke-width="2.5"/>
+    <ellipse cx="-10" cy="-10" rx="8" ry="5" transform="rotate(-30 -10 -10)" fill="#ffffff" opacity="0.45"/>
+  </g>
+
+  <!-- Adorable Chill Smiling Baby Capybara (Kapibara) -->
+  <g filter="url(#drop)">
+    <!-- Plump Cozy Capybara Body Sitting in Pond -->
+    <ellipse cx="400" cy="542" rx="168" ry="126" fill="url(#capiFur)" stroke="#5c3416" stroke-width="5"/>
+    <!-- Front Cute Paws Resting in Water -->
+    <ellipse cx="316" cy="628" rx="44" ry="26" fill="#9c6332" stroke="#5c3416" stroke-width="4"/>
+    <ellipse cx="484" cy="628" rx="44" ry="26" fill="#9c6332" stroke="#5c3416" stroke-width="4"/>
+
+    <!-- Cute Rounded Small Capybara Ears -->
+    <ellipse cx="292" cy="276" rx="30" ry="34" transform="rotate(-24 292 276)" fill="url(#capiFur)" stroke="#5c3416" stroke-width="4.5"/>
+    <ellipse cx="294" cy="278" rx="16" ry="20" transform="rotate(-24 294 278)" fill="#f0b4a8"/>
+    <ellipse cx="508" cy="276" rx="30" ry="34" transform="rotate(24 508 276)" fill="url(#capiFur)" stroke="#5c3416" stroke-width="4.5"/>
+    <ellipse cx="506" cy="278" rx="16" ry="20" transform="rotate(24 506 278)" fill="#f0b4a8"/>
+
+    <!-- Iconic Chubby Rounded-Square Capybara Head -->
+    <rect x="266" y="254" width="268" height="220" rx="108" fill="url(#capiFur)" stroke="#5c3416" stroke-width="5"/>
+
+    <!-- Iconic Broad Cute Capybara Snout -->
+    <rect x="330" y="346" width="140" height="106" rx="52" fill="url(#capiSnout)" stroke="#5c3416" stroke-width="4"/>
+    <!-- Cute Wide Nostrils -->
+    <ellipse cx="364" cy="382" rx="10" ry="7" transform="rotate(-14 364 382)" fill="#42220d"/>
+    <ellipse cx="436" cy="382" rx="10" ry="7" transform="rotate(14 436 382)" fill="#42220d"/>
+    <!-- Iconic Peaceful Happy "ω" Capybara Smile -->
+    <path d="M366,418 Q383,436 400,418 Q417,436 434,418" fill="none" stroke="#42220d" stroke-width="5" stroke-linecap="round"/>
+    <line x1="400" y1="398" x2="400" y2="418" stroke="#42220d" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Cozy Happy Sparkling Eyes -->
+    <circle cx="316" cy="348" r="19" fill="#2e1a0e"/>
+    <circle cx="310" cy="341" r="6.5" fill="#ffffff"/>
+    <circle cx="322" cy="354" r="3" fill="#ffffff"/>
+
+    <circle cx="484" cy="348" r="19" fill="#2e1a0e"/>
+    <circle cx="478" cy="341" r="6.5" fill="#ffffff"/>
+    <circle cx="490" cy="354" r="3" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="296" cy="386" rx="22" ry="13" fill="#ff94b2" opacity="0.7"/>
+    <ellipse cx="504" cy="386" rx="22" ry="13" fill="#ff94b2" opacity="0.7"/>
+
+    <!-- ICONIC BRIGHT ORANGE TANGERINE BALANCED ON CAPYBARA'S HEAD! -->
+    <g transform="translate(400, 212)">
+      <ellipse cx="0" cy="40" rx="34" ry="8" fill="#5c3416" opacity="0.32"/>
+      <circle r="44" fill="url(#yuzuOrange)" stroke="#b34d07" stroke-width="4.5"/>
+      <path d="M0,-42 Q-4,-58 4,-62" fill="none" stroke="#633a18" stroke-width="5" stroke-linecap="round"/>
+      <path d="M4,-50 Q32,-70 42,-46 Q20,-34 4,-50 Z" fill="#5ec454" stroke="#2c7a26" stroke-width="3.5" stroke-linejoin="round"/>
+      <ellipse cx="-14" cy="-14" rx="12" ry="7" transform="rotate(-28 -14 -14)" fill="#ffffff" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Gentle Water Ripple Ring Overlapping Bottom of Capybara -->
+  <path d="M222,638 Q400,676 578,638" fill="none" stroke="#d8fbff" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Cute Pink Water Lily on Bottom Left -->
+  <g transform="translate(122, 732) scale(0.95)">
+    <circle cx="0" cy="-16" r="12" fill="#ff94c2"/><circle cx="15" cy="-5" r="12" fill="#ff94c2"/>
+    <circle cx="9" cy="13" r="12" fill="#ff94c2"/><circle cx="-9" cy="13" r="12" fill="#ff94c2"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ff94c2"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#85d8ff"/>
+      <stop offset="55%" stop-color="#dcf5ff"/>
+      <stop offset="100%" stop-color="#fff4c9"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ae067"/>
+      <stop offset="100%" stop-color="#48a842"/>
+    </linearGradient>
+    <radialGradient id="dinoGreen" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#98f09c"/>
+      <stop offset="55%" stop-color="#52cf72"/>
+      <stop offset="100%" stop-color="#2da354"/>
+    </radialGradient>
+    <radialGradient id="dinoBelly" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff9b8"/>
+      <stop offset="100%" stop-color="#d8f089"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#276335" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Rainbow -->
+  <g fill="none" stroke-linecap="round" opacity="0.65">
+    <path d="M50,420 A240,240 0 0,1 510,330" stroke="#ff8a8a" stroke-width="16"/>
+    <path d="M66,426 A224,224 0 0,1 500,342" stroke="#ffc36d" stroke-width="16"/>
+    <path d="M82,432 A208,208 0 0,1 490,354" stroke="#fff07c" stroke-width="16"/>
+    <path d="M98,438 A192,192 0 0,1 480,366" stroke="#8be89e" stroke-width="16"/>
+    <path d="M114,444 A176,176 0 0,1 470,378" stroke="#85d2ff" stroke-width="16"/>
+  </g>
+
+  <!-- Friendly Prehistoric Volcano with Fluffy Puff Cloud on Right -->
+  <g transform="translate(650, 390)">
+    <g fill="#ffffff" opacity="0.88">
+      <circle cx="0" cy="-165" r="28"/><circle cx="30" cy="-190" r="34"/><circle cx="-22" cy="-185" r="24"/>
+    </g>
+    <polygon points="-130,110 -38,-110 38,-110 130,110" fill="#a87c66" stroke="#704d3c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-38,-110 Q0,-92 38,-110 L26,-78 Q0,-64 -26,-78 Z" fill="#ff7a4d"/>
+  </g>
+
+  <!-- Prehistoric Palm Tree Left -->
+  <g transform="translate(115, 365)">
+    <path d="M-12,175 Q-22,70 10,-40" fill="none" stroke="#a66f3e" stroke-width="24" stroke-linecap="round"/>
+    <g fill="#56bf54" stroke="#2d8231" stroke-width="3">
+      <path d="M10,-40 Q-72,-92 -104,-34 Q-44,-14 10,-40 Z"/>
+      <path d="M10,-40 Q-48,-126 18,-122 Q34,-78 10,-40 Z"/>
+      <path d="M10,-40 Q88,-96 116,-36 Q56,-14 10,-40 Z"/>
+      <path d="M10,-40 Q68,-14 94,34 Q36,24 10,-40 Z"/>
+    </g>
+  </g>
+
+  <!-- Prehistoric Green Hills -->
+  <path d="M0,492 Q240,445 480,492 T800,475 L800,800 L0,800 Z" fill="#a5e878"/>
+  <path d="M0,552 Q360,510 800,550 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="408" cy="672" rx="188" ry="30" fill="#236b28" opacity="0.34"/>
+
+  <!-- Adorable Smiling Baby Dinosaur -->
+  <g filter="url(#drop)">
+    <!-- Cute Orange Back Plates Along Spine & Tail! -->
+    <g fill="#ff9f43" stroke="#b85614" stroke-width="4" stroke-linejoin="round">
+      <path d="M368,214 L394,186 L408,224 Z"/>
+      <path d="M392,256 L426,238 L424,276 Z"/>
+      <path d="M402,306 L438,296 L430,334 Z"/>
+      <path d="M416,364 L452,354 L444,394 Z"/>
+      <path d="M468,402 L500,378 L508,418 Z"/>
+      <path d="M526,442 L560,424 L562,462 Z"/>
+    </g>
+
+    <!-- Back Legs -->
+    <rect x="296" y="544" width="66" height="122" rx="30" fill="#3bb55f" stroke="#1e7538" stroke-width="4.5"/>
+    <rect x="466" y="544" width="66" height="122" rx="30" fill="#3bb55f" stroke="#1e7538" stroke-width="4.5"/>
+
+    <!-- Plump Body & Curving Tail -->
+    <path d="M474,474 C554,486 632,534 654,598 C600,626 516,608 456,574 Z" fill="url(#dinoGreen)" stroke="#1e7538" stroke-width="4.5" stroke-linejoin="round"/>
+    <ellipse cx="416" cy="516" rx="142" ry="110" fill="url(#dinoGreen)" stroke="#1e7538" stroke-width="4.5"/>
+    <ellipse cx="390" cy="542" rx="92" ry="74" fill="url(#dinoBelly)"/>
+
+    <!-- Cute Darker Green Spots on Hip -->
+    <circle cx="496" cy="488" r="18" fill="#33ab56" opacity="0.65"/>
+    <circle cx="526" cy="526" r="12" fill="#33ab56" opacity="0.65"/>
+    <circle cx="464" cy="524" r="10" fill="#33ab56" opacity="0.65"/>
+
+    <!-- Front Legs with Cute Round Toenails -->
+    <rect x="318" y="556" width="70" height="118" rx="32" fill="url(#dinoGreen)" stroke="#1e7538" stroke-width="4.5"/>
+    <rect x="438" y="556" width="70" height="118" rx="32" fill="url(#dinoGreen)" stroke="#1e7538" stroke-width="4.5"/>
+    <g fill="#fff8d6" stroke="#1e7538" stroke-width="2.5">
+      <path d="M330,668 A10,10 0 0,1 350,668 Z"/><path d="M354,670 A10,10 0 0,1 374,670 Z"/>
+      <path d="M450,668 A10,10 0 0,1 470,668 Z"/><path d="M474,670 A10,10 0 0,1 494,670 Z"/>
+    </g>
+
+    <!-- Long Friendly Dino Neck -->
+    <path d="M312,462 C294,386 306,294 336,246" fill="none" stroke="#1e7538" stroke-width="84" stroke-linecap="round"/>
+    <path d="M312,462 C294,386 306,294 336,246" fill="none" stroke="url(#dinoGreen)" stroke-width="75" stroke-linecap="round"/>
+
+    <!-- Big Cute Dino Head -->
+    <ellipse cx="304" cy="264" rx="116" ry="88" fill="url(#dinoGreen)" stroke="#1e7538" stroke-width="4.5"/>
+    <!-- Blend neck -->
+    <ellipse cx="328" cy="340" rx="44" ry="54" fill="url(#dinoGreen)"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="268" cy="248" r="24" fill="#ffffff"/>
+    <circle cx="266" cy="250" r="15" fill="#1e2920"/>
+    <circle cx="260" cy="242" r="6" fill="#ffffff"/>
+    <circle cx="272" cy="257" r="2.8" fill="#ffffff"/>
+
+    <circle cx="348" cy="248" r="24" fill="#ffffff"/>
+    <circle cx="346" cy="250" r="15" fill="#1e2920"/>
+    <circle cx="340" cy="242" r="6" fill="#ffffff"/>
+    <circle cx="352" cy="257" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks & Nostrils -->
+    <ellipse cx="234" cy="284" rx="20" ry="12" fill="#ff94b2" opacity="0.7"/>
+    <ellipse cx="378" cy="284" rx="20" ry="12" fill="#ff94b2" opacity="0.7"/>
+    <circle cx="222" cy="264" r="4.5" fill="#1e7538"/>
+
+    <!-- Big Happy Dino Smile -->
+    <path d="M236,304 Q298,342 356,304" fill="none" stroke="#17592b" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M276,320 Q298,340 320,320 Z" fill="#ff82a9"/>
+  </g>
+
+  <!-- Big Lush Ferns in Foreground -->
+  <g fill="#3ba33e" stroke="#226e26" stroke-width="3">
+    <path d="M40,765 Q75,665 152,658 Q112,728 40,765 Z"/>
+    <path d="M760,765 Q725,665 648,658 Q688,728 760,765 Z"/>
+  </g>
+</svg>

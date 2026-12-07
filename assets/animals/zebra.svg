@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7cd4ff"/>
+      <stop offset="60%" stop-color="#d4f3ff"/>
+      <stop offset="100%" stop-color="#fff4c9"/>
+    </linearGradient>
+    <linearGradient id="savanna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4e86b"/>
+      <stop offset="55%" stop-color="#9ad455"/>
+      <stop offset="100%" stop-color="#69b543"/>
+    </linearGradient>
+    <radialGradient id="zWhite" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#f2f4f8"/>
+      <stop offset="100%" stop-color="#d9dfea"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#425c24" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(580, 118)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="12" cy="-12" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(260, 130) scale(0.75)">
+      <ellipse cx="0" cy="14" rx="70" ry="26"/><circle cx="-26" cy="-4" r="30"/>
+      <circle cx="14" cy="-10" r="36"/><circle cx="46" cy="4" r="24"/>
+    </g>
+  </g>
+
+  <!-- Savanna Acacia Tree Left -->
+  <g transform="translate(125, 340)">
+    <path d="M-14,160 Q-4,70 -38,-40 M-8,80 Q28,20 56,-36" fill="none" stroke="#8f5c34" stroke-width="20" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-58" rx="94" ry="38" fill="#6bc251" stroke="#459433" stroke-width="3.5"/>
+    <ellipse cx="48" cy="-48" rx="80" ry="32" fill="#7ed45f" stroke="#459433" stroke-width="3.5"/>
+    <ellipse cx="8" cy="-80" rx="68" ry="28" fill="#8ee36f"/>
+  </g>
+
+  <!-- Savanna Hills -->
+  <path d="M0,485 Q240,435 480,482 T800,462 L800,800 L0,800 Z" fill="#ddf081"/>
+  <path d="M0,535 Q380,492 800,535 L800,800 L0,800 Z" fill="url(#savanna)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="416" cy="676" rx="176" ry="28" fill="#3a7328" opacity="0.34"/>
+
+  <!-- Cute Baby Zebra -->
+  <g filter="url(#drop)">
+    <!-- Cute Swishing Tail -->
+    <path d="M544,492 Q615,498 622,556" fill="none" stroke="#e8ecf2" stroke-width="14" stroke-linecap="round"/>
+    <path d="M614,552 Q606,588 632,596 Q650,578 632,548 Z" fill="#2c2d38"/>
+
+    <!-- Back Legs -->
+    <rect x="304" y="535" width="44" height="130" rx="20" fill="#e6eaf0" stroke="#363947" stroke-width="4"/>
+    <rect x="478" y="535" width="44" height="130" rx="20" fill="#e6eaf0" stroke="#363947" stroke-width="4"/>
+    <rect x="304" y="638" width="44" height="28" rx="10" fill="#2c2d38"/>
+    <rect x="478" y="638" width="44" height="28" rx="10" fill="#2c2d38"/>
+
+    <!-- Plump Striped Body -->
+    <ellipse cx="424" cy="500" rx="134" ry="96" fill="url(#zWhite)" stroke="#363947" stroke-width="4.5"/>
+    <!-- Body Stripes -->
+    <g fill="#2e303d">
+      <path d="M352,418 Q366,466 346,512 Q378,472 374,414 Z"/>
+      <path d="M396,406 Q414,474 394,536 Q428,480 420,404 Z"/>
+      <path d="M446,408 Q462,472 444,530 Q476,478 470,412 Z"/>
+      <path d="M494,424 Q508,472 492,516 Q522,476 514,434 Z"/>
+    </g>
+
+    <!-- Front Legs with Stripes & Hooves -->
+    <rect x="336" y="544" width="46" height="132" rx="20" fill="url(#zWhite)" stroke="#363947" stroke-width="4"/>
+    <rect x="444" y="544" width="46" height="132" rx="20" fill="url(#zWhite)" stroke="#363947" stroke-width="4"/>
+    <path d="M338,574 L376,584 L338,592 Z M338,608 L374,616 L338,624 Z" fill="#2e303d"/>
+    <path d="M446,574 L484,584 L446,592 Z M446,608 L482,616 L446,624 Z" fill="#2e303d"/>
+    <rect x="336" y="648" width="46" height="28" rx="10" fill="#2c2d38"/>
+    <rect x="444" y="648" width="46" height="28" rx="10" fill="#2c2d38"/>
+
+    <!-- Neck & Spiky Striped Mane -->
+    <path d="M366,246 L396,236 L388,266 L418,262 L404,294 L434,296 L414,332 L440,344 L416,376 L432,402 L386,412 Z" fill="#2c2d38"/>
+    <path d="M312,350 L398,358 L412,482 L318,468 Z" fill="url(#zWhite)" stroke="#363947" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M324,386 L396,396 L398,412 L322,404 Z" fill="#2e303d"/>
+    <path d="M322,426 L402,436 L404,452 L320,444 Z" fill="#2e303d"/>
+
+    <!-- Cute Ears -->
+    <path d="M276,226 C252,164 294,152 318,214 Z" fill="url(#zWhite)" stroke="#363947" stroke-width="4.5"/>
+    <path d="M286,216 C272,182 294,178 308,212 Z" fill="#ffb8cc"/>
+    <path d="M372,226 C396,164 354,152 330,214 Z" fill="url(#zWhite)" stroke="#363947" stroke-width="4.5"/>
+    <path d="M362,216 C376,182 354,178 340,212 Z" fill="#ffb8cc"/>
+
+    <!-- Zebra Head -->
+    <ellipse cx="326" cy="296" rx="94" ry="96" fill="url(#zWhite)" stroke="#363947" stroke-width="4.5"/>
+    <!-- Forehead Stripes -->
+    <path d="M300,206 Q326,244 352,206 L340,248 L326,228 L312,248 Z" fill="#2e303d"/>
+    <path d="M236,272 L276,282 L238,294 Z" fill="#2e303d"/>
+    <path d="M416,272 L376,282 L414,294 Z" fill="#2e303d"/>
+
+    <!-- Cute Soft Grey Muzzle -->
+    <ellipse cx="326" cy="348" rx="64" ry="44" fill="#6e7385" stroke="#363947" stroke-width="4"/>
+    <ellipse cx="304" cy="336" rx="9" ry="6" fill="#2c2d38"/>
+    <ellipse cx="348" cy="336" rx="9" ry="6" fill="#2c2d38"/>
+    <path d="M294,364 Q326,390 358,364" fill="none" stroke="#2c2d38" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Big Sparkling Eyes -->
+    <ellipse cx="284" cy="292" rx="20" ry="24" fill="#ffffff"/>
+    <ellipse cx="287" cy="294" rx="13" ry="17" fill="#232026"/>
+    <circle cx="281" cy="285" r="5.5" fill="#ffffff"/>
+    <circle cx="293" cy="301" r="2.5" fill="#ffffff"/>
+
+    <ellipse cx="368" cy="292" rx="20" ry="24" fill="#ffffff"/>
+    <ellipse cx="365" cy="294" rx="13" ry="17" fill="#232026"/>
+    <circle cx="359" cy="285" r="5.5" fill="#ffffff"/>
+    <circle cx="371" cy="301" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="256" cy="326" rx="18" ry="11" fill="#ff94b2" opacity="0.68"/>
+    <ellipse cx="396" cy="326" rx="18" ry="11" fill="#ff94b2" opacity="0.68"/>
+  </g>
+
+  <!-- Savanna Wildflowers & Butterfly -->
+  <g transform="translate(132, 692)">
+    <circle cx="0" cy="-16" r="12" fill="#ff7a59"/><circle cx="15" cy="-5" r="12" fill="#ff7a59"/>
+    <circle cx="9" cy="13" r="12" fill="#ff7a59"/><circle cx="-9" cy="13" r="12" fill="#ff7a59"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ff7a59"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+  <g transform="translate(682, 706) scale(0.9)">
+    <circle cx="0" cy="-16" r="12" fill="#ffe159"/><circle cx="15" cy="-5" r="12" fill="#ffe159"/>
+    <circle cx="9" cy="13" r="12" fill="#ffe159"/><circle cx="-9" cy="13" r="12" fill="#ffe159"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffe159"/><circle cx="0" cy="0" r="9" fill="#ff7a59"/>
+  </g>
+  <g transform="translate(644, 290) rotate(14)">
+    <ellipse cx="-16" cy="-7" rx="16" ry="12" fill="#ff85b3" stroke="#c94a82" stroke-width="2.5"/>
+    <ellipse cx="16" cy="-7" rx="16" ry="12" fill="#ff85b3" stroke="#c94a82" stroke-width="2.5"/>
+    <ellipse cx="-12" cy="9" rx="11" ry="8" fill="#ffe159" stroke="#c94a82" stroke-width="2"/>
+    <ellipse cx="12" cy="9" rx="11" ry="8" fill="#ffe159" stroke="#c94a82" stroke-width="2"/>
+    <ellipse cx="0" cy="2" rx="4" ry="14" fill="#4a2e3e"/>
+  </g>
+</svg>

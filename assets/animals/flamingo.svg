@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd1dc"/>
+      <stop offset="45%" stop-color="#fff0c9"/>
+      <stop offset="100%" stop-color="#b8f0ff"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ce8f5"/>
+      <stop offset="55%" stop-color="#3cc7e3"/>
+      <stop offset="100%" stop-color="#229ec4"/>
+    </linearGradient>
+    <radialGradient id="flamPink" cx="40%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffc7de"/>
+      <stop offset="55%" stop-color="#ff85b3"/>
+      <stop offset="100%" stop-color="#e3568d"/>
+    </radialGradient>
+    <radialGradient id="flamWing" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff9ec4"/>
+      <stop offset="100%" stop-color="#d6427b"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1d6c85" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Pastel Tropical Sunset Sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Warm Setting Sun -->
+  <circle cx="655" cy="145" r="85" fill="#ffe17d" opacity="0.5"/>
+  <circle cx="655" cy="145" r="54" fill="#ffd966"/>
+
+  <!-- Soft Clouds -->
+  <g fill="#ffffff" opacity="0.88">
+    <g transform="translate(175, 132)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Tropical Palm Leaves on Corners -->
+  <g fill="#5ec468" stroke="#31873c" stroke-width="3">
+    <path d="M-20,90 Q110,20 220,105 Q105,175 -20,90 Z"/>
+    <path d="M-20,210 Q90,165 180,235 Q85,280 -20,210 Z"/>
+    <path d="M820,275 Q700,210 605,285 Q705,345 820,275 Z"/>
+  </g>
+
+  <!-- Distant Sandy Island -->
+  <path d="M0,470 Q160,425 320,475 L0,475 Z" fill="#ffe39e"/>
+  <path d="M540,475 Q680,432 800,468 L800,475 Z" fill="#ffe39e"/>
+
+  <!-- Sparkling Turquoise Lagoon -->
+  <rect x="0" y="472" width="800" height="328" fill="url(#lagoon)"/>
+  <g stroke="#b8f7ff" stroke-width="5" stroke-linecap="round" opacity="0.65" fill="none">
+    <path d="M75,540 Q135,530 195,540"/>
+    <path d="M590,552 Q660,540 730,552"/>
+    <ellipse cx="408" cy="706" rx="110" ry="20"/>
+    <ellipse cx="408" cy="706" rx="165" ry="30" stroke-dasharray="28 20"/>
+  </g>
+
+  <!-- Cute Baby Flamingo Standing on One Leg -->
+  <g filter="url(#drop)">
+    <!-- Long Pink Legs (Classic Flamingo Pose!) -->
+    <g stroke="#d6427b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="408" y1="528" x2="408" y2="704"/>
+      <path d="M380,704 L408,696 L436,704"/>
+      <!-- Bent Second Leg -->
+      <path d="M446,522 L486,608 L412,616"/>
+    </g>
+    <g stroke="#ff99bf" stroke-width="6" stroke-linecap="round" fill="none">
+      <line x1="408" y1="532" x2="408" y2="696"/>
+      <path d="M446,526 L484,606 L416,614"/>
+    </g>
+
+    <!-- Plump Heart-Like Pink Body -->
+    <ellipse cx="424" cy="466" rx="134" ry="96" fill="url(#flamPink)" stroke="#bd3368" stroke-width="4.5"/>
+    <!-- Cute Tail Feathers -->
+    <path d="M544,442 Q598,424 584,468 Q604,484 552,494 Z" fill="url(#flamPink)" stroke="#bd3368" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Graceful Curved S-Neck -->
+    <path d="M332,456 C272,418 266,312 318,266 C348,240 374,242 384,264" fill="none" stroke="#bd3368" stroke-width="58" stroke-linecap="round"/>
+    <path d="M332,456 C272,418 266,312 318,266 C348,240 374,242 384,264" fill="none" stroke="url(#flamPink)" stroke-width="49" stroke-linecap="round"/>
+
+    <!-- Pretty Layered Pink Wing -->
+    <path d="M384,412 C486,406 534,466 498,518 C456,544 374,514 372,454 Z" fill="url(#flamWing)" stroke="#bd3368" stroke-width="4"/>
+    <path d="M412,446 Q466,456 484,486" fill="none" stroke="#ffd1e3" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M404,474 Q454,482 470,504" fill="none" stroke="#ffd1e3" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Cute Round Flamingo Head -->
+    <circle cx="378" cy="242" r="78" fill="url(#flamPink)" stroke="#bd3368" stroke-width="4.5"/>
+    <!-- Cute Head Feather Tuft -->
+    <path d="M362,166 Q350,132 378,150 Q396,126 402,164" fill="url(#flamPink)" stroke="#bd3368" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Classic Curved Flamingo Beak (White & Black Tip) -->
+    <path d="M438,228 C488,226 516,256 508,298 C494,292 480,278 468,274 L436,266 Z" fill="#fff5e6" stroke="#bd3368" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M482,248 C504,258 514,276 508,298 C494,292 484,282 474,276 Z" fill="#2d2938"/>
+
+    <!-- Big Sparkling Eye -->
+    <circle cx="394" cy="234" r="22" fill="#ffffff"/>
+    <circle cx="398" cy="236" r="14" fill="#2a1d26"/>
+    <circle cx="392" cy="228" r="5.5" fill="#ffffff"/>
+    <circle cx="403" cy="242" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheek & Sweet Smile -->
+    <ellipse cx="372" cy="268" rx="18" ry="11" fill="#ff5c93" opacity="0.58"/>
+    <path d="M412,268 Q432,278 446,264" fill="none" stroke="#992452" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Tropical Flowers & Cute Starfish -->
+  <g transform="translate(152, 668)">
+    <circle cx="0" cy="-18" r="14" fill="#ff85b3"/><circle cx="17" cy="-6" r="14" fill="#ff85b3"/>
+    <circle cx="11" cy="14" r="14" fill="#ff85b3"/><circle cx="-11" cy="14" r="14" fill="#ff85b3"/>
+    <circle cx="-17" cy="-6" r="14" fill="#ff85b3"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+  <g transform="translate(658, 678) rotate(12)">
+    <path d="M0,-30 L9,-9 L30,-8 L13,7 L19,28 L0,16 L-19,28 L-13,7 L-30,-8 L-9,-9 Z" fill="#ffad42" stroke="#cc6b18" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="-6" cy="-2" r="3" fill="#4a2810"/><circle cx="6" cy="-2" r="3" fill="#4a2810"/>
+    <path d="M-5,6 Q0,11 5,6" fill="none" stroke="#4a2810" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

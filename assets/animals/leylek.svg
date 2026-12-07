@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78d0ff"/>
+      <stop offset="60%" stop-color="#d4f3ff"/>
+      <stop offset="100%" stop-color="#fff8d9"/>
+    </linearGradient>
+    <radialGradient id="storkWhite" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f5f7fa"/>
+      <stop offset="100%" stop-color="#d8e0eb"/>
+    </radialGradient>
+    <linearGradient id="redBeak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#e03e24"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#3a5975" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Cheerful Sun -->
+  <circle cx="128" cy="122" r="82" fill="#ffe678" opacity="0.45"/>
+  <circle cx="128" cy="122" r="50" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+
+  <!-- Fluffy Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(595, 118)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(328, 138) scale(0.76)">
+      <ellipse cx="0" cy="14" rx="70" ry="26"/><circle cx="-26" cy="-4" r="30"/>
+      <circle cx="14" cy="-10" r="36"/><circle cx="46" cy="4" r="24"/>
+    </g>
+  </g>
+
+  <!-- Rolling Green Countryside Hills -->
+  <path d="M0,560 Q220,505 460,552 T800,535 L800,800 L0,800 Z" fill="#92de6c"/>
+  <path d="M0,628 Q360,590 800,625 L800,800 L0,800 Z" fill="#63bf4b"/>
+
+  <!-- Cozy Countryside Red Tile Roof Chimney & Twig Nest -->
+  <g>
+    <!-- Red Roof Slope in Background -->
+    <polygon points="80,800 320,675 720,800" fill="#eb6c52" stroke="#b33f29" stroke-width="4.5"/>
+    <!-- Chimney -->
+    <rect x="275" y="618" width="246" height="182" rx="8" fill="#d97b59" stroke="#8f442a" stroke-width="4.5"/>
+    <line x1="278" y1="670" x2="518" y2="670" stroke="#9e5034" stroke-width="4"/>
+    <line x1="278" y1="726" x2="518" y2="726" stroke="#9e5034" stroke-width="4"/>
+    <!-- Cozy Woven Twig Stork Nest -->
+    <path d="M236,596 C236,668 560,668 560,596 C510,618 286,618 236,596 Z" fill="#b37842" stroke="#6e431d" stroke-width="4.5"/>
+    <ellipse cx="398" cy="596" rx="160" ry="30" fill="#c98e55" stroke="#6e431d" stroke-width="4"/>
+    <g stroke="#6e431d" stroke-width="4" stroke-linecap="round">
+      <line x1="262" y1="612" x2="365" y2="634"/>
+      <line x1="425" y1="636" x2="532" y2="612"/>
+      <line x1="330" y1="628" x2="465" y2="626"/>
+    </g>
+  </g>
+
+  <!-- Cute Friendly White Stork (Leylek) -->
+  <g filter="url(#drop)">
+    <!-- Long Red-Orange Stork Legs -->
+    <g stroke="#e84a2a" stroke-width="14" stroke-linecap="round">
+      <line x1="378" y1="454" x2="378" y2="604"/>
+      <line x1="432" y1="454" x2="444" y2="602"/>
+    </g>
+    <g stroke="#ff8266" stroke-width="5" stroke-linecap="round">
+      <line x1="378" y1="458" x2="378" y2="598"/>
+      <line x1="432" y1="458" x2="444" y2="596"/>
+    </g>
+
+    <!-- Plump White Stork Body -->
+    <ellipse cx="404" cy="408" rx="134" ry="96" fill="url(#storkWhite)" stroke="#7c8da6" stroke-width="4.5"/>
+
+    <!-- Iconic Black Wingtip Tail Feathers -->
+    <path d="M498,374 C554,376 594,414 584,458 C544,474 494,454 474,424 Z" fill="#2c3142" stroke="#181b26" stroke-width="4" stroke-linejoin="round"/>
+    <!-- White Upper Wing with Black Lower Feathers -->
+    <path d="M352,356 C446,348 518,396 508,452 C456,478 358,456 346,396 Z" fill="#f7f9fc" stroke="#7c8da6" stroke-width="4"/>
+    <path d="M438,412 C484,404 516,422 508,452 C474,468 434,462 414,448 Z" fill="#2c3142"/>
+
+    <!-- Long Graceful White Neck -->
+    <path d="M326,388 C294,344 294,264 336,232" fill="none" stroke="#7c8da6" stroke-width="64" stroke-linecap="round"/>
+    <path d="M326,388 C294,344 294,264 336,232" fill="none" stroke="url(#storkWhite)" stroke-width="55" stroke-linecap="round"/>
+
+    <!-- Round Stork Head -->
+    <circle cx="352" cy="216" r="76" fill="url(#storkWhite)" stroke="#7c8da6" stroke-width="4.5"/>
+    <!-- Cute Tuft on Head -->
+    <path d="M332,144 Q324,112 350,130 Q368,108 372,142" fill="url(#storkWhite)" stroke="#7c8da6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Long Pointed Red-Orange Stork Beak -->
+    <path d="M412,196 L588,224 L412,248 Z" fill="url(#redBeak)" stroke="#ad2813" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="418" y1="224" x2="554" y2="224" stroke="#ad2813" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Big Sparkling Friendly Eye -->
+    <circle cx="374" cy="206" r="22" fill="#ffffff" stroke="#7c8da6" stroke-width="2.5"/>
+    <circle cx="378" cy="208" r="14" fill="#21222e"/>
+    <circle cx="372" cy="200" r="5.5" fill="#ffffff"/>
+    <circle cx="383" cy="214" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheek -->
+    <ellipse cx="354" cy="240" rx="18" ry="11" fill="#ff94b2" opacity="0.68"/>
+  </g>
+
+  <!-- Cheerful Red Poppies on Hillside -->
+  <g transform="translate(122, 692)">
+    <circle cx="0" cy="-16" r="13" fill="#ff595e"/><circle cx="15" cy="-5" r="13" fill="#ff595e"/>
+    <circle cx="10" cy="13" r="13" fill="#ff595e"/><circle cx="-10" cy="13" r="13" fill="#ff595e"/>
+    <circle cx="-15" cy="-5" r="13" fill="#ff595e"/><circle cx="0" cy="0" r="8" fill="#2b2d42"/>
+  </g>
+  <g transform="translate(686, 684) scale(0.92)">
+    <circle cx="0" cy="-16" r="13" fill="#ff595e"/><circle cx="15" cy="-5" r="13" fill="#ff595e"/>
+    <circle cx="10" cy="13" r="13" fill="#ff595e"/><circle cx="-10" cy="13" r="13" fill="#ff595e"/>
+    <circle cx="-15" cy="-5" r="13" fill="#ff595e"/><circle cx="0" cy="0" r="8" fill="#2b2d42"/>
+  </g>
+</svg>

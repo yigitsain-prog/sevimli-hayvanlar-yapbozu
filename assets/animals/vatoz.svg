@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ce8ff"/>
+      <stop offset="48%" stop-color="#2bb8e6"/>
+      <stop offset="100%" stop-color="#1479b8"/>
+    </linearGradient>
+    <radialGradient id="rayTop" cx="44%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#a8d8ff"/>
+      <stop offset="55%" stop-color="#64a4f0"/>
+      <stop offset="100%" stop-color="#3e6cc4"/>
+    </radialGradient>
+    <radialGradient id="rayBelly" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#e8f7ff"/>
+      <stop offset="100%" stop-color="#b5defa"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0d4a78" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Sparkling Underwater Reef Background -->
+  <rect width="800" height="800" fill="url(#ocean)"/>
+
+  <!-- Underwater Sunbeams from Surface -->
+  <polygon points="100,0 260,0 440,560 220,560" fill="#d6fbff" opacity="0.24"/>
+  <polygon points="420,0 600,0 740,540 500,540" fill="#d6fbff" opacity="0.22"/>
+
+  <!-- Sandy Ocean Floor -->
+  <path d="M0,665 Q210,618 440,662 T800,645 L800,800 L0,800 Z" fill="#ffe19c"/>
+  <path d="M0,715 Q360,685 800,722 L800,800 L0,800 Z" fill="#f5cc78"/>
+
+  <!-- Colorful Seaweed & Corals -->
+  <g stroke-linecap="round">
+    <!-- Left Seaweed -->
+    <path d="M84,720 Q56,645 90,578 Q116,518 82,455" fill="none" stroke="#3ec47a" stroke-width="20"/>
+    <path d="M134,730 Q158,665 130,600 Q106,545 138,495" fill="none" stroke="#5ed98e" stroke-width="16"/>
+    <!-- Right Pink Coral -->
+    <path d="M704,720 L704,585 M704,648 Q656,620 650,572 M704,630 Q748,600 756,556" fill="none" stroke="#ff7aa8" stroke-width="22"/>
+    <path d="M704,720 L704,585 M704,648 Q656,620 650,572 M704,630 Q748,600 756,556" fill="none" stroke="#ffa8c7" stroke-width="10"/>
+  </g>
+
+  <!-- Cute Little Yellow Reef Fish -->
+  <g transform="translate(158, 195)">
+    <ellipse cx="0" cy="0" rx="34" ry="22" fill="#ffe159" stroke="#cc8a14" stroke-width="3"/>
+    <polygon points="-28,0 -50,-16 -50,16" fill="#ffad3b" stroke="#cc8a14" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="14" cy="-4" r="5" fill="#ffffff"/><circle cx="15" cy="-4" r="2.8" fill="#222"/>
+    <path d="M10,6 Q18,12 24,6" fill="none" stroke="#8a5408" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(658, 224) scale(0.85)">
+    <ellipse cx="0" cy="0" rx="34" ry="22" fill="#ff8f59" stroke="#b84a18" stroke-width="3"/>
+    <polygon points="28,0 50,-16 50,16" fill="#ff6b6b" stroke="#b84a18" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="-14" cy="-4" r="5" fill="#ffffff"/><circle cx="-15" cy="-4" r="2.8" fill="#222"/>
+  </g>
+
+  <!-- Adorable Smiling Baby Stingray (Vatoz) -->
+  <g filter="url(#drop)">
+    <!-- Long Graceful Flowing Tail -->
+    <path d="M408,522 C432,598 486,626 538,602 C572,586 592,606 584,634" fill="none" stroke="#2c539e" stroke-width="24" stroke-linecap="round"/>
+    <path d="M408,522 C432,598 486,626 538,602 C572,586 592,606 584,634" fill="none" stroke="#64a4f0" stroke-width="15" stroke-linecap="round"/>
+
+    <!-- Wide Graceful Diamond/Heart Stingray Wings -->
+    <path d="M400,218 C462,218 524,284 656,348 C684,362 678,408 634,424 C534,460 472,542 400,548 C328,542 266,460 166,424 C122,408 116,362 144,348 C276,284 338,218 400,218 Z" fill="url(#rayTop)" stroke="#2c539e" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Soft Light Underbelly Accent / Center Oval -->
+    <ellipse cx="400" cy="398" rx="134" ry="102" fill="url(#rayBelly)" opacity="0.92"/>
+
+    <!-- Cute Pastel Polka Spots on Wings! -->
+    <g fill="#d6efff" opacity="0.72">
+      <circle cx="222" cy="378" r="14"/><circle cx="258" cy="348" r="10"/><circle cx="268" cy="408" r="11"/>
+      <circle cx="578" cy="378" r="14"/><circle cx="542" cy="348" r="10"/><circle cx="532" cy="408" r="11"/>
+      <circle cx="400" cy="264" r="11"/><circle cx="352" cy="276" r="8"/><circle cx="448" cy="276" r="8"/>
+    </g>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="344" cy="364" r="24" fill="#ffffff"/>
+    <circle cx="346" cy="366" r="15" fill="#1e2438"/>
+    <circle cx="340" cy="358" r="6" fill="#ffffff"/>
+    <circle cx="352" cy="373" r="2.8" fill="#ffffff"/>
+
+    <circle cx="456" cy="364" r="24" fill="#ffffff"/>
+    <circle cx="454" cy="366" r="15" fill="#1e2438"/>
+    <circle cx="448" cy="358" r="6" fill="#ffffff"/>
+    <circle cx="460" cy="373" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="304" cy="402" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="496" cy="402" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+
+    <!-- Big Joyful Stingray Smile -->
+    <path d="M352,418 Q400,458 448,418" fill="none" stroke="#2c539e" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M380,434 Q400,454 420,434 Z" fill="#ff82a9"/>
+  </g>
+
+  <!-- Floating Bubbles -->
+  <g fill="#ffffff" fill-opacity="0.35" stroke="#ffffff" stroke-width="3">
+    <circle cx="242" cy="144" r="18"/><circle cx="268" cy="112" r="10"/>
+    <circle cx="566" cy="148" r="16"/><circle cx="540" cy="116" r="9"/>
+    <circle cx="152" cy="496" r="14"/><circle cx="640" cy="482" r="13"/>
+  </g>
+
+  <!-- Cute Starfish on Ocean Floor -->
+  <g transform="translate(268, 720) rotate(-12)">
+    <path d="M0,-32 L9,-10 L32,-9 L14,7 L20,30 L0,17 L-20,30 L-14,7 L-32,-9 L-9,-10 Z" fill="#ff8a59" stroke="#c44d21" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="-6" cy="-2" r="3" fill="#4a1e0e"/><circle cx="6" cy="-2" r="3" fill="#4a1e0e"/>
+    <path d="M-5,6 Q0,11 5,6" fill="none" stroke="#4a1e0e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

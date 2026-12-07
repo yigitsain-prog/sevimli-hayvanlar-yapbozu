@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#85d4ff"/>
+      <stop offset="60%" stop-color="#dcf5ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#96e36d"/>
+      <stop offset="100%" stop-color="#4eb344"/>
+    </linearGradient>
+    <radialGradient id="donkeyGrey" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#c9d1de"/>
+      <stop offset="55%" stop-color="#98a3b8"/>
+      <stop offset="100%" stop-color="#6d788f"/>
+    </radialGradient>
+    <radialGradient id="donkeyBelly" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#d5dde8"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#355e28" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sun & Clouds -->
+  <circle cx="672" cy="118" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="672" cy="118" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(182, 122)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Village Rolling Hills -->
+  <path d="M0,485 Q240,432 480,482 T800,462 L800,800 L0,800 Z" fill="#b0eb81"/>
+  <path d="M0,545 Q360,502 800,542 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Golden Hay Bale on Left -->
+  <g transform="translate(115, 576)">
+    <rect x="-64" y="-36" width="128" height="72" rx="14" fill="#ffd466" stroke="#bd8620" stroke-width="4"/>
+    <line x1="-22" y1="-36" x2="-22" y2="36" stroke="#c96b28" stroke-width="6"/>
+    <line x1="22" y1="-36" x2="22" y2="36" stroke="#c96b28" stroke-width="6"/>
+  </g>
+
+  <!-- Cheerful Sunflowers on Right -->
+  <g transform="translate(692, 545)">
+    <path d="M0,0 L0,120" stroke="#368f32" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#ffcf33" stroke="#cc8a14" stroke-width="2.5">
+      <circle cx="0" cy="-32" r="14"/><circle cx="22" cy="-22" r="14"/><circle cx="32" cy="0" r="14"/>
+      <circle cx="22" cy="22" r="14"/><circle cx="0" cy="32" r="14"/><circle cx="-22" cy="22" r="14"/>
+      <circle cx="-32" cy="0" r="14"/><circle cx="-22" cy="-22" r="14"/>
+    </g>
+    <circle cx="0" cy="0" r="22" fill="#7a461e"/>
+  </g>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="400" cy="676" rx="166" ry="28" fill="#2d7324" opacity="0.34"/>
+
+  <!-- Adorable Smiling Baby Donkey (Eşek) -->
+  <g filter="url(#drop)">
+    <!-- Cute Tufted Donkey Tail -->
+    <path d="M518,526 Q586,534 592,588" fill="none" stroke="#8590a6" stroke-width="14" stroke-linecap="round"/>
+    <path d="M584,582 Q576,618 602,626 Q620,608 602,578 Z" fill="#474f63"/>
+
+    <!-- Back Legs -->
+    <rect x="294" y="546" width="54" height="122" rx="24" fill="#7c879e" stroke="#474f63" stroke-width="4"/>
+    <rect x="452" y="546" width="54" height="122" rx="24" fill="#7c879e" stroke="#474f63" stroke-width="4"/>
+    <rect x="294" y="642" width="54" height="28" rx="10" fill="#3a4052"/>
+    <rect x="452" y="642" width="54" height="28" rx="10" fill="#3a4052"/>
+
+    <!-- Plump Sitting/Standing Donkey Body -->
+    <ellipse cx="400" cy="522" rx="126" ry="112" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4.5"/>
+    <ellipse cx="400" cy="536" rx="76" ry="82" fill="url(#donkeyBelly)"/>
+
+    <!-- Front Legs with Cute Hooves -->
+    <rect x="322" y="544" width="52" height="132" rx="24" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4"/>
+    <rect x="426" y="544" width="52" height="132" rx="24" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4"/>
+    <rect x="322" y="648" width="52" height="28" rx="10" fill="#3a4052"/>
+    <rect x="426" y="648" width="52" height="28" rx="10" fill="#3a4052"/>
+
+    <!-- BIG ICONIC CUTE DONKEY EARS! -->
+    <g>
+      <path d="M332,262 C264,132 192,124 198,194 C202,248 274,296 322,306 Z" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4.5"/>
+      <path d="M316,266 C264,168 216,164 220,206 C224,244 274,278 308,288 Z" fill="#ffc4d6"/>
+
+      <path d="M468,262 C536,132 608,124 602,194 C598,248 526,296 478,306 Z" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4.5"/>
+      <path d="M484,266 C536,168 584,164 580,206 C576,244 526,278 492,288 Z" fill="#ffc4d6"/>
+    </g>
+
+    <!-- Fluffy Dark Grey Mane Tuft Between Ears -->
+    <path d="M368,236 Q388,192 406,226 Q424,192 436,238" fill="#474f63" stroke="#2d3342" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Cute Donkey Head -->
+    <ellipse cx="400" cy="336" rx="116" ry="112" fill="url(#donkeyGrey)" stroke="#474f63" stroke-width="4.5"/>
+
+    <!-- Big Soft White Donkey Muzzle -->
+    <ellipse cx="400" cy="396" rx="76" ry="52" fill="#f7f9fc" stroke="#6d788f" stroke-width="3.5"/>
+    <ellipse cx="372" cy="380" rx="10" ry="7" fill="#474f63"/>
+    <ellipse cx="428" cy="380" rx="10" ry="7" fill="#474f63"/>
+    <path d="M358,412 Q400,444 442,412" fill="none" stroke="#3a4052" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M382,428 Q400,444 418,428 Z" fill="#ff82a9"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <ellipse cx="348" cy="322" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="351" cy="324" rx="14" ry="18" fill="#23222b"/>
+    <circle cx="344" cy="315" r="6" fill="#ffffff"/>
+    <circle cx="357" cy="331" r="2.8" fill="#ffffff"/>
+
+    <ellipse cx="452" cy="322" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="449" cy="324" rx="14" ry="18" fill="#23222b"/>
+    <circle cx="442" cy="315" r="6" fill="#ffffff"/>
+    <circle cx="455" cy="331" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="308" cy="364" rx="20" ry="12" fill="#ff94b2" opacity="0.7"/>
+    <ellipse cx="492" cy="364" rx="20" ry="12" fill="#ff94b2" opacity="0.7"/>
+
+    <!-- Cute Colorful Flower Collar Around Neck -->
+    <g transform="translate(400, 466)">
+      <path d="M-76,-12 Q0,18 76,-12" fill="none" stroke="#5cc752" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="-46" cy="2" r="11" fill="#ff7aa8"/><circle cx="-46" cy="2" r="5" fill="#ffe159"/>
+      <circle cx="0" cy="12" r="12" fill="#ffe159"/><circle cx="0" cy="12" r="5" fill="#ff6b6b"/>
+      <circle cx="46" cy="2" r="11" fill="#6cc8ff"/><circle cx="46" cy="2" r="5" fill="#ffe159"/>
+    </g>
+  </g>
+</svg>
