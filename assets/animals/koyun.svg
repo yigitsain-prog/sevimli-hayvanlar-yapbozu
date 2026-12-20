@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87dcff"/>
+      <stop offset="60%" stop-color="#dff6ff"/>
+      <stop offset="100%" stop-color="#fff8dc"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#96e670"/>
+      <stop offset="100%" stop-color="#52b548"/>
+    </linearGradient>
+    <radialGradient id="woolGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#fcf8f0"/>
+      <stop offset="100%" stop-color="#e3dccf"/>
+    </radialGradient>
+    <radialGradient id="lambFace" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffe8d4"/>
+      <stop offset="100%" stop-color="#f2c6a8"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#35662c" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Fluffy Sky Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(168, 122)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(625, 134) scale(0.84)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="40"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Soft Rolling Green Hills -->
+  <path d="M0,480 Q220,425 460,478 T800,456 L800,800 L0,800 Z" fill="#b0eb85"/>
+  <path d="M0,548 Q380,505 800,545 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="408" cy="672" rx="180" ry="28" fill="#2e7528" opacity="0.32"/>
+
+  <!-- Super Fluffy Baby Sheep / Lamb (Koyun) -->
+  <g filter="url(#drop)">
+    <!-- Cute Little Legs & Hooves -->
+    <rect x="296" y="544" width="46" height="126" rx="22" fill="#e8be9e" stroke="#996d50" stroke-width="4"/>
+    <rect x="364" y="556" width="46" height="122" rx="22" fill="#f2c8a8" stroke="#996d50" stroke-width="4"/>
+    <rect x="444" y="556" width="46" height="122" rx="22" fill="#f2c8a8" stroke="#996d50" stroke-width="4"/>
+    <rect x="506" y="544" width="46" height="126" rx="22" fill="#e8be9e" stroke="#996d50" stroke-width="4"/>
+    <g fill="#5e493d">
+      <rect x="296" y="644" width="46" height="26" rx="10"/><rect x="364" y="652" width="46" height="26" rx="10"/>
+      <rect x="444" y="652" width="46" height="26" rx="10"/><rect x="506" y="644" width="46" height="26" rx="10"/>
+    </g>
+
+    <!-- Fluffy Cloud-Like Wool Body (Overlapping Soft Puffs) -->
+    <g fill="url(#woolGrad)" stroke="#c4baaa" stroke-width="4.5">
+      <circle cx="542" cy="482" r="56"/>
+      <circle cx="486" cy="422" r="68"/>
+      <circle cx="402" cy="410" r="72"/>
+      <circle cx="318" cy="436" r="68"/>
+      <circle cx="282" cy="512" r="60"/>
+      <circle cx="352" cy="554" r="64"/>
+      <circle cx="442" cy="558" r="64"/>
+      <circle cx="524" cy="536" r="58"/>
+    </g>
+    <!-- Seamless Inner Wool Fill -->
+    <ellipse cx="418" cy="488" rx="146" ry="96" fill="url(#woolGrad)"/>
+
+    <!-- Cute Pastel Blue Bow Tie -->
+    <g transform="translate(344, 466)">
+      <path d="M0,0 L-28,-16 L-28,16 Z" fill="#6cc8ff" stroke="#318ec9" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M0,0 L28,-16 L28,16 Z" fill="#6cc8ff" stroke="#318ec9" stroke-width="3" stroke-linejoin="round"/>
+      <circle r="10" fill="#9ce0ff" stroke="#318ec9" stroke-width="3"/>
+    </g>
+
+    <!-- Cute Floppy Lamb Ears -->
+    <ellipse cx="226" cy="340" rx="52" ry="26" transform="rotate(-24 226 340)" fill="url(#lambFace)" stroke="#996d50" stroke-width="4"/>
+    <ellipse cx="228" cy="342" rx="30" ry="14" transform="rotate(-24 228 342)" fill="#ffb8cc"/>
+    <ellipse cx="462" cy="340" rx="52" ry="26" transform="rotate(24 462 340)" fill="url(#lambFace)" stroke="#996d50" stroke-width="4"/>
+    <ellipse cx="460" cy="342" rx="30" ry="14" transform="rotate(24 460 342)" fill="#ffb8cc"/>
+
+    <!-- Adorable Sweet Lamb Head -->
+    <ellipse cx="344" cy="356" rx="102" ry="96" fill="url(#lambFace)" stroke="#996d50" stroke-width="4.5"/>
+
+    <!-- Fluffy Wool Crown on Top of Head -->
+    <g fill="url(#woolGrad)" stroke="#c4baaa" stroke-width="4">
+      <circle cx="298" cy="278" r="36"/>
+      <circle cx="344" cy="264" r="42"/>
+      <circle cx="390" cy="278" r="36"/>
+    </g>
+    <ellipse cx="344" cy="276" rx="64" ry="28" fill="url(#woolGrad)"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <ellipse cx="298" cy="352" rx="20" ry="24" fill="#ffffff"/>
+    <ellipse cx="301" cy="354" rx="13" ry="17" fill="#2b1e1a"/>
+    <circle cx="295" cy="346" r="5.5" fill="#ffffff"/>
+    <circle cx="307" cy="361" r="2.5" fill="#ffffff"/>
+
+    <ellipse cx="390" cy="352" rx="20" ry="24" fill="#ffffff"/>
+    <ellipse cx="387" cy="354" rx="13" ry="17" fill="#2b1e1a"/>
+    <circle cx="381" cy="346" r="5.5" fill="#ffffff"/>
+    <circle cx="393" cy="361" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks, Little Pink Nose & Sweet Smile -->
+    <ellipse cx="268" cy="386" rx="18" ry="11" fill="#ff8ea8" opacity="0.72"/>
+    <ellipse cx="420" cy="386" rx="18" ry="11" fill="#ff8ea8" opacity="0.72"/>
+    <path d="M332,380 Q344,372 356,380 Q344,394 332,380 Z" fill="#ff85a8" stroke="#bd4d70" stroke-width="2.5"/>
+    <path d="M322,404 Q333,418 344,404 Q355,418 366,404" fill="none" stroke="#784f38" stroke-width="4" stroke-linecap="round"/>
+    <line x1="344" y1="392" x2="344" y2="404" stroke="#784f38" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pastel Meadow Flowers & Butterfly -->
+  <g transform="translate(132, 696)">
+    <circle cx="0" cy="-16" r="12" fill="#ff94c2"/><circle cx="15" cy="-5" r="12" fill="#ff94c2"/>
+    <circle cx="9" cy="13" r="12" fill="#ff94c2"/><circle cx="-9" cy="13" r="12" fill="#ff94c2"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ff94c2"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+  <g transform="translate(676, 708) scale(0.9)">
+    <circle cx="0" cy="-16" r="12" fill="#ffffff"/><circle cx="15" cy="-5" r="12" fill="#ffffff"/>
+    <circle cx="9" cy="13" r="12" fill="#ffffff"/><circle cx="-9" cy="13" r="12" fill="#ffffff"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffffff"/><circle cx="0" cy="0" r="9" fill="#ffbe3b"/>
+  </g>
+  <g transform="translate(642, 266) rotate(14)">
+    <ellipse cx="-16" cy="-7" rx="16" ry="12" fill="#ffe159" stroke="#cc8a14" stroke-width="2.5"/>
+    <ellipse cx="16" cy="-7" rx="16" ry="12" fill="#ffe159" stroke="#cc8a14" stroke-width="2.5"/>
+    <ellipse cx="-12" cy="9" rx="11" ry="8" fill="#ff94c2" stroke="#cc8a14" stroke-width="2"/>
+    <ellipse cx="12" cy="9" rx="11" ry="8" fill="#ff94c2" stroke="#cc8a14" stroke-width="2"/>
+    <ellipse cx="0" cy="2" rx="4" ry="14" fill="#4a2e1e"/>
+  </g>
+</svg>

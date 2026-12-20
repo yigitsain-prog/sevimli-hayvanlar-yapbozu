@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ce0ff"/>
+      <stop offset="55%" stop-color="#e3f9ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <radialGradient id="leafGrad" cx="42%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#a8f06e"/>
+      <stop offset="55%" stop-color="#62c94b"/>
+      <stop offset="100%" stop-color="#359430"/>
+    </radialGradient>
+    <radialGradient id="shellRed" cx="38%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#ff858d"/>
+      <stop offset="50%" stop-color="#ff424e"/>
+      <stop offset="100%" stop-color="#bf1b29"/>
+    </radialGradient>
+    <radialGradient id="headDark" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#5a5666"/>
+      <stop offset="65%" stop-color="#332f3d"/>
+      <stop offset="100%" stop-color="#1c1924"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#1e5e21" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Warm Sun & Clouds -->
+  <circle cx="122" cy="116" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="122" cy="116" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(612, 124)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Big Lush Dewy Green Leaf Backdrop -->
+  <g filter="url(#drop)">
+    <path d="M56,746 C104,420 280,224 686,262 C716,568 524,752 56,746 Z" fill="url(#leafGrad)" stroke="#247020" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Leaf Central & Side Veins -->
+    <g stroke="#b8f782" stroke-width="6" stroke-linecap="round" opacity="0.58" fill="none">
+      <path d="M74,734 Q352,494 662,276"/>
+      <path d="M234,598 Q208,482 268,386"/>
+      <path d="M388,468 Q484,484 574,434"/>
+      <path d="M312,534 Q420,574 516,554"/>
+    </g>
+    <!-- Sparkling Morning Dew Drops on Leaf -->
+    <g fill="#d9f9ff" fill-opacity="0.72" stroke="#ffffff" stroke-width="2.5">
+      <circle cx="176" cy="544" r="18"/><circle cx="170" cy="538" r="5" fill="#ffffff"/>
+      <circle cx="628" cy="378" r="15"/><circle cx="624" cy="374" r="4" fill="#ffffff"/>
+      <circle cx="566" cy="642" r="13"/>
+    </g>
+  </g>
+
+  <!-- Cute Glossy Smiling Baby Ladybug (Uğur Böceği) -->
+  <g filter="url(#drop)">
+    <!-- Cute Little Black Ladybug Legs -->
+    <g stroke="#262230" stroke-width="14" stroke-linecap="round" fill="none">
+      <path d="M268,426 Q216,412 198,448"/>
+      <path d="M254,512 Q196,522 196,564"/>
+      <path d="M286,584 Q246,618 264,654"/>
+
+      <path d="M532,426 Q584,412 602,448"/>
+      <path d="M546,512 Q604,522 604,564"/>
+      <path d="M514,584 Q554,618 536,654"/>
+    </g>
+
+    <!-- Cute Curled Antennae -->
+    <path d="M358,242 C338,184 300,162 280,186" fill="none" stroke="#262230" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="280" cy="186" r="13" fill="#262230"/>
+    <path d="M442,242 C462,184 500,162 520,186" fill="none" stroke="#262230" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="520" cy="186" r="13" fill="#262230"/>
+
+    <!-- Glossy Red Spotted Round Ladybug Shell -->
+    <ellipse cx="400" cy="482" rx="164" ry="158" fill="url(#shellRed)" stroke="#7a111a" stroke-width="5"/>
+    <!-- Center Wing Seam -->
+    <path d="M400,342 L400,636" stroke="#262230" stroke-width="7" stroke-linecap="round"/>
+    <!-- Big Classic Black Polka Dots on Shell -->
+    <g fill="#262230">
+      <circle cx="318" cy="436" r="28"/><circle cx="294" cy="528" r="24"/><circle cx="354" cy="574" r="20"/>
+      <circle cx="482" cy="436" r="28"/><circle cx="506" cy="528" r="24"/><circle cx="446" cy="574" r="20"/>
+    </g>
+    <!-- Glossy Shell Shine -->
+    <ellipse cx="328" cy="396" rx="22" ry="38" transform="rotate(-28 328 396)" fill="#ffffff" opacity="0.28"/>
+
+    <!-- Cute Round Ladybug Head -->
+    <path d="M276,348 C276,222 524,222 524,348 C482,374 318,374 276,348 Z" fill="url(#headDark)" stroke="#17141f" stroke-width="4.5"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="348" cy="296" r="28" fill="#ffffff"/>
+    <circle cx="351" cy="298" r="17" fill="#1c1924"/>
+    <circle cx="344" cy="288" r="7" fill="#ffffff"/>
+    <circle cx="358" cy="306" r="3" fill="#ffffff"/>
+
+    <circle cx="452" cy="296" r="28" fill="#ffffff"/>
+    <circle cx="449" cy="298" r="17" fill="#1c1924"/>
+    <circle cx="442" cy="288" r="7" fill="#ffffff"/>
+    <circle cx="456" cy="306" r="3" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks & Sweet Happy Smile -->
+    <ellipse cx="308" cy="332" rx="20" ry="12" fill="#ff8ea8" opacity="0.8"/>
+    <ellipse cx="492" cy="332" rx="20" ry="12" fill="#ff8ea8" opacity="0.8"/>
+    <path d="M368,334 Q400,362 432,334" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cheerful Yellow Wildflowers in Corners -->
+  <g transform="translate(122, 266)">
+    <circle cx="0" cy="-16" r="12" fill="#ffe159"/><circle cx="15" cy="-5" r="12" fill="#ffe159"/>
+    <circle cx="9" cy="13" r="12" fill="#ffe159"/><circle cx="-9" cy="13" r="12" fill="#ffe159"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffe159"/><circle cx="0" cy="0" r="9" fill="#ff8a3d"/>
+  </g>
+  <g transform="translate(684, 706) scale(1.05)">
+    <circle cx="0" cy="-16" r="12" fill="#ff94c2"/><circle cx="15" cy="-5" r="12" fill="#ff94c2"/>
+    <circle cx="9" cy="13" r="12" fill="#ff94c2"/><circle cx="-9" cy="13" r="12" fill="#ff94c2"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ff94c2"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87dcff"/>
+      <stop offset="58%" stop-color="#e3f7ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#98e670"/>
+      <stop offset="100%" stop-color="#4eb344"/>
+    </linearGradient>
+    <radialGradient id="wingTop" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ff99c8"/>
+      <stop offset="55%" stop-color="#ff5c93"/>
+      <stop offset="100%" stop-color="#c93678"/>
+    </radialGradient>
+    <radialGradient id="wingBot" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#ffe66d"/>
+      <stop offset="55%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#e06724"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#452b54" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sun & Soft Clouds -->
+  <circle cx="676" cy="116" r="80" fill="#ffe678" opacity="0.45"/>
+  <circle cx="676" cy="116" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.9">
+    <g transform="translate(172, 120)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Spring Flower Garden Meadow -->
+  <path d="M0,565 Q240,515 480,562 T800,545 L800,800 L0,800 Z" fill="#b3eb85"/>
+  <path d="M0,625 Q360,585 800,622 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Colorful Spring Tulips at Bottom -->
+  <g>
+    <g transform="translate(128, 665)">
+      <path d="M0,0 L0,115" stroke="#2f852b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-28,-12 C-28,28 28,28 28,-12 L16,-40 L0,-18 L-16,-40 Z" fill="#ff6b9d" stroke="#b82c5c" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(248, 695) scale(0.9)">
+      <path d="M0,0 L0,95" stroke="#2f852b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-28,-12 C-28,28 28,28 28,-12 L16,-40 L0,-18 L-16,-40 Z" fill="#ffe159" stroke="#bd8a14" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(556, 695) scale(0.9)">
+      <path d="M0,0 L0,95" stroke="#2f852b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-28,-12 C-28,28 28,28 28,-12 L16,-40 L0,-18 L-16,-40 Z" fill="#a885ff" stroke="#6242bd" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(672, 665)">
+      <path d="M0,0 L0,115" stroke="#2f852b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-28,-12 C-28,28 28,28 28,-12 L16,-40 L0,-18 L-16,-40 Z" fill="#ff8f43" stroke="#bd4f14" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Giant Adorable Rainbow Storybook Butterfly (Kelebek) -->
+  <g filter="url(#drop)">
+    <!-- Lower Wings (Warm Sunset Gold & Orange with Turquoise Dots) -->
+    <path d="M384,394 C264,394 146,474 176,556 C204,634 328,608 384,504 Z" fill="url(#wingBot)" stroke="#9e3e12" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M416,394 C536,394 654,474 624,556 C596,634 472,608 416,504 Z" fill="url(#wingBot)" stroke="#9e3e12" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Upper Wings (Vibrant Berry-Pink with Purple & Yellow Polka Circles) -->
+    <path d="M384,368 C294,202 104,166 106,306 C108,412 246,448 384,418 Z" fill="url(#wingTop)" stroke="#8f1e52" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M416,368 C506,202 696,166 694,306 C692,412 554,448 416,418 Z" fill="url(#wingTop)" stroke="#8f1e52" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Vibrant Wing Decorations (Symmetric!) -->
+    <g>
+      <circle cx="204" cy="292" r="52" fill="#ffe159" stroke="#ffffff" stroke-width="6"/>
+      <circle cx="204" cy="292" r="24" fill="#6cc8ff"/>
+      <circle cx="596" cy="292" r="52" fill="#ffe159" stroke="#ffffff" stroke-width="6"/>
+      <circle cx="596" cy="292" r="24" fill="#6cc8ff"/>
+
+      <circle cx="294" cy="364" r="22" fill="#c799ff" opacity="0.9"/>
+      <circle cx="506" cy="364" r="22" fill="#c799ff" opacity="0.9"/>
+
+      <circle cx="246" cy="524" r="34" fill="#7ce0ff" stroke="#ffffff" stroke-width="5"/>
+      <circle cx="554" cy="524" r="34" fill="#7ce0ff" stroke="#ffffff" stroke-width="5"/>
+      <circle cx="308" cy="488" r="14" fill="#fff4a3"/>
+      <circle cx="492" cy="488" r="14" fill="#fff4a3"/>
+    </g>
+
+    <!-- Cute Curled Antennae with Heart/Ball Tips -->
+    <path d="M376,226 C354,158 314,132 292,154" fill="none" stroke="#4d3266" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="292" cy="154" r="13" fill="#ff85b3" stroke="#4d3266" stroke-width="3.5"/>
+    <path d="M424,226 C446,158 486,132 508,154" fill="none" stroke="#4d3266" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="508" cy="154" r="13" fill="#ff85b3" stroke="#4d3266" stroke-width="3.5"/>
+
+    <!-- Plump Smiling Butterfly Body -->
+    <ellipse cx="400" cy="454" rx="44" ry="126" fill="#7d59a8" stroke="#432863" stroke-width="4.5"/>
+    <!-- Cute Pastel Stripes on Body -->
+    <g stroke="#b899e8" stroke-width="8" stroke-linecap="round" opacity="0.7">
+      <line x1="366" y1="418" x2="434" y2="418"/>
+      <line x1="364" y1="454" x2="436" y2="454"/>
+      <line x1="368" y1="490" x2="432" y2="490"/>
+      <line x1="376" y1="526" x2="424" y2="526"/>
+    </g>
+
+    <!-- Adorable Butterfly Head -->
+    <circle cx="400" cy="284" r="68" fill="#9470bf" stroke="#432863" stroke-width="4.5"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="372" cy="276" r="18" fill="#ffffff"/>
+    <circle cx="374" cy="278" r="11" fill="#231633"/>
+    <circle cx="369" cy="271" r="4.5" fill="#ffffff"/>
+
+    <circle cx="428" cy="276" r="18" fill="#ffffff"/>
+    <circle cx="426" cy="278" r="11" fill="#231633"/>
+    <circle cx="421" cy="271" r="4.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks & Big Joyful Smile -->
+    <ellipse cx="352" cy="306" rx="14" ry="8" fill="#ff94c2" opacity="0.78"/>
+    <ellipse cx="448" cy="306" rx="14" ry="8" fill="#ff94c2" opacity="0.78"/>
+    <path d="M376,312 Q400,336 424,312" fill="none" stroke="#2d1745" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Magic Fluttering Sparkles -->
+  <g fill="#fff8b0">
+    <path d="M128,456 L133,440 L138,456 L154,461 L138,466 L133,482 L128,466 L112,461 Z"/>
+    <path d="M668,456 L673,440 L678,456 L694,461 L678,466 L673,482 L668,466 L652,461 Z"/>
+  </g>
+</svg>

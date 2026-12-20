@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78d0ff"/>
+      <stop offset="58%" stop-color="#d8f4ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ce067"/>
+      <stop offset="100%" stop-color="#48a840"/>
+    </linearGradient>
+    <radialGradient id="cowWhite" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f7f7fa"/>
+      <stop offset="100%" stop-color="#dee2eb"/>
+    </radialGradient>
+    <radialGradient id="pinkMuzzle" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffdbe8"/>
+      <stop offset="100%" stop-color="#ffa8c7"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2c6324" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(175, 118)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(615, 134) scale(0.84)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Farm Hills & Wooden Fence -->
+  <path d="M0,485 Q240,432 480,482 T800,462 L800,620 L0,620 Z" fill="#a8e878"/>
+  <g fill="#e8b87d" stroke="#9e6a36" stroke-width="3">
+    <rect x="0" y="476" width="800" height="14"/><rect x="0" y="514" width="800" height="14"/>
+    <rect x="44" y="450" width="24" height="92" rx="6"/><rect x="168" y="450" width="24" height="92" rx="6"/>
+    <rect x="608" y="450" width="24" height="92" rx="6"/><rect x="732" y="450" width="24" height="92" rx="6"/>
+  </g>
+  <path d="M0,542 Q400,506 800,542 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="400" cy="676" rx="172" ry="28" fill="#2b7024" opacity="0.34"/>
+
+  <!-- Cheerful Spotted Baby Cow (İnek) -->
+  <g filter="url(#drop)">
+    <!-- Cute Swishing Tail -->
+    <path d="M518,530 Q590,536 594,592" fill="none" stroke="#e3e7f0" stroke-width="14" stroke-linecap="round"/>
+    <path d="M586,586 Q576,620 604,628 Q622,610 604,582 Z" fill="#2e313d"/>
+
+    <!-- Back Legs -->
+    <rect x="292" y="544" width="54" height="124" rx="24" fill="#e6eaf2" stroke="#363947" stroke-width="4"/>
+    <rect x="454" y="544" width="54" height="124" rx="24" fill="#e6eaf2" stroke="#363947" stroke-width="4"/>
+    <rect x="292" y="642" width="54" height="28" rx="10" fill="#2e313d"/>
+    <rect x="454" y="642" width="54" height="28" rx="10" fill="#2e313d"/>
+
+    <!-- Plump Cow Body with Classic Black Spots -->
+    <ellipse cx="400" cy="524" rx="138" ry="116" fill="url(#cowWhite)" stroke="#363947" stroke-width="4.5"/>
+    <ellipse cx="322" cy="510" rx="44" ry="34" transform="rotate(-18 322 510)" fill="#2e313d"/>
+    <ellipse cx="478" cy="536" rx="40" ry="32" transform="rotate(20 478 536)" fill="#2e313d"/>
+    <ellipse cx="412" cy="586" rx="34" ry="22" fill="#2e313d"/>
+
+    <!-- Front Legs & Hooves -->
+    <rect x="322" y="546" width="52" height="132" rx="24" fill="url(#cowWhite)" stroke="#363947" stroke-width="4"/>
+    <rect x="426" y="546" width="52" height="132" rx="24" fill="url(#cowWhite)" stroke="#363947" stroke-width="4"/>
+    <rect x="322" y="650" width="52" height="28" rx="10" fill="#2e313d"/>
+    <rect x="426" y="650" width="52" height="28" rx="10" fill="#2e313d"/>
+
+    <!-- Red Collar & Shiny Golden Cowbell! -->
+    <path d="M312,442 Q400,482 488,442" fill="none" stroke="#ff595e" stroke-width="18" stroke-linecap="round"/>
+    <g transform="translate(400, 488)">
+      <path d="M-20,-14 L20,-14 L26,20 L-26,20 Z" fill="#ffe159" stroke="#bd7d14" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cx="0" cy="24" r="8" fill="#e09a1d" stroke="#bd7d14" stroke-width="3"/>
+    </g>
+
+    <!-- Cute Little Cream Horns & Floppy Ears -->
+    <path d="M318,236 C298,194 316,174 344,218 Z" fill="#ffe8b0" stroke="#9e7430" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M482,236 C502,194 484,174 456,218 Z" fill="#ffe8b0" stroke="#9e7430" stroke-width="4" stroke-linejoin="round"/>
+
+    <ellipse cx="256" cy="276" rx="52" ry="28" transform="rotate(-18 256 276)" fill="url(#cowWhite)" stroke="#363947" stroke-width="4.5"/>
+    <ellipse cx="256" cy="278" rx="32" ry="15" transform="rotate(-18 256 278)" fill="#ffb8d1"/>
+    <ellipse cx="544" cy="276" rx="52" ry="28" transform="rotate(18 544 276)" fill="url(#cowWhite)" stroke="#363947" stroke-width="4.5"/>
+    <ellipse cx="544" cy="278" rx="32" ry="15" transform="rotate(18 544 278)" fill="#ffb8d1"/>
+
+    <!-- Cute Cow Head with Black Eye Patch Spot -->
+    <ellipse cx="400" cy="316" rx="124" ry="112" fill="url(#cowWhite)" stroke="#363947" stroke-width="4.5"/>
+    <path d="M398,204 C458,204 516,246 520,308 C474,328 430,314 416,278 C406,250 404,226 398,204 Z" fill="#2e313d"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="342" cy="306" r="24" fill="#ffffff" stroke="#363947" stroke-width="2"/>
+    <circle cx="345" cy="308" r="15" fill="#232029"/>
+    <circle cx="338" cy="299" r="6" fill="#ffffff"/>
+    <circle cx="351" cy="315" r="2.8" fill="#ffffff"/>
+
+    <circle cx="458" cy="306" r="24" fill="#ffffff"/>
+    <circle cx="455" cy="308" r="15" fill="#232029"/>
+    <circle cx="448" cy="299" r="6" fill="#ffffff"/>
+    <circle cx="461" cy="315" r="2.8" fill="#ffffff"/>
+
+    <!-- Big Soft Pink Cow Muzzle & Happy Smile -->
+    <ellipse cx="400" cy="382" rx="92" ry="56" fill="url(#pinkMuzzle)" stroke="#c96b8e" stroke-width="4"/>
+    <ellipse cx="364" cy="366" rx="11" ry="8" fill="#a8466b"/>
+    <ellipse cx="436" cy="366" rx="11" ry="8" fill="#a8466b"/>
+    <path d="M356,396 Q400,428 444,396" fill="none" stroke="#8c3355" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Spring Daisies -->
+  <g transform="translate(128, 704)">
+    <circle cx="0" cy="-16" r="12" fill="#ffffff"/><circle cx="15" cy="-5" r="12" fill="#ffffff"/>
+    <circle cx="9" cy="13" r="12" fill="#ffffff"/><circle cx="-9" cy="13" r="12" fill="#ffffff"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffffff"/><circle cx="0" cy="0" r="9" fill="#ffe159"/>
+  </g>
+  <g transform="translate(684, 712) scale(0.92)">
+    <circle cx="0" cy="-16" r="12" fill="#ffe159"/><circle cx="15" cy="-5" r="12" fill="#ffe159"/>
+    <circle cx="9" cy="13" r="12" fill="#ffe159"/><circle cx="-9" cy="13" r="12" fill="#ffe159"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffe159"/><circle cx="0" cy="0" r="9" fill="#ff8a3d"/>
+  </g>
+</svg>

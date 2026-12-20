@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8e2ff"/>
+      <stop offset="55%" stop-color="#e8f8ff"/>
+      <stop offset="100%" stop-color="#ffefc9"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a6de68"/>
+      <stop offset="100%" stop-color="#5db045"/>
+    </linearGradient>
+    <radialGradient id="quillBrown" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#a6724c"/>
+      <stop offset="58%" stop-color="#784b2c"/>
+      <stop offset="100%" stop-color="#4d2c16"/>
+    </radialGradient>
+    <radialGradient id="hedgeFace" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff0d9"/>
+      <stop offset="100%" stop-color="#e8c399"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#355922" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Cozy Autumn Leaves Floating -->
+  <path d="M128,162 Q100,126 142,110 Q168,140 128,162 Z" fill="#ff9f43" stroke="#a85014" stroke-width="2.5"/>
+  <path d="M674,178 Q650,140 692,126 Q714,158 674,178 Z" fill="#ff6b6b" stroke="#a62424" stroke-width="2.5"/>
+  <path d="M254,232 Q232,202 268,192 Q284,218 254,232 Z" fill="#ffbe3b" stroke="#a86d14" stroke-width="2.5"/>
+
+  <!-- Autumn Forest Meadow -->
+  <path d="M0,492 Q240,445 480,492 T800,475 L800,800 L0,800 Z" fill="#c2eb82"/>
+  <path d="M0,552 Q360,512 800,550 L800,800 L0,800 Z" fill="url(#meadow)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="400" cy="656" rx="196" ry="30" fill="#2d7024" opacity="0.34"/>
+
+  <!-- Adorable Round Spiky Baby Hedgehog (Kirpi) -->
+  <g filter="url(#drop)">
+    <!-- Cute Spiky Quill Silhouette Halo -->
+    <path d="M188,524 L154,484 L204,458 L174,404 L232,390 L214,328 L278,330 L276,266 L338,286 L362,226 L412,262 L452,216 L484,268 L544,238 L552,298 L616,288 L602,350 L660,364 L628,418 L674,454 L628,496 L654,548 L594,572 L566,614 L234,614 Z" fill="url(#quillBrown)" stroke="#3d210f" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Cute Shiny Red Apple & Autumn Leaf Carried on Quills! -->
+    <g transform="translate(520, 260) rotate(14)">
+      <circle cx="-12" cy="4" r="28" fill="#ff4d5a" stroke="#a61e2a" stroke-width="3.5"/>
+      <circle cx="12" cy="4" r="28" fill="#ff4d5a" stroke="#a61e2a" stroke-width="3.5"/>
+      <ellipse cx="0" cy="6" rx="30" ry="26" fill="#ff4d5a"/>
+      <path d="M0,-18 Q4,-36 12,-38" fill="none" stroke="#5c3314" stroke-width="5" stroke-linecap="round"/>
+      <path d="M6,-28 Q30,-44 36,-22 Q18,-14 6,-28 Z" fill="#5ec454" stroke="#2c7a26" stroke-width="3"/>
+      <ellipse cx="-12" cy="-6" rx="7" ry="12" transform="rotate(-18 -12 -6)" fill="#ffffff" opacity="0.45"/>
+    </g>
+
+    <!-- Plump Cream Hedgehog Body & Face -->
+    <ellipse cx="400" cy="482" rx="166" ry="144" fill="url(#hedgeFace)" stroke="#8f633c" stroke-width="4.5"/>
+
+    <!-- Cute Round Ears -->
+    <circle cx="268" cy="364" r="32" fill="url(#hedgeFace)" stroke="#8f633c" stroke-width="4"/>
+    <circle cx="270" cy="366" r="18" fill="#ffb8cc"/>
+    <circle cx="532" cy="364" r="32" fill="url(#hedgeFace)" stroke="#8f633c" stroke-width="4"/>
+    <circle cx="530" cy="366" r="18" fill="#ffb8cc"/>
+
+    <!-- Cute Little Round Paws Tucked in Front -->
+    <ellipse cx="322" cy="624" rx="44" ry="26" fill="#e6be94" stroke="#8f633c" stroke-width="4"/>
+    <ellipse cx="478" cy="624" rx="44" ry="26" fill="#e6be94" stroke="#8f633c" stroke-width="4"/>
+    <ellipse cx="348" cy="542" rx="36" ry="24" transform="rotate(20 348 542)" fill="#e6be94" stroke="#8f633c" stroke-width="3.5"/>
+    <ellipse cx="452" cy="542" rx="36" ry="24" transform="rotate(-20 452 542)" fill="#e6be94" stroke="#8f633c" stroke-width="3.5"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="334" cy="428" r="24" fill="#ffffff"/>
+    <circle cx="337" cy="430" r="15" fill="#261912"/>
+    <circle cx="330" cy="422" r="6" fill="#ffffff"/>
+    <circle cx="343" cy="436" r="2.8" fill="#ffffff"/>
+
+    <circle cx="466" cy="428" r="24" fill="#ffffff"/>
+    <circle cx="463" cy="430" r="15" fill="#261912"/>
+    <circle cx="456" cy="422" r="6" fill="#ffffff"/>
+    <circle cx="469" cy="436" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="294" cy="468" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="506" cy="468" rx="22" ry="13" fill="#ff94b2" opacity="0.72"/>
+
+    <!-- Cute Glossy Hedgehog Button Nose & Sweet Smile -->
+    <ellipse cx="400" cy="466" rx="20" ry="15" fill="#331d12"/>
+    <ellipse cx="394" cy="461" rx="6.5" ry="3.5" fill="#7a5442"/>
+    <path d="M368,494 Q384,512 400,494 Q416,512 432,494" fill="none" stroke="#4d2c16" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="400" y1="481" x2="400" y2="494" stroke="#4d2c16" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Berry Bushes & Mushroom -->
+  <g transform="translate(128, 692)">
+    <circle cx="0" cy="0" r="12" fill="#ff4d5a"/><circle cx="22" cy="8" r="11" fill="#ff4d5a"/>
+    <circle cx="-18" cy="14" r="10" fill="#ff4d5a"/>
+  </g>
+  <g transform="translate(684, 688) scale(0.85)">
+    <rect x="-16" y="4" width="32" height="44" rx="10" fill="#fff5de" stroke="#b39674" stroke-width="3.5"/>
+    <path d="M-48,12 C-48,-36 48,-36 48,12 Z" fill="#ff595e" stroke="#a61e2a" stroke-width="4"/>
+    <circle cx="-18" cy="-8" r="8" fill="#ffffff"/><circle cx="14" cy="-12" r="9" fill="#ffffff"/>
+  </g>
+</svg>

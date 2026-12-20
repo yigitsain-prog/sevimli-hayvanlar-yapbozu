@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a4c94"/>
+      <stop offset="55%" stop-color="#5d78c9"/>
+      <stop offset="100%" stop-color="#9cb5eb"/>
+    </linearGradient>
+    <radialGradient id="owlBrown" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#d4965b"/>
+      <stop offset="58%" stop-color="#a66833"/>
+      <stop offset="100%" stop-color="#704019"/>
+    </radialGradient>
+    <radialGradient id="owlBelly" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff4db"/>
+      <stop offset="100%" stop-color="#edd0a4"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1d2654" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Friendly Magical Starry Twilight Sky -->
+  <rect width="800" height="800" fill="url(#nightSky)"/>
+
+  <!-- Glowing Crescent Moon -->
+  <circle cx="662" cy="136" r="92" fill="#fff2a6" opacity="0.22"/>
+  <path d="M684,78 A62,62 0 1,0 718,176 A48,48 0 1,1 684,78 Z" fill="#ffe878" stroke="#f2be35" stroke-width="3.5"/>
+
+  <!-- Twinkling Friendly Stars -->
+  <g fill="#fff5b0">
+    <path d="M126,112 L133,92 L140,112 L160,119 L140,126 L133,146 L126,126 L106,119 Z"/>
+    <path d="M262,158 L266,144 L270,158 L284,162 L270,166 L266,180 L262,166 L248,162 Z"/>
+    <path d="M542,102 L547,88 L552,102 L566,107 L552,112 L547,126 L542,112 L528,107 Z"/>
+    <circle cx="195" cy="242" r="5"/><circle cx="585" cy="252" r="5"/>
+    <circle cx="88" cy="312" r="4"/><circle cx="716" cy="306" r="5"/>
+  </g>
+
+  <!-- Soft Night Clouds -->
+  <g fill="#7c96db" opacity="0.55">
+    <ellipse cx="145" cy="442" rx="115" ry="34"/>
+    <ellipse cx="672" cy="422" rx="125" ry="36"/>
+  </g>
+
+  <!-- Cozy Forest Tree Branch -->
+  <path d="M-20,612 Q250,564 460,602 T820,568 L820,645 Q540,680 300,655 T-20,695 Z" fill="#8c582e" stroke="#543114" stroke-width="4.5"/>
+  <!-- Night Leaves on Branch -->
+  <g fill="#4ca678" stroke="#286646" stroke-width="3">
+    <path d="M124,598 Q78,532 138,504 Q176,546 124,598 Z"/>
+    <path d="M158,602 Q204,548 248,578 Q208,618 158,602 Z"/>
+    <path d="M664,584 Q628,518 688,494 Q724,538 664,584 Z"/>
+    <path d="M694,588 Q742,536 782,568 Q738,608 694,588 Z"/>
+  </g>
+
+  <!-- Adorable Plump Baby Owl (Baykuş) -->
+  <g filter="url(#drop)">
+    <!-- Cute Little Orange Claws Holding Branch -->
+    <g fill="#ffad3b" stroke="#b85a11" stroke-width="3.5">
+      <ellipse cx="348" cy="602" rx="28" ry="15"/>
+      <ellipse cx="452" cy="602" rx="28" ry="15"/>
+    </g>
+
+    <!-- Cute Pointed Owl Ear Tufts -->
+    <path d="M294,256 C272,188 318,176 356,226 Z" fill="url(#owlBrown)" stroke="#542e10" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M506,256 C528,188 482,176 444,226 Z" fill="url(#owlBrown)" stroke="#542e10" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Plump Round Owl Body -->
+    <ellipse cx="400" cy="436" rx="164" ry="178" fill="url(#owlBrown)" stroke="#542e10" stroke-width="5"/>
+
+    <!-- Soft Cream Belly with Cute Scalloped Feathers -->
+    <ellipse cx="400" cy="496" rx="108" ry="102" fill="url(#owlBelly)"/>
+    <g fill="none" stroke="#c9935b" stroke-width="4" stroke-linecap="round">
+      <path d="M336,464 Q354,482 372,464 M382,464 Q400,482 418,464 M428,464 Q446,482 464,464"/>
+      <path d="M352,506 Q370,524 388,506 M412,506 Q430,524 448,506"/>
+      <path d="M376,546 Q400,564 424,546"/>
+    </g>
+
+    <!-- Folded Cute Wings -->
+    <path d="M252,386 C204,442 212,534 268,554 C298,536 306,466 286,406 Z" fill="#945929" stroke="#542e10" stroke-width="4.5"/>
+    <path d="M548,386 C596,442 588,534 532,554 C502,536 494,466 514,406 Z" fill="#945929" stroke="#542e10" stroke-width="4.5"/>
+
+    <!-- Iconic Big Owl Facial Discs -->
+    <circle cx="342" cy="340" r="68" fill="#fff2d6" stroke="#c48a54" stroke-width="4"/>
+    <circle cx="458" cy="340" r="68" fill="#fff2d6" stroke="#c48a54" stroke-width="4"/>
+
+    <!-- Giant Sparkling Golden Owl Eyes -->
+    <circle cx="342" cy="340" r="46" fill="#ffd95e" stroke="#b37412" stroke-width="4"/>
+    <circle cx="344" cy="340" r="28" fill="#21191a"/>
+    <circle cx="335" cy="328" r="10" fill="#ffffff"/>
+    <circle cx="353" cy="349" r="4.5" fill="#ffffff"/>
+
+    <circle cx="458" cy="340" r="46" fill="#ffd95e" stroke="#b37412" stroke-width="4"/>
+    <circle cx="456" cy="340" r="28" fill="#21191a"/>
+    <circle cx="447" cy="328" r="10" fill="#ffffff"/>
+    <circle cx="465" cy="349" r="4.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="294" cy="396" rx="22" ry="12" fill="#ff8ca8" opacity="0.68"/>
+    <ellipse cx="506" cy="396" rx="22" ry="12" fill="#ff8ca8" opacity="0.68"/>
+
+    <!-- Cute Diamond Orange Owl Beak -->
+    <path d="M376,374 Q400,356 424,374 L400,418 Z" fill="#ffad3b" stroke="#b85a11" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Glowing Warm Fireflies -->
+  <g>
+    <circle cx="152" cy="392" r="18" fill="#fff599" opacity="0.35"/><circle cx="152" cy="392" r="6" fill="#fff8b0"/>
+    <circle cx="654" cy="382" r="20" fill="#fff599" opacity="0.35"/><circle cx="654" cy="382" r="7" fill="#fff8b0"/>
+    <circle cx="215" cy="696" r="16" fill="#fff599" opacity="0.35"/><circle cx="215" cy="696" r="5" fill="#fff8b0"/>
+  </g>
+</svg>

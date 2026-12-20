@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6cc8ff"/>
+      <stop offset="55%" stop-color="#d4f3ff"/>
+      <stop offset="100%" stop-color="#fff4d6"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48d4f0"/>
+      <stop offset="55%" stop-color="#229ee0"/>
+      <stop offset="100%" stop-color="#146ab8"/>
+    </linearGradient>
+    <radialGradient id="dolphBlue" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#a8e2ff"/>
+      <stop offset="55%" stop-color="#5cb8f5"/>
+      <stop offset="100%" stop-color="#2c7ec9"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#13538a" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Rainbow -->
+  <g fill="none" stroke-linecap="round" opacity="0.65">
+    <path d="M120,520 A290,290 0 0,1 700,440" stroke="#ff8a8a" stroke-width="18"/>
+    <path d="M136,526 A274,274 0 0,1 690,452" stroke="#ffc36d" stroke-width="18"/>
+    <path d="M152,532 A258,258 0 0,1 680,464" stroke="#fff07c" stroke-width="18"/>
+    <path d="M168,538 A242,242 0 0,1 670,476" stroke="#8be89e" stroke-width="18"/>
+    <path d="M184,544 A226,226 0 0,1 660,488" stroke="#85d2ff" stroke-width="18"/>
+  </g>
+
+  <!-- Warm Sun & Clouds -->
+  <circle cx="122" cy="118" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="122" cy="118" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(618, 124)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Sparkling Ocean Waves Back -->
+  <path d="M0,515 Q120,480 240,515 T480,515 T720,515 T800,515 L800,800 L0,800 Z" fill="#5ce0f5"/>
+
+  <!-- Joyful Leaping Baby Dolphin (Yunus) -->
+  <g filter="url(#drop)">
+    <!-- Dorsal Fin -->
+    <path d="M388,266 C418,196 476,184 486,240 C470,256 462,276 462,298 Z" fill="url(#dolphBlue)" stroke="#1e5c99" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Back Flipper -->
+    <path d="M358,412 C320,456 326,496 364,492 C394,486 410,454 410,420 Z" fill="#4aa4e3" stroke="#1e5c99" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Graceful Arching Dolphin Body & Snout -->
+    <path d="M168,384 C194,368 228,368 242,354 C272,278 378,238 486,276 C576,308 626,394 614,496 C610,524 584,548 564,538 C538,476 488,434 406,422 C338,412 276,434 226,432 C176,430 144,400 168,384 Z" fill="url(#dolphBlue)" stroke="#1e5c99" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Soft Light Cream-Blue Belly -->
+    <path d="M236,426 C296,428 358,406 426,418 C496,430 546,472 572,530 C542,506 500,458 424,442 C348,426 286,440 236,426 Z" fill="#e8f7ff"/>
+    <path d="M242,408 C312,402 418,382 496,434 C536,460 562,494 574,524 C544,486 494,438 416,424 C344,412 284,432 242,408 Z" fill="#e8f7ff"/>
+
+    <!-- Iconic Dolphin Tail Flukes -->
+    <path d="M582,516 C638,504 686,528 696,568 C652,576 616,562 586,546 C598,582 590,624 556,646 C532,612 536,568 560,534 Z" fill="url(#dolphBlue)" stroke="#1e5c99" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Front Flipper -->
+    <path d="M398,386 C366,442 384,492 426,482 C456,474 468,430 448,388 Z" fill="url(#dolphBlue)" stroke="#1e5c99" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Big Sparkling Friendly Eye -->
+    <circle cx="298" cy="346" r="24" fill="#ffffff"/>
+    <circle cx="294" cy="348" r="15" fill="#182438"/>
+    <circle cx="288" cy="340" r="6" fill="#ffffff"/>
+    <circle cx="300" cy="355" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheek & Joyful Dolphin Smile -->
+    <ellipse cx="272" cy="382" rx="18" ry="11" fill="#ff94b2" opacity="0.72"/>
+    <path d="M174,404 Q224,424 268,402" fill="none" stroke="#164678" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Front Ocean Waves & Sparkling Splashes -->
+  <path d="M0,565 Q100,520 200,565 T400,565 T600,565 T800,565 L800,800 L0,800 Z" fill="url(#ocean)"/>
+  <g stroke="#bdf7ff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.75">
+    <path d="M55,635 Q135,612 215,635"/>
+    <path d="M335,668 Q425,642 515,668"/>
+    <path d="M575,622 Q655,600 735,622"/>
+  </g>
+  <!-- Water Splash Droplets Around Leap -->
+  <g fill="#d6f8ff" stroke="#48c4eb" stroke-width="2.5">
+    <circle cx="152" cy="492" r="12"/><circle cx="184" cy="468" r="8"/>
+    <circle cx="678" cy="488" r="13"/><circle cx="648" cy="454" r="9"/>
+    <circle cx="484" cy="516" r="10"/>
+  </g>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#99dcff"/>
+      <stop offset="55%" stop-color="#e3f6ff"/>
+      <stop offset="100%" stop-color="#ffefc9"/>
+    </linearGradient>
+    <linearGradient id="forestFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#98d968"/>
+      <stop offset="100%" stop-color="#53a642"/>
+    </linearGradient>
+    <radialGradient id="foxOrange" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffaa52"/>
+      <stop offset="55%" stop-color="#f27429"/>
+      <stop offset="100%" stop-color="#bf4a11"/>
+    </radialGradient>
+    <radialGradient id="foxCream" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fce9d2"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#385422" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+
+  <!-- Background Autumn Pine Trees -->
+  <g>
+    <g transform="translate(105, 360)">
+      <rect x="-14" y="95" width="28" height="68" fill="#8a542d"/>
+      <polygon points="0,-130 -74,10 74,10" fill="#4da65a" stroke="#2c7036" stroke-width="3.5" stroke-linejoin="round"/>
+      <polygon points="0,-72 -90,98 90,98" fill="#3e944b" stroke="#2c7036" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(692, 355)">
+      <rect x="-14" y="95" width="28" height="68" fill="#8a542d"/>
+      <polygon points="0,-130 -74,10 74,10" fill="#52b05f" stroke="#2c7036" stroke-width="3.5" stroke-linejoin="round"/>
+      <polygon points="0,-72 -90,98 90,98" fill="#429c4f" stroke="#2c7036" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Forest Clearing -->
+  <path d="M0,492 Q240,445 480,492 T800,475 L800,800 L0,800 Z" fill="#b3e378"/>
+  <path d="M0,552 Q360,512 800,550 L800,800 L0,800 Z" fill="url(#forestFloor)"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="404" cy="672" rx="185" ry="28" fill="#2b6b24" opacity="0.34"/>
+
+  <!-- Cute Fluffy Baby Fox (Tilki) -->
+  <g filter="url(#drop)">
+    <!-- BIG ICONIC FLUFFY WHITE-TIPPED FOX TAIL! -->
+    <path d="M476,568 C586,574 672,506 646,422 C632,378 588,378 552,418 C520,454 494,504 468,538 Z" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M582,394 C612,374 640,388 646,422 C650,446 638,472 618,488 C606,466 594,452 574,454 C578,434 574,414 582,394 Z" fill="url(#foxCream)" stroke="#8c330a" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plump Fox Body & Fluffy White Chest -->
+    <ellipse cx="386" cy="542" rx="116" ry="118" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4.5"/>
+    <path d="M326,458 Q386,442 446,458 Q466,544 386,612 Q306,544 326,458 Z" fill="url(#foxCream)"/>
+
+    <!-- Cute Dark Brown Paws -->
+    <rect x="314" y="544" width="54" height="124" rx="26" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4"/>
+    <rect x="404" y="544" width="54" height="124" rx="26" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4"/>
+    <rect x="314" y="618" width="54" height="52" rx="22" fill="#472a1c"/>
+    <rect x="404" y="618" width="54" height="52" rx="22" fill="#472a1c"/>
+
+    <!-- Big Pointed Fox Ears with Dark Tips -->
+    <path d="M278,302 C240,192 272,158 342,238 Z" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M262,216 C256,174 280,166 306,198 Z" fill="#472a1c"/>
+    <path d="M286,282 C268,224 284,206 326,246 Z" fill="#ffe6cc"/>
+
+    <path d="M494,302 C532,192 500,158 430,238 Z" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M510,216 C516,174 492,166 466,198 Z" fill="#472a1c"/>
+    <path d="M486,282 C504,224 488,206 446,246 Z" fill="#ffe6cc"/>
+
+    <!-- Iconic Fluffy Fox Head -->
+    <path d="M242,354 C242,262 324,228 386,228 C448,228 530,262 530,354 C530,418 456,466 386,466 C316,466 242,418 242,354 Z" fill="url(#foxOrange)" stroke="#8c330a" stroke-width="4.5"/>
+
+    <!-- Classic White Fox Cheek Fluff -->
+    <path d="M244,362 C282,344 338,358 386,406 C434,358 490,344 528,362 C522,422 454,466 386,466 C318,466 250,422 244,362 Z" fill="url(#foxCream)"/>
+
+    <!-- Big Sparkling Eyes -->
+    <ellipse cx="332" cy="336" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="335" cy="338" rx="14" ry="18" fill="#2b1912"/>
+    <circle cx="328" cy="329" r="6" fill="#ffffff"/>
+    <circle cx="341" cy="345" r="2.8" fill="#ffffff"/>
+
+    <ellipse cx="440" cy="336" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="437" cy="338" rx="14" ry="18" fill="#2b1912"/>
+    <circle cx="430" cy="329" r="6" fill="#ffffff"/>
+    <circle cx="443" cy="345" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="292" cy="382" rx="20" ry="12" fill="#ff8ea8" opacity="0.68"/>
+    <ellipse cx="480" cy="382" rx="20" ry="12" fill="#ff8ea8" opacity="0.68"/>
+
+    <!-- Glossy Button Nose & Happy Smile -->
+    <ellipse cx="386" cy="396" rx="18" ry="13" fill="#331e14"/>
+    <ellipse cx="381" cy="392" rx="6" ry="3" fill="#7a5442"/>
+    <path d="M356,422 Q371,438 386,422 Q401,438 416,422" fill="none" stroke="#331e14" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="386" y1="409" x2="386" y2="422" stroke="#331e14" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cute Spotted Red Forest Toadstools -->
+  <g transform="translate(132, 672)">
+    <rect x="-18" y="6" width="36" height="52" rx="12" fill="#fff5de" stroke="#b39674" stroke-width="3.5"/>
+    <path d="M-56,14 C-56,-42 56,-42 56,14 Z" fill="#ff595e" stroke="#a61e2a" stroke-width="4"/>
+    <circle cx="-22" cy="-8" r="9" fill="#ffffff"/><circle cx="16" cy="-14" r="10" fill="#ffffff"/><circle cx="28" cy="4" r="6" fill="#ffffff"/>
+  </g>
+  <g transform="translate(672, 688) scale(0.84)">
+    <rect x="-18" y="6" width="36" height="52" rx="12" fill="#fff5de" stroke="#b39674" stroke-width="3.5"/>
+    <path d="M-56,14 C-56,-42 56,-42 56,14 Z" fill="#ff595e" stroke="#a61e2a" stroke-width="4"/>
+    <circle cx="-22" cy="-8" r="9" fill="#ffffff"/><circle cx="16" cy="-14" r="10" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87dcff"/>
+      <stop offset="60%" stop-color="#dcf7ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#90e36b"/>
+      <stop offset="100%" stop-color="#48a840"/>
+    </linearGradient>
+    <radialGradient id="turtleSkin" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#b5f279"/>
+      <stop offset="58%" stop-color="#6fd14b"/>
+      <stop offset="100%" stop-color="#3f9e2c"/>
+    </radialGradient>
+    <radialGradient id="shellGrad" cx="42%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f7b955"/>
+      <stop offset="55%" stop-color="#cc7d29"/>
+      <stop offset="100%" stop-color="#8c4b14"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#2b6324" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sun & Clouds -->
+  <circle cx="670" cy="118" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="670" cy="118" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(178, 120)">
+      <ellipse cx="0" cy="14" rx="74" ry="26"/><circle cx="-28" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+    <g transform="translate(465, 146) scale(0.75)">
+      <ellipse cx="0" cy="14" rx="70" ry="26"/><circle cx="-26" cy="-4" r="30"/>
+      <circle cx="14" cy="-10" r="36"/><circle cx="46" cy="4" r="24"/>
+    </g>
+  </g>
+
+  <!-- Garden Meadow & Sandy Path -->
+  <path d="M0,485 Q240,435 480,482 T800,465 L800,800 L0,800 Z" fill="#a8eb7e"/>
+  <path d="M0,545 Q380,502 800,542 L800,800 L0,800 Z" fill="url(#meadow)"/>
+  <path d="M0,636 Q380,598 800,645 L800,745 Q380,695 0,735 Z" fill="#f5deb3" opacity="0.72"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="412" cy="656" rx="205" ry="30" fill="#2d7324" opacity="0.34"/>
+
+  <!-- Cute Baby Turtle (Kaplumbağa) -->
+  <g filter="url(#drop)">
+    <!-- Cute Little Tail -->
+    <path d="M578,566 Q622,554 614,584 Q594,594 574,586 Z" fill="url(#turtleSkin)" stroke="#29701e" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Sturdy Chunky Turtle Legs -->
+    <rect x="292" y="554" width="68" height="106" rx="32" fill="url(#turtleSkin)" stroke="#29701e" stroke-width="4.5"/>
+    <rect x="488" y="554" width="68" height="106" rx="32" fill="url(#turtleSkin)" stroke="#29701e" stroke-width="4.5"/>
+    <g fill="#f7f5c6" stroke="#29701e" stroke-width="2.5">
+      <path d="M304,654 A10,10 0 0,1 324,654 Z"/><path d="M328,656 A10,10 0 0,1 348,656 Z"/>
+      <path d="M500,654 A10,10 0 0,1 520,654 Z"/><path d="M524,656 A10,10 0 0,1 544,656 Z"/>
+    </g>
+
+    <!-- Warm Cream Belly Plastron -->
+    <ellipse cx="436" cy="566" rx="168" ry="46" fill="#fff0b5" stroke="#8c4b14" stroke-width="4.5"/>
+
+    <!-- Big Domed Colorful Storybook Turtle Shell -->
+    <path d="M262,556 C262,348 610,348 610,556 Z" fill="url(#shellGrad)" stroke="#6e390c" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Decorative Hexagonal Shell Patches -->
+    <g fill="#ffe169" fill-opacity="0.45" stroke="#6e390c" stroke-width="4" stroke-linejoin="round">
+      <polygon points="436,396 496,430 496,492 436,526 376,492 376,430"/>
+      <polygon points="318,452 376,430 376,492 332,534 282,516"/>
+      <polygon points="554,452 496,430 496,492 540,534 590,516"/>
+    </g>
+    <!-- Shell Rim Trim -->
+    <path d="M254,552 Q436,594 618,552 Q616,522 596,528 Q436,568 276,528 Q256,522 254,552 Z" fill="#ffd466" stroke="#6e390c" stroke-width="4.5"/>
+
+    <!-- Neck & Big Adorable Smiling Turtle Head -->
+    <path d="M286,518 C248,492 224,452 226,408" fill="none" stroke="#29701e" stroke-width="64" stroke-linecap="round"/>
+    <path d="M286,518 C248,492 224,452 226,408" fill="none" stroke="url(#turtleSkin)" stroke-width="55" stroke-linecap="round"/>
+    <ellipse cx="222" cy="396" rx="94" ry="84" fill="url(#turtleSkin)" stroke="#29701e" stroke-width="4.5"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="186" cy="378" r="23" fill="#ffffff"/>
+    <circle cx="184" cy="380" r="14" fill="#21291d"/>
+    <circle cx="178" cy="372" r="5.5" fill="#ffffff"/>
+    <circle cx="190" cy="386" r="2.5" fill="#ffffff"/>
+
+    <circle cx="256" cy="378" r="23" fill="#ffffff"/>
+    <circle cx="254" cy="380" r="14" fill="#21291d"/>
+    <circle cx="248" cy="372" r="5.5" fill="#ffffff"/>
+    <circle cx="260" cy="386" r="2.5" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks & Happy Smile -->
+    <ellipse cx="156" cy="414" rx="18" ry="11" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="286" cy="414" rx="18" ry="11" fill="#ff94b2" opacity="0.72"/>
+    <path d="M168,426 Q220,464 268,426" fill="none" stroke="#1e5716" stroke-width="5" stroke-linecap="round"/>
+    <path d="M202,442 Q220,458 238,442 Z" fill="#ff82a9"/>
+  </g>
+
+  <!-- Cute Red Strawberry & Daisies -->
+  <g transform="translate(128, 682) rotate(-14)">
+    <path d="M0,-24 C22,-24 26,6 0,32 C-26,6 -22,-24 0,-24 Z" fill="#ff4d5a" stroke="#a61e2a" stroke-width="3.5"/>
+    <path d="M-16,-22 Q0,-34 16,-22 L8,-14 L0,-20 L-8,-14 Z" fill="#52c44a" stroke="#257520" stroke-width="2.5"/>
+    <g fill="#ffe680">
+      <circle cx="-8" cy="-4" r="2.2"/><circle cx="8" cy="-4" r="2.2"/><circle cx="0" cy="6" r="2.2"/>
+      <circle cx="-7" cy="14" r="2.2"/><circle cx="7" cy="14" r="2.2"/>
+    </g>
+  </g>
+  <g transform="translate(686, 704)">
+    <circle cx="0" cy="-16" r="12" fill="#ffffff"/><circle cx="15" cy="-5" r="12" fill="#ffffff"/>
+    <circle cx="9" cy="13" r="12" fill="#ffffff"/><circle cx="-9" cy="13" r="12" fill="#ffffff"/>
+    <circle cx="-15" cy="-5" r="12" fill="#ffffff"/><circle cx="0" cy="0" r="9" fill="#ffbe3b"/>
+  </g>
+</svg>

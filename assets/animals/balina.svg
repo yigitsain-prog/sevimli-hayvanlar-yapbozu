@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78d4ff"/>
+      <stop offset="58%" stop-color="#d8f4ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48c4f0"/>
+      <stop offset="100%" stop-color="#1972b8"/>
+    </linearGradient>
+    <radialGradient id="whaleBlue" cx="40%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#85ccff"/>
+      <stop offset="55%" stop-color="#4298eb"/>
+      <stop offset="100%" stop-color="#225ca8"/>
+    </radialGradient>
+    <radialGradient id="whaleBelly" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cce8ff"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#124a82" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sun & Clouds -->
+  <circle cx="122" cy="118" r="78" fill="#ffe678" opacity="0.45"/>
+  <circle cx="122" cy="118" r="48" fill="#ffe159" stroke="#f5b82e" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(618, 124)">
+      <ellipse cx="0" cy="14" rx="76" ry="26"/><circle cx="-30" cy="-6" r="32"/>
+      <circle cx="14" cy="-14" r="38"/><circle cx="48" cy="2" r="24"/>
+    </g>
+  </g>
+
+  <!-- Cute Distant Sailboat on Right -->
+  <g transform="translate(692, 466) scale(0.85)">
+    <polygon points="0,-70 0,0 44,0" fill="#ff6b6b" stroke="#b32432" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="-6,-54 -6,0 -36,0" fill="#ffffff" stroke="#8598b5" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-50,4 L50,4 L34,26 L-34,26 Z" fill="#ffbe3b" stroke="#bd7a15" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sparkling Heart-Shaped Water Fountain Spout! -->
+  <g>
+    <path d="M376,304 Q374,200 296,158 C262,140 236,174 260,204" fill="none" stroke="#66d9ff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M376,304 Q378,200 456,158 C490,140 516,174 492,204" fill="none" stroke="#66d9ff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M376,304 Q374,204 300,162" fill="none" stroke="#c4f3ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M376,304 Q378,204 452,162" fill="none" stroke="#c4f3ff" stroke-width="7" stroke-linecap="round"/>
+    <!-- Water Droplets -->
+    <g fill="#7ce0ff" stroke="#ffffff" stroke-width="2.5">
+      <circle cx="240" cy="222" r="10"/><circle cx="512" cy="222" r="10"/>
+      <circle cx="376" cy="144" r="12"/><circle cx="332" cy="198" r="8"/><circle cx="420" cy="198" r="8"/>
+    </g>
+  </g>
+
+  <!-- Back Ocean Waves -->
+  <path d="M0,515 Q120,480 240,515 T480,515 T720,515 T800,515 L800,800 L0,800 Z" fill="#63d8f5"/>
+
+  <!-- Adorable Plump Baby Whale (Balina) -->
+  <g filter="url(#drop)">
+    <!-- Big Happy Whale Tail Flukes on Right -->
+    <path d="M558,488 C608,452 636,386 614,344 C644,334 686,356 694,398 C672,418 650,428 632,438 C666,436 706,456 714,494 C670,512 618,504 574,518 Z" fill="url(#whaleBlue)" stroke="#18437d" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Big Plump Rounded Whale Body -->
+    <path d="M134,478 C134,322 288,284 424,306 C534,324 598,412 586,518 C574,598 468,622 336,622 C204,622 134,568 134,478 Z" fill="url(#whaleBlue)" stroke="#18437d" stroke-width="5"/>
+
+    <!-- Soft Ribbed Cream-Blue Whale Belly -->
+    <path d="M142,512 C214,522 292,508 358,524 C422,540 486,574 522,592 C464,616 392,622 324,622 C216,622 152,576 142,512 Z" fill="url(#whaleBelly)"/>
+    <g stroke="#99c8f0" stroke-width="4" stroke-linecap="round">
+      <line x1="214" y1="534" x2="214" y2="594"/>
+      <line x1="264" y1="532" x2="264" y2="608"/>
+      <line x1="314" y1="534" x2="314" y2="614"/>
+      <line x1="364" y1="544" x2="364" y2="612"/>
+    </g>
+
+    <!-- Cute Pectoral Flipper -->
+    <path d="M352,518 C346,586 404,616 446,594 C468,582 464,538 424,516 Z" fill="url(#whaleBlue)" stroke="#18437d" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <circle cx="246" cy="436" r="28" fill="#ffffff"/>
+    <circle cx="242" cy="438" r="17" fill="#17243b"/>
+    <circle cx="236" cy="428" r="7" fill="#ffffff"/>
+    <circle cx="249" cy="445" r="3" fill="#ffffff"/>
+
+    <!-- Rosy Cheek & Huge Joyful Whale Smile -->
+    <ellipse cx="288" cy="472" rx="24" ry="14" fill="#ff94b2" opacity="0.72"/>
+    <path d="M142,508 Q228,538 308,494" fill="none" stroke="#14396b" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Front Ocean Waves -->
+  <path d="M0,592 Q100,548 200,592 T400,592 T600,592 T800,592 L800,800 L0,800 Z" fill="url(#sea)"/>
+  <g stroke="#bdf7ff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.72">
+    <path d="M68,668 Q148,645 228,668"/>
+    <path d="M342,695 Q432,670 522,695"/>
+    <path d="M582,654 Q662,632 742,654"/>
+  </g>
+</svg>

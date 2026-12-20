@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87dcff"/>
+      <stop offset="55%" stop-color="#dff6ff"/>
+      <stop offset="100%" stop-color="#fff4cc"/>
+    </linearGradient>
+    <radialGradient id="sqFur" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f5a255"/>
+      <stop offset="55%" stop-color="#d96e26"/>
+      <stop offset="100%" stop-color="#9e4210"/>
+    </radialGradient>
+    <radialGradient id="sqCream" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff5e0"/>
+      <stop offset="100%" stop-color="#f2cf9e"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#473822" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- Sunbeams -->
+  <polygon points="100,0 320,0 560,640 240,640" fill="#fff8b0" opacity="0.34"/>
+
+  <!-- Sunny Oak Leaves on Top Corners -->
+  <g fill="#69c958" stroke="#368730" stroke-width="3">
+    <path d="M-20,105 Q115,35 230,115 Q110,185 -20,105 Z"/>
+    <path d="M820,105 Q685,35 570,115 Q690,185 820,105 Z"/>
+  </g>
+
+  <!-- Thick Oak Branch -->
+  <path d="M-20,618 Q250,572 480,608 T820,568 L820,646 Q520,686 280,660 T-20,704 Z" fill="#9c6234" stroke="#633a1a" stroke-width="4.5"/>
+  <!-- Cute Oak Leaves on Branch -->
+  <g fill="#ff9f43" stroke="#a64b14" stroke-width="3">
+    <path d="M116,594 Q74,528 134,500 Q174,544 116,594 Z"/>
+    <path d="M684,580 Q646,514 706,490 Q742,534 684,580 Z"/>
+  </g>
+
+  <!-- Cute Fluffy Baby Squirrel (Sincap) -->
+  <g filter="url(#drop)">
+    <!-- HUGE ICONIC CURLING FLUFFY SQUIRREL TAIL! -->
+    <path d="M466,574 C586,584 686,496 672,356 C658,236 566,184 494,234 C446,268 456,336 504,352 C538,364 562,336 544,306 C568,316 588,354 574,404 C554,474 496,512 454,536 Z" fill="url(#sqFur)" stroke="#752c08" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Soft Cream Inner Tail Swirl Highlight -->
+    <path d="M510,256 C566,226 628,274 632,368 C636,448 584,516 512,536" fill="none" stroke="#ffcf8c" stroke-width="24" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Sitting Back Foot -->
+    <ellipse cx="442" cy="602" rx="52" ry="26" fill="url(#sqFur)" stroke="#752c08" stroke-width="4"/>
+    <ellipse cx="322" cy="602" rx="52" ry="26" fill="url(#sqFur)" stroke="#752c08" stroke-width="4"/>
+
+    <!-- Plump Squirrel Body & Cream Belly -->
+    <ellipse cx="378" cy="512" rx="112" ry="118" fill="url(#sqFur)" stroke="#752c08" stroke-width="4.5"/>
+    <ellipse cx="364" cy="524" rx="70" ry="86" fill="url(#sqCream)"/>
+
+    <!-- Cute Pointed Tufted Squirrel Ears -->
+    <path d="M294,274 C268,188 308,166 346,232 Z" fill="url(#sqFur)" stroke="#752c08" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M300,260 C286,210 308,198 334,236 Z" fill="#ffc4d4"/>
+    <path d="M446,274 C472,188 432,166 394,232 Z" fill="url(#sqFur)" stroke="#752c08" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M440,260 C454,210 432,198 406,236 Z" fill="#ffc4d4"/>
+
+    <!-- Cute Chubby-Cheeked Squirrel Head -->
+    <ellipse cx="370" cy="336" rx="116" ry="104" fill="url(#sqFur)" stroke="#752c08" stroke-width="4.5"/>
+    <ellipse cx="370" cy="378" rx="88" ry="54" fill="url(#sqCream)"/>
+
+    <!-- Big Sparkling Friendly Eyes -->
+    <ellipse cx="322" cy="322" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="325" cy="324" rx="14" ry="18" fill="#2b180e"/>
+    <circle cx="319" cy="315" r="6" fill="#ffffff"/>
+    <circle cx="331" cy="331" r="2.8" fill="#ffffff"/>
+
+    <ellipse cx="418" cy="322" rx="22" ry="26" fill="#ffffff"/>
+    <ellipse cx="415" cy="324" rx="14" ry="18" fill="#2b180e"/>
+    <circle cx="409" cy="315" r="6" fill="#ffffff"/>
+    <circle cx="421" cy="331" r="2.8" fill="#ffffff"/>
+
+    <!-- Rosy Cheeks, Button Nose & Happy Buck-Tooth Smile -->
+    <ellipse cx="284" cy="364" rx="20" ry="12" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="456" cy="364" rx="20" ry="12" fill="#ff94b2" opacity="0.72"/>
+    <ellipse cx="370" cy="362" rx="14" ry="10" fill="#3d1e0d"/>
+    <rect x="360" y="388" width="20" height="16" rx="4" fill="#ffffff" stroke="#752c08" stroke-width="2.5"/>
+    <path d="M342,384 Q356,398 370,384 Q384,398 398,384" fill="none" stroke="#4d240d" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Big Glossy Acorn (Palamut!) Held by Little Paws -->
+    <g transform="translate(362, 514)">
+      <path d="M-38,-6 C-42,46 0,68 0,68 C0,68 42,46 38,-6 Z" fill="#c97d36" stroke="#6e3b10" stroke-width="4"/>
+      <path d="M-46,-4 C-46,-42 46,-42 46,-4 Z" fill="#824c22" stroke="#4d2a0f" stroke-width="4"/>
+      <path d="M0,-32 Q4,-50 14,-52" fill="none" stroke="#4d2a0f" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="-16" cy="18" rx="7" ry="14" transform="rotate(-14 -16 18)" fill="#ffffff" opacity="0.32"/>
+    </g>
+    <!-- Hugging Paws Holding Acorn -->
+    <ellipse cx="312" cy="512" rx="34" ry="22" transform="rotate(24 312 512)" fill="url(#sqFur)" stroke="#752c08" stroke-width="4"/>
+    <ellipse cx="414" cy="512" rx="34" ry="22" transform="rotate(-24 414 512)" fill="url(#sqFur)" stroke="#752c08" stroke-width="4"/>
+  </g>
+</svg>
