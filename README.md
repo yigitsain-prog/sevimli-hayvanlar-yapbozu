@@ -3,7 +3,7 @@
 3, 4 ve 5 yaş çocuklar için hazırlanmış, dokunmatik ve fare destekli sevimli hayvanlar HTML5 yapboz oyunu.
 
 ## Özellikler
-- **24 Sevimli Hayvan**: Aslan, Fil, Kedi, Köpek, Tavşan, Panda, Zürafa, Penguen, Ayı, Kurbağa, Maymun, Civciv, Zebra, Tembel Hayvan, Karga, Flamingo, Pelikan, Vatoz, Leylek, Ahtapot, Dinozor, At, Eşek ve Kapibara.
+- **36 Sevimli Hayvan**: Aslan, Fil, Kedi, Köpek, Tavşan, Panda, Zürafa, Penguen, Ayı, Kurbağa, Maymun, Civciv, Zebra, Tembel Hayvan, Karga, Flamingo, Pelikan, Vatoz, Leylek, Ahtapot, Dinozor, At, Eşek, Kapibara, Kaplumbağa, Yunus, Baykuş, Tilki, Koala, İnek, Koyun, Kirpi, Sincap, Balina, Kelebek ve Uğur Böceği.
 - **Yaşa Uygun 3 Zorluk Seviyesi**:
   - 🐣 **3 Yaş**: 4 Parça (2×2)
   - 🐥 **4 Yaş**: 6 Parça (3×2)

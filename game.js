@@ -34,6 +34,18 @@
     { id: 'at',            name: 'At',            emoji: '🐴', image: 'assets/animals/at.svg',            accent: '#f5ccb0', accentDark: '#cc895e' },
     { id: 'esek',          name: 'Eşek',          emoji: '🫏', image: 'assets/animals/esek.svg',          accent: '#d7e0eb', accentDark: '#94a4b8' },
     { id: 'kapibara',      name: 'Kapibara',      emoji: '🦫', image: 'assets/animals/kapibara.svg',      accent: '#ffe0b5', accentDark: '#de9d4b' },
+    { id: 'kaplumbaga',    name: 'Kaplumbağa',    emoji: '🐢', image: 'assets/animals/kaplumbaga.svg',    accent: '#c7f2a4', accentDark: '#74bd42' },
+    { id: 'yunus',         name: 'Yunus',         emoji: '🐬', image: 'assets/animals/yunus.svg',         accent: '#b5e8ff', accentDark: '#4da8e3' },
+    { id: 'baykus',        name: 'Baykuş',        emoji: '🦉', image: 'assets/animals/baykus.svg',        accent: '#c9d4ff', accentDark: '#7585d9' },
+    { id: 'tilki',         name: 'Tilki',         emoji: '🦊', image: 'assets/animals/tilki.svg',         accent: '#ffd1a8', accentDark: '#e3843e' },
+    { id: 'koala',         name: 'Koala',         emoji: '🐨', image: 'assets/animals/koala.svg',         accent: '#d5e6eb', accentDark: '#8aa4b3' },
+    { id: 'inek',          name: 'İnek',          emoji: '🐮', image: 'assets/animals/inek.svg',          accent: '#ffd4e5', accentDark: '#e084a8' },
+    { id: 'koyun',         name: 'Koyun',         emoji: '🐑', image: 'assets/animals/koyun.svg',         accent: '#d4f2c9', accentDark: '#7ec46b' },
+    { id: 'kirpi',         name: 'Kirpi',         emoji: '🦔', image: 'assets/animals/kirpi.svg',         accent: '#e8ceb0', accentDark: '#b8895a' },
+    { id: 'sincap',        name: 'Sincap',        emoji: '🐿️', image: 'assets/animals/sincap.svg',        accent: '#ffd4b0', accentDark: '#db8642' },
+    { id: 'balina',        name: 'Balina',        emoji: '🐳', image: 'assets/animals/balina.svg',        accent: '#b8dfff', accentDark: '#5298db' },
+    { id: 'kelebek',       name: 'Kelebek',       emoji: '🦋', image: 'assets/animals/kelebek.svg',       accent: '#ffc4e6', accentDark: '#e072b2' },
+    { id: 'ugur_bocegi',   name: 'Uğur Böceği',   emoji: '🐞', image: 'assets/animals/ugur_bocegi.svg',   accent: '#ffc4c9', accentDark: '#e36470' },
   ];
 
   const LEVELS = {
